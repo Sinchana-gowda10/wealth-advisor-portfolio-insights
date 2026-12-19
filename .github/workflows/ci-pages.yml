@@ -35,7 +35,9 @@ jobs:
       - name: Run pipeline on committed data (quality, analytics, NLP, usage, docs, site)
         run: python -m wealth.pipeline --no-data
       - name: Report drift between regenerated and committed outputs (informational)
-        run: git diff --stat --exit-code -- data docs/product || echo "::warning::Regenerated outputs differ from committed files"
+        run: |
+          git diff --stat --exit-code -- data docs/product || echo "::warning::Regenerated outputs differ from committed files"
+          git diff -- data/processed/feedback_themes.json | head -120
       - name: Run pytest and Playwright suite
         run: python scripts/qa_report.py
       - name: Upload test results
