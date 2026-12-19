@@ -1,0 +1,22 @@
+exception_id,type,severity,entity_id,detail,households,alerting_households,value,value_label,owner_team,sla
+DQ001,RECON_BREAK,High,AC00406,"positions 30,343.89 vs reported 19,184.53 (diff -11,159.36)",1,1,11159.36,break amount,Content/Data,1 business day
+DQ002,RECON_BREAK,High,AC00878,"positions 154,098.55 vs reported 150,458.01 (diff -3,640.54)",1,0,3640.54,break amount,Content/Data,1 business day
+DQ003,RECON_BREAK,High,AC00978,"positions 208,167.32 vs reported 223,045.07 (diff +14,877.75)",1,0,14877.75,break amount,Content/Data,1 business day
+DQ004,RECON_BREAK,High,AC01030,"positions 265,716.89 vs reported 286,154.84 (diff +20,437.95)",1,1,20437.95,break amount,Content/Data,1 business day
+DQ005,RECON_BREAK,High,AC01062,"positions 1,494,849.25 vs reported 1,512,035.16 (diff +17,185.91)",1,0,17185.91,break amount,Content/Data,1 business day
+DQ006,RECON_BREAK,High,AC01455,"positions 122,384.82 vs reported 98,514.86 (diff -23,869.96)",1,1,23869.96,break amount,Content/Data,1 business day
+DQ007,MISSING_PRICE_HIST,Medium,SEC0035,no price for 2025-04-30,91,53,1534175.04,position value,Content/Data,5 business days
+DQ008,MISSING_PRICE_HIST,Medium,SEC0066,no price for 2025-03-31,65,41,1985011.59,position value,Content/Data,5 business days
+DQ009,MISSING_PRICE_ASOF,High,SEC0093,no price for 2026-11-30,73,42,1875978.66,position value,Content/Data,1 business day
+DQ010,MISSING_PRICE_HIST,Medium,SEC0124,no price for 2025-06-30,65,34,2556465.62,position value,Content/Data,5 business days
+DQ011,MISSING_PRICE_HIST,Medium,SEC0132,no price for 2024-10-31,62,40,1477719.62,position value,Content/Data,5 business days
+DQ012,MISSING_PRICE_ASOF,High,SEC0222,no price for 2026-11-30,77,50,2407084.38,position value,Content/Data,1 business day
+DQ013,MISSING_PRICE_HIST,Medium,SEC0239,no price for 2026-04-30,83,53,3719070.01,position value,Content/Data,5 business days
+DQ014,MISSING_PRICE_HIST,Medium,SEC0249,no price for 2025-04-30,77,47,1979887.78,position value,Content/Data,5 business days
+DQ015,STALE_PRICE,Medium,SEC0117,price 256.0247 unchanged for 4 month-ends,63,40,1881218.22,position value,Content/Data,2 business days
+DQ016,STALE_PRICE,Medium,SEC0184,price 42.3898 unchanged for 4 month-ends,82,52,3031773.67,position value,Content/Data,2 business days
+DQ017,STALE_PRICE,Medium,SEC0231,price 76.8350 unchanged for 4 month-ends,75,47,2059109.24,position value,Content/Data,2 business days
+DQ018,UNMAPPED_SEC,High,SEC9001,"held in AC01391, value 21,084.86; no asset class mapping",1,1,21084.86,position value,Content/Data,2 business days
+DQ019,UNMAPPED_SEC,High,SEC9002,"held in AC00998, value 9,149.54; no asset class mapping",1,0,9149.54,position value,Content/Data,2 business days
+DQ020,UNMAPPED_SEC,High,SEC9003,"held in AC00324, value 11,946.24; no asset class mapping",1,1,11946.24,position value,Content/Data,2 business days
+DQ021,UNMAPPED_SEC,High,SEC9004,"held in AC01490, value 4,629.70; no asset class mapping",1,1,4629.7,position value,Content/Data,2 business days
