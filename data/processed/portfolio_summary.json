@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-11-30",
+  "drift_threshold": 0.05,
+  "advisors": 30,
+  "households": 600,
+  "accounts": 1500,
+  "total_aum": 783810443.42,
+  "households_with_alerts": 368,
+  "alert_rate": 0.6133,
+  "alerts_by_asset_class": {
+    "Cash": 313,
+    "Fixed Income": 255,
+    "Equity": 85
+  },
+  "aum_in_alert_households": 478753307.76,
+  "median_max_abs_drift": 0.0602,
+  "mean_max_abs_drift_alerting": 0.097,
+  "suggested_trades": 17641,
+  "suggested_trade_value": 116198192.71,
+  "median_trades_per_alert_household": 30.0,
+  "benchmark_returns": {
+    "1M": 0.001391276282168237,
+    "3M": 0.0009738677753508007,
+    "YTD": 0.032391317065452396,
+    "1Y": 0.03896083180313603,
+    "SI_cumulative": 0.12731854705252532,
+    "SI_annualized": 0.04075590602551049
+  },
+  "benchmark_volatility": 0.066319,
+  "median_household_1y": 0.039474,
+  "households_by_model": {
+    "Balanced": 279,
+    "Growth": 173,
+    "Conservative": 148
+  }
+}

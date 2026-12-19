@@ -1,0 +1,135 @@
+{
+  "events": 21094,
+  "sessions": 3516,
+  "advisors": 30,
+  "period": [
+    "2026-06-01",
+    "2026-11-30"
+  ],
+  "event_counts": {
+    "view_household": 5309,
+    "session_start": 3516,
+    "session_end": 3516,
+    "view_book_overview": 3294,
+    "view_performance": 2420,
+    "search_household": 1175,
+    "view_drift_report": 611,
+    "proposal_started": 518,
+    "proposal_completed": 328,
+    "proposal_exported": 263,
+    "view_help": 144
+  },
+  "funnel": [
+    {
+      "step": "session_start",
+      "sessions": 3516,
+      "pct_of_sessions": 1.0,
+      "step_conversion": null
+    },
+    {
+      "step": "view_book_overview",
+      "sessions": 3294,
+      "pct_of_sessions": 0.9369,
+      "step_conversion": 0.9369
+    },
+    {
+      "step": "view_household",
+      "sessions": 2610,
+      "pct_of_sessions": 0.7423,
+      "step_conversion": 0.7923
+    },
+    {
+      "step": "view_drift_report",
+      "sessions": 539,
+      "pct_of_sessions": 0.1533,
+      "step_conversion": 0.2065
+    },
+    {
+      "step": "proposal_started",
+      "sessions": 482,
+      "pct_of_sessions": 0.1371,
+      "step_conversion": 0.8942
+    },
+    {
+      "step": "proposal_completed",
+      "sessions": 310,
+      "pct_of_sessions": 0.0882,
+      "step_conversion": 0.6432
+    },
+    {
+      "step": "proposal_exported",
+      "sessions": 251,
+      "pct_of_sessions": 0.0714,
+      "step_conversion": 0.8097
+    }
+  ],
+  "proposals_started": 524,
+  "proposals_completed": 335,
+  "proposal_abandon_rate": 0.3607,
+  "time_to_proposal_min": {
+    "median": 44.1,
+    "p75": 58.7,
+    "p90": 76.7,
+    "mean": 48.4
+  },
+  "drift_report_to_proposal": 0.8942,
+  "household_to_drift_report": 0.2065,
+  "adoption_last30_advisors": {
+    "view_book_overview": 1.0,
+    "search_household": 1.0,
+    "view_household": 1.0,
+    "view_performance": 1.0,
+    "view_drift_report": 0.8333,
+    "proposal_started": 0.8333,
+    "proposal_completed": 0.7,
+    "proposal_exported": 0.7,
+    "view_help": 0.5667
+  },
+  "active_advisors_last30": 30,
+  "session_share": {
+    "view_book_overview": 0.9369,
+    "search_household": 0.3342,
+    "view_household": 0.7423,
+    "view_performance": 0.4952,
+    "view_drift_report": 0.1533,
+    "proposal_started": 0.1371,
+    "proposal_completed": 0.0882,
+    "proposal_exported": 0.0714,
+    "view_help": 0.041
+  },
+  "wau": {
+    "2026-06-01": 29,
+    "2026-06-08": 29,
+    "2026-06-15": 28,
+    "2026-06-22": 28,
+    "2026-06-29": 27,
+    "2026-07-06": 30,
+    "2026-07-13": 29,
+    "2026-07-20": 28,
+    "2026-07-27": 27,
+    "2026-08-03": 29,
+    "2026-08-10": 28,
+    "2026-08-17": 30,
+    "2026-08-24": 28,
+    "2026-08-31": 29,
+    "2026-09-07": 29,
+    "2026-09-14": 29,
+    "2026-09-21": 28,
+    "2026-09-28": 29,
+    "2026-10-05": 28,
+    "2026-10-12": 29,
+    "2026-10-19": 27,
+    "2026-10-26": 29,
+    "2026-11-02": 27,
+    "2026-11-09": 27,
+    "2026-11-16": 30,
+    "2026-11-23": 28,
+    "2026-11-30": 14
+  },
+  "wau_mean": 28.4,
+  "sessions_per_advisor_week": 4.51,
+  "advisors_never_opened_drift_report": 2,
+  "alert_households": 368,
+  "alert_households_with_proposal_90d": 70,
+  "alert_households_proposal_coverage_90d": 0.1902
+}
