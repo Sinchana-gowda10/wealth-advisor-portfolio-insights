@@ -1,0 +1,13 @@
+[project]
+name = "wealth-advisor-portfolio-insights"
+version = "1.0.0"
+description = "Product analyst case study: portfolio analytics, drift alerts and rebalance proposals for a fictional wealth platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "story(id): links a test to a user story for traceability",
+    "ui: Playwright browser tests",
+]
