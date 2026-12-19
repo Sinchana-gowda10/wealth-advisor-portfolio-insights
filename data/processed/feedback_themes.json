@@ -1,0 +1,306 @@
+{
+  "items": 250,
+  "date_min": "2026-01-02",
+  "date_max": "2026-11-28",
+  "by_source": {
+    "In-app survey": 114,
+    "Support ticket": 102,
+    "Advisor interview": 34
+  },
+  "sentiment": {
+    "Negative": 138,
+    "Neutral": 78,
+    "Positive": 34
+  },
+  "lexicon_agreement": 0.6628,
+  "themes": [
+    {
+      "theme": "Drift and rebalancing visibility",
+      "items": 70,
+      "share": 0.28,
+      "negative_pct": 0.7429,
+      "positive_pct": 0.0429,
+      "net_sentiment": -0.7,
+      "top_terms": [
+        "households",
+        "model",
+        "review",
+        "drifted",
+        "drift",
+        "allocation",
+        "way",
+        "way households"
+      ],
+      "nmf_topics_merged": 5,
+      "advisors": 27,
+      "platinum_gold_pct": 0.7429,
+      "per_month_jan_jun": 5.33,
+      "per_month_jul_nov": 7.6,
+      "monthly": {
+        "2026-01": 7,
+        "2026-02": 8,
+        "2026-03": 3,
+        "2026-04": 4,
+        "2026-05": 9,
+        "2026-06": 1,
+        "2026-07": 9,
+        "2026-08": 8,
+        "2026-09": 6,
+        "2026-10": 8,
+        "2026-11": 7
+      },
+      "quotes": [
+        "I want to sort my households by how far they drifted from the target allocation.",
+        "Allocation drift is invisible on the book view; I only catch it when a client calls.",
+        "Please flag households that are outside their model band so I can rebalance before the review meeting."
+      ]
+    },
+    {
+      "theme": "Slow, manual proposal creation",
+      "items": 43,
+      "share": 0.172,
+      "negative_pct": 0.6047,
+      "positive_pct": 0.0233,
+      "net_sentiment": -0.5814,
+      "top_terms": [
+        "proposal",
+        "client",
+        "trades",
+        "spreadsheet",
+        "proposal requires",
+        "requires steps",
+        "creating client",
+        "requires"
+      ],
+      "nmf_topics_merged": 2,
+      "advisors": 23,
+      "platinum_gold_pct": 0.6512,
+      "per_month_jan_jun": 4.33,
+      "per_month_jul_nov": 3.4,
+      "monthly": {
+        "2026-01": 7,
+        "2026-02": 1,
+        "2026-03": 6,
+        "2026-04": 6,
+        "2026-05": 4,
+        "2026-06": 2,
+        "2026-07": 2,
+        "2026-08": 4,
+        "2026-09": 1,
+        "2026-10": 4,
+        "2026-11": 6
+      },
+      "quotes": [
+        "Creating a client proposal requires too many steps; I abandon it and do it in a spreadsheet.",
+        "It takes too long to go from spotting an issue to a client-ready proposal with suggested trades. The proposal workflow times out and I lose the trades I entered.",
+        "Our compliance team wants proposals in a standard format but every advisor builds their own spreadsheet. Creating a client proposal requires too many steps; I abandon it and do it in a spreadsheet."
+      ]
+    },
+    {
+      "theme": "Help, definitions and onboarding",
+      "items": 33,
+      "share": 0.132,
+      "negative_pct": 0.303,
+      "positive_pct": 0.0909,
+      "net_sentiment": -0.2121,
+      "top_terms": [
+        "help",
+        "help explain",
+        "definitions",
+        "hover definitions",
+        "numbers clients",
+        "metric",
+        "metric help",
+        "explain numbers"
+      ],
+      "nmf_topics_merged": 1,
+      "advisors": 21,
+      "platinum_gold_pct": 0.6667,
+      "per_month_jan_jun": 3.17,
+      "per_month_jul_nov": 2.8,
+      "monthly": {
+        "2026-01": 4,
+        "2026-02": 2,
+        "2026-03": 2,
+        "2026-04": 2,
+        "2026-05": 6,
+        "2026-06": 3,
+        "2026-07": 2,
+        "2026-08": 2,
+        "2026-09": 4,
+        "2026-10": 2,
+        "2026-11": 4
+      },
+      "quotes": [
+        "Hover definitions on each metric would help me explain numbers to clients. I could not find any documentation on how the drift threshold is defined.",
+        "I could not find any documentation on how the drift threshold is defined. Hover definitions on each metric would help me explain numbers to clients.",
+        "Hover definitions on each metric would help me explain numbers to clients. Please add help articles explaining how to read the allocation and model comparison."
+      ]
+    },
+    {
+      "theme": "Navigation, search and speed",
+      "items": 30,
+      "share": 0.12,
+      "negative_pct": 0.5,
+      "positive_pct": 0.2,
+      "net_sentiment": -0.3,
+      "top_terms": [
+        "page",
+        "household",
+        "loads slowly",
+        "page loads",
+        "loads",
+        "slowly",
+        "search",
+        "book"
+      ],
+      "nmf_topics_merged": 1,
+      "advisors": 19,
+      "platinum_gold_pct": 0.6,
+      "per_month_jan_jun": 3.5,
+      "per_month_jul_nov": 1.8,
+      "monthly": {
+        "2026-01": 6,
+        "2026-02": 4,
+        "2026-03": 1,
+        "2026-04": 3,
+        "2026-05": 3,
+        "2026-06": 4,
+        "2026-07": 3,
+        "2026-08": 3,
+        "2026-09": 2,
+        "2026-10": 1,
+        "2026-11": 0
+      },
+      "quotes": [
+        "The household page loads slowly and search does not find clients by last name. Too many clicks to get from the book overview to a single household.",
+        "Too many clicks to get from the book overview to a single household. The household page loads slowly and search does not find clients by last name.",
+        "The page loads slowly every morning when I open my book of business. The household page loads slowly and search does not find clients by last name."
+      ]
+    },
+    {
+      "theme": "Data accuracy (prices, reconciliation)",
+      "items": 28,
+      "share": 0.112,
+      "negative_pct": 0.7857,
+      "positive_pct": 0.0,
+      "net_sentiment": -0.7857,
+      "top_terms": [
+        "stale",
+        "look",
+        "prices",
+        "value",
+        "change months",
+        "value did",
+        "funds",
+        "look stale"
+      ],
+      "nmf_topics_merged": 1,
+      "advisors": 17,
+      "platinum_gold_pct": 0.6071,
+      "per_month_jan_jun": 2.67,
+      "per_month_jul_nov": 2.4,
+      "monthly": {
+        "2026-01": 5,
+        "2026-02": 4,
+        "2026-03": 1,
+        "2026-04": 1,
+        "2026-05": 0,
+        "2026-06": 5,
+        "2026-07": 3,
+        "2026-08": 4,
+        "2026-09": 1,
+        "2026-10": 1,
+        "2026-11": 3
+      },
+      "quotes": [
+        "Prices for some funds look stale; the value did not change for 4 months. Stale pricing on a bond fund made the household look underweight fixed income.",
+        "Prices for some funds look stale; the value did not change for 4 months.",
+        "Prices for some funds look stale; the value did not change for 2 months."
+      ]
+    },
+    {
+      "theme": "Performance vs benchmark clarity",
+      "items": 24,
+      "share": 0.096,
+      "negative_pct": 0.5,
+      "positive_pct": 0.1667,
+      "net_sentiment": -0.3333,
+      "top_terms": [
+        "benchmark",
+        "return",
+        "performance",
+        "returns inception",
+        "versus",
+        "inception",
+        "versus benchmark",
+        "inception versus"
+      ],
+      "nmf_topics_merged": 1,
+      "advisors": 18,
+      "platinum_gold_pct": 0.8333,
+      "per_month_jan_jun": 2.33,
+      "per_month_jul_nov": 2.0,
+      "monthly": {
+        "2026-01": 2,
+        "2026-02": 5,
+        "2026-03": 3,
+        "2026-04": 0,
+        "2026-05": 2,
+        "2026-06": 2,
+        "2026-07": 1,
+        "2026-08": 1,
+        "2026-09": 2,
+        "2026-10": 2,
+        "2026-11": 4
+      },
+      "quotes": [
+        "Performance page shows returns but not since inception versus the benchmark. Clients ask why their return differs from the benchmark and I cannot explain the time-weighted return.",
+        "Clients ask why their return differs from the benchmark and I cannot explain the time-weighted return. Performance page shows returns but not since inception versus the benchmark.",
+        "Is the performance number time-weighted or money-weighted? The screen does not say. Performance page shows returns but not since inception versus the benchmark."
+      ]
+    },
+    {
+      "theme": "Positive: dashboard and overview",
+      "items": 22,
+      "share": 0.088,
+      "negative_pct": 0.0455,
+      "positive_pct": 0.7727,
+      "net_sentiment": 0.7273,
+      "top_terms": [
+        "clean",
+        "dashboard",
+        "charts",
+        "clients",
+        "love",
+        "clients love",
+        "clean dashboard",
+        "dashboard clients"
+      ],
+      "nmf_topics_merged": 1,
+      "advisors": 16,
+      "platinum_gold_pct": 0.8636,
+      "per_month_jan_jun": 2.0,
+      "per_month_jul_nov": 2.0,
+      "monthly": {
+        "2026-01": 1,
+        "2026-02": 2,
+        "2026-03": 1,
+        "2026-04": 2,
+        "2026-05": 4,
+        "2026-06": 2,
+        "2026-07": 1,
+        "2026-08": 2,
+        "2026-09": 5,
+        "2026-10": 1,
+        "2026-11": 1
+      },
+      "quotes": [
+        "The household dashboard is great and clients like the clean charts. Nice clean dashboard, my clients love seeing the charts during meetings.",
+        "Nice clean dashboard, my clients love seeing the charts during meetings.",
+        "The household dashboard is great and clients like the clean charts."
+      ]
+    }
+  ],
+  "purity": 0.936
+}
