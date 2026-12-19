@@ -7,6 +7,7 @@ requires-python = ">=3.11"
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+filterwarnings = ["ignore::pytest.PytestRemovedIn10Warning"]
 markers = [
     "story(id): links a test to a user story for traceability",
     "ui: Playwright browser tests",
