@@ -87,7 +87,7 @@ def main() -> pd.DataFrame:
     exc = run_checks(load_raw())
     exc.to_csv(QUALITY / "exceptions.csv", index=False, lineterminator="\n")
     summary = {"total": int(len(exc)), "by_check": exc.groupby("check").size().to_dict()}
-    (QUALITY / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    (QUALITY / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(summary, indent=2))
     return exc
 

@@ -152,7 +152,9 @@ def simulate(seed: int = SEED) -> dict[str, pd.DataFrame]:
 
     # households: uneven book sizes
     weights = rng.gamma(2.0, 1.0, 30)
-    hh_adv = rng.choice(advisors.advisor_id, size=600, p=weights / weights.sum())
+    hh_adv = np.concatenate([np.repeat(advisors.advisor_id.to_numpy(), 5),
+                             rng.choice(advisors.advisor_id, size=450, p=weights / weights.sum())])
+    rng.shuffle(hh_adv)
     model_names = list(MODELS)
     households = []
     for i, a in enumerate(hh_adv):

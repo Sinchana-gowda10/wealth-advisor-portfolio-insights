@@ -1,1501 +1,1501 @@
 account_id,household_id,account_type,registration
-AC00001,HH0001,Taxable,Trust
-AC00002,HH0002,Retirement,Roth IRA
-AC00003,HH0002,Retirement,Traditional IRA
-AC00004,HH0003,Taxable,Joint
-AC00005,HH0003,Taxable,Trust
-AC00006,HH0003,Taxable,Joint
-AC00007,HH0004,Retirement,Roth IRA
-AC00008,HH0004,Retirement,Traditional IRA
-AC00009,HH0005,Taxable,Joint
-AC00010,HH0006,Taxable,Joint
-AC00011,HH0006,Taxable,Joint
-AC00012,HH0007,Retirement,Traditional IRA
-AC00013,HH0007,Retirement,Roth IRA
-AC00014,HH0008,Retirement,Traditional IRA
-AC00015,HH0008,Taxable,Individual
-AC00016,HH0009,Retirement,Rollover IRA
-AC00017,HH0009,Retirement,Roth IRA
-AC00018,HH0009,Retirement,Traditional IRA
-AC00019,HH0009,Retirement,Traditional IRA
-AC00020,HH0010,Taxable,Individual
-AC00021,HH0010,Taxable,Joint
-AC00022,HH0010,Retirement,Traditional IRA
-AC00023,HH0011,Taxable,Individual
-AC00024,HH0011,Taxable,Trust
-AC00025,HH0011,Retirement,Roth IRA
-AC00026,HH0012,Taxable,Individual
-AC00027,HH0013,Taxable,Individual
-AC00028,HH0013,Taxable,Trust
-AC00029,HH0014,Taxable,Individual
-AC00030,HH0014,Retirement,Traditional IRA
-AC00031,HH0015,Retirement,Rollover IRA
-AC00032,HH0015,Taxable,Joint
-AC00033,HH0015,Retirement,Rollover IRA
-AC00034,HH0015,Retirement,Traditional IRA
-AC00035,HH0016,Taxable,Individual
-AC00036,HH0016,Taxable,Joint
-AC00037,HH0016,Retirement,Traditional IRA
-AC00038,HH0016,Taxable,Trust
-AC00039,HH0016,Taxable,Individual
-AC00040,HH0017,Taxable,Joint
-AC00041,HH0017,Taxable,Joint
-AC00042,HH0018,Retirement,Traditional IRA
-AC00043,HH0018,Retirement,Traditional IRA
-AC00044,HH0018,Retirement,Roth IRA
-AC00045,HH0018,Retirement,Rollover IRA
-AC00046,HH0018,Taxable,Individual
-AC00047,HH0019,Retirement,Rollover IRA
-AC00048,HH0020,Taxable,Individual
-AC00049,HH0020,Retirement,Traditional IRA
-AC00050,HH0021,Taxable,Individual
-AC00051,HH0021,Taxable,Trust
-AC00052,HH0021,Taxable,Trust
-AC00053,HH0022,Retirement,Rollover IRA
-AC00054,HH0022,Retirement,Traditional IRA
-AC00055,HH0023,Retirement,Rollover IRA
-AC00056,HH0023,Taxable,Trust
-AC00057,HH0023,Taxable,Trust
-AC00058,HH0023,Taxable,Joint
-AC00059,HH0024,Taxable,Trust
-AC00060,HH0025,Retirement,Traditional IRA
-AC00061,HH0025,Taxable,Individual
-AC00062,HH0025,Taxable,Individual
-AC00063,HH0026,Retirement,Roth IRA
-AC00064,HH0027,Taxable,Individual
-AC00065,HH0028,Taxable,Individual
-AC00066,HH0028,Taxable,Trust
-AC00067,HH0029,Retirement,Roth IRA
-AC00068,HH0029,Taxable,Individual
-AC00069,HH0029,Retirement,Roth IRA
-AC00070,HH0029,Taxable,Joint
-AC00071,HH0029,Retirement,Roth IRA
-AC00072,HH0030,Taxable,Joint
-AC00073,HH0030,Taxable,Individual
-AC00074,HH0030,Retirement,Traditional IRA
-AC00075,HH0031,Retirement,Traditional IRA
-AC00076,HH0031,Taxable,Trust
-AC00077,HH0031,Retirement,Roth IRA
-AC00078,HH0032,Taxable,Individual
-AC00079,HH0033,Taxable,Individual
-AC00080,HH0034,Retirement,Roth IRA
-AC00081,HH0035,Retirement,Roth IRA
-AC00082,HH0035,Taxable,Joint
-AC00083,HH0035,Taxable,Joint
-AC00084,HH0035,Taxable,Joint
-AC00085,HH0036,Taxable,Trust
-AC00086,HH0036,Retirement,Roth IRA
-AC00087,HH0037,Retirement,Traditional IRA
-AC00088,HH0037,Taxable,Trust
-AC00089,HH0038,Taxable,Trust
-AC00090,HH0038,Retirement,Traditional IRA
-AC00091,HH0038,Retirement,Rollover IRA
-AC00092,HH0039,Taxable,Individual
-AC00093,HH0039,Taxable,Trust
-AC00094,HH0039,Taxable,Joint
-AC00095,HH0040,Retirement,Roth IRA
-AC00096,HH0040,Taxable,Individual
-AC00097,HH0041,Retirement,Rollover IRA
-AC00098,HH0042,Taxable,Individual
-AC00099,HH0042,Retirement,Traditional IRA
-AC00100,HH0043,Taxable,Trust
-AC00101,HH0043,Taxable,Individual
-AC00102,HH0043,Retirement,Rollover IRA
-AC00103,HH0044,Taxable,Individual
-AC00104,HH0044,Taxable,Trust
-AC00105,HH0045,Retirement,Traditional IRA
-AC00106,HH0045,Retirement,Traditional IRA
-AC00107,HH0045,Retirement,Rollover IRA
-AC00108,HH0046,Taxable,Trust
-AC00109,HH0047,Retirement,Rollover IRA
-AC00110,HH0047,Retirement,Roth IRA
-AC00111,HH0047,Taxable,Trust
-AC00112,HH0047,Retirement,Rollover IRA
-AC00113,HH0048,Retirement,Traditional IRA
-AC00114,HH0048,Taxable,Trust
-AC00115,HH0048,Retirement,Roth IRA
-AC00116,HH0048,Retirement,Traditional IRA
-AC00117,HH0048,Retirement,Traditional IRA
-AC00118,HH0049,Retirement,Rollover IRA
-AC00119,HH0050,Retirement,Roth IRA
-AC00120,HH0050,Retirement,Rollover IRA
-AC00121,HH0051,Taxable,Trust
-AC00122,HH0051,Taxable,Individual
-AC00123,HH0052,Retirement,Rollover IRA
-AC00124,HH0052,Taxable,Joint
-AC00125,HH0052,Taxable,Individual
-AC00126,HH0052,Retirement,Traditional IRA
-AC00127,HH0053,Retirement,Rollover IRA
-AC00128,HH0053,Taxable,Trust
-AC00129,HH0054,Retirement,Traditional IRA
-AC00130,HH0054,Taxable,Trust
-AC00131,HH0054,Taxable,Individual
-AC00132,HH0055,Retirement,Roth IRA
-AC00133,HH0056,Taxable,Joint
-AC00134,HH0057,Taxable,Individual
-AC00135,HH0057,Taxable,Trust
-AC00136,HH0057,Taxable,Trust
-AC00137,HH0058,Taxable,Individual
-AC00138,HH0058,Retirement,Traditional IRA
-AC00139,HH0058,Taxable,Trust
-AC00140,HH0059,Retirement,Rollover IRA
-AC00141,HH0059,Retirement,Roth IRA
-AC00142,HH0059,Taxable,Trust
-AC00143,HH0059,Retirement,Roth IRA
-AC00144,HH0060,Retirement,Rollover IRA
-AC00145,HH0060,Retirement,Rollover IRA
-AC00146,HH0060,Retirement,Roth IRA
-AC00147,HH0060,Taxable,Trust
-AC00148,HH0061,Taxable,Individual
-AC00149,HH0061,Retirement,Roth IRA
-AC00150,HH0061,Retirement,Rollover IRA
-AC00151,HH0062,Taxable,Joint
-AC00152,HH0062,Taxable,Trust
-AC00153,HH0063,Taxable,Trust
-AC00154,HH0063,Retirement,Rollover IRA
-AC00155,HH0063,Taxable,Individual
-AC00156,HH0063,Retirement,Rollover IRA
-AC00157,HH0064,Retirement,Roth IRA
-AC00158,HH0064,Taxable,Individual
-AC00159,HH0064,Retirement,Roth IRA
-AC00160,HH0065,Retirement,Roth IRA
-AC00161,HH0065,Taxable,Individual
-AC00162,HH0065,Retirement,Rollover IRA
-AC00163,HH0065,Retirement,Rollover IRA
-AC00164,HH0066,Retirement,Rollover IRA
-AC00165,HH0066,Retirement,Roth IRA
-AC00166,HH0066,Retirement,Rollover IRA
-AC00167,HH0066,Retirement,Rollover IRA
-AC00168,HH0066,Retirement,Rollover IRA
-AC00169,HH0066,Taxable,Trust
-AC00170,HH0066,Taxable,Joint
-AC00171,HH0067,Retirement,Rollover IRA
-AC00172,HH0067,Taxable,Joint
-AC00173,HH0068,Retirement,Roth IRA
-AC00174,HH0068,Retirement,Rollover IRA
-AC00175,HH0068,Taxable,Trust
-AC00176,HH0069,Taxable,Joint
-AC00177,HH0069,Retirement,Traditional IRA
-AC00178,HH0069,Taxable,Trust
-AC00179,HH0070,Retirement,Roth IRA
-AC00180,HH0071,Retirement,Traditional IRA
-AC00181,HH0071,Retirement,Roth IRA
-AC00182,HH0071,Retirement,Rollover IRA
-AC00183,HH0072,Taxable,Individual
-AC00184,HH0072,Retirement,Rollover IRA
-AC00185,HH0073,Retirement,Traditional IRA
-AC00186,HH0073,Taxable,Joint
-AC00187,HH0074,Taxable,Trust
-AC00188,HH0075,Retirement,Traditional IRA
-AC00189,HH0075,Retirement,Traditional IRA
-AC00190,HH0075,Taxable,Individual
-AC00191,HH0076,Taxable,Joint
-AC00192,HH0076,Retirement,Roth IRA
-AC00193,HH0076,Retirement,Roth IRA
-AC00194,HH0077,Retirement,Rollover IRA
-AC00195,HH0077,Retirement,Roth IRA
-AC00196,HH0078,Taxable,Individual
-AC00197,HH0079,Taxable,Joint
-AC00198,HH0079,Retirement,Roth IRA
-AC00199,HH0080,Taxable,Individual
-AC00200,HH0081,Retirement,Traditional IRA
-AC00201,HH0081,Taxable,Joint
-AC00202,HH0082,Taxable,Trust
-AC00203,HH0082,Taxable,Trust
-AC00204,HH0083,Taxable,Trust
-AC00205,HH0083,Retirement,Rollover IRA
-AC00206,HH0083,Taxable,Trust
-AC00207,HH0083,Taxable,Joint
-AC00208,HH0084,Retirement,Rollover IRA
-AC00209,HH0084,Taxable,Joint
-AC00210,HH0085,Taxable,Individual
-AC00211,HH0085,Taxable,Joint
-AC00212,HH0085,Retirement,Roth IRA
-AC00213,HH0086,Retirement,Roth IRA
-AC00214,HH0086,Retirement,Rollover IRA
-AC00215,HH0086,Taxable,Individual
-AC00216,HH0086,Taxable,Joint
-AC00217,HH0087,Taxable,Trust
-AC00218,HH0087,Retirement,Rollover IRA
-AC00219,HH0088,Retirement,Roth IRA
-AC00220,HH0088,Retirement,Rollover IRA
-AC00221,HH0088,Taxable,Individual
-AC00222,HH0088,Retirement,Roth IRA
-AC00223,HH0089,Retirement,Roth IRA
-AC00224,HH0090,Retirement,Roth IRA
-AC00225,HH0090,Taxable,Individual
-AC00226,HH0091,Taxable,Individual
-AC00227,HH0092,Retirement,Traditional IRA
-AC00228,HH0092,Retirement,Roth IRA
-AC00229,HH0092,Retirement,Traditional IRA
-AC00230,HH0093,Taxable,Individual
-AC00231,HH0093,Retirement,Rollover IRA
-AC00232,HH0093,Taxable,Joint
-AC00233,HH0093,Retirement,Roth IRA
-AC00234,HH0093,Taxable,Trust
-AC00235,HH0094,Retirement,Roth IRA
-AC00236,HH0094,Taxable,Trust
-AC00237,HH0094,Taxable,Individual
-AC00238,HH0095,Retirement,Traditional IRA
-AC00239,HH0095,Retirement,Roth IRA
-AC00240,HH0095,Taxable,Individual
-AC00241,HH0096,Retirement,Traditional IRA
-AC00242,HH0096,Taxable,Individual
-AC00243,HH0097,Taxable,Trust
-AC00244,HH0097,Retirement,Rollover IRA
-AC00245,HH0097,Retirement,Roth IRA
-AC00246,HH0097,Taxable,Trust
-AC00247,HH0098,Taxable,Trust
-AC00248,HH0098,Taxable,Individual
-AC00249,HH0099,Taxable,Joint
-AC00250,HH0099,Taxable,Individual
-AC00251,HH0100,Retirement,Rollover IRA
-AC00252,HH0100,Retirement,Roth IRA
-AC00253,HH0100,Taxable,Trust
-AC00254,HH0100,Taxable,Trust
-AC00255,HH0100,Taxable,Trust
-AC00256,HH0100,Taxable,Individual
-AC00257,HH0101,Taxable,Individual
-AC00258,HH0101,Taxable,Trust
-AC00259,HH0102,Retirement,Traditional IRA
-AC00260,HH0102,Retirement,Rollover IRA
-AC00261,HH0103,Taxable,Trust
-AC00262,HH0104,Taxable,Joint
-AC00263,HH0105,Taxable,Joint
-AC00264,HH0105,Taxable,Trust
-AC00265,HH0105,Retirement,Roth IRA
-AC00266,HH0106,Taxable,Trust
-AC00267,HH0106,Retirement,Rollover IRA
-AC00268,HH0107,Retirement,Roth IRA
-AC00269,HH0107,Retirement,Traditional IRA
-AC00270,HH0107,Retirement,Traditional IRA
-AC00271,HH0107,Retirement,Traditional IRA
-AC00272,HH0107,Retirement,Traditional IRA
-AC00273,HH0108,Taxable,Individual
-AC00274,HH0109,Taxable,Individual
-AC00275,HH0109,Taxable,Trust
-AC00276,HH0109,Retirement,Roth IRA
-AC00277,HH0110,Retirement,Traditional IRA
-AC00278,HH0110,Retirement,Rollover IRA
-AC00279,HH0110,Retirement,Roth IRA
-AC00280,HH0111,Taxable,Trust
-AC00281,HH0111,Retirement,Traditional IRA
-AC00282,HH0111,Taxable,Joint
-AC00283,HH0112,Retirement,Rollover IRA
-AC00284,HH0112,Retirement,Traditional IRA
-AC00285,HH0113,Retirement,Traditional IRA
-AC00286,HH0113,Taxable,Individual
-AC00287,HH0113,Retirement,Rollover IRA
-AC00288,HH0114,Retirement,Roth IRA
-AC00289,HH0114,Taxable,Trust
-AC00290,HH0114,Retirement,Rollover IRA
-AC00291,HH0115,Taxable,Trust
-AC00292,HH0115,Retirement,Roth IRA
-AC00293,HH0115,Retirement,Rollover IRA
-AC00294,HH0115,Retirement,Rollover IRA
-AC00295,HH0116,Retirement,Traditional IRA
-AC00296,HH0116,Taxable,Individual
-AC00297,HH0117,Taxable,Trust
-AC00298,HH0117,Retirement,Rollover IRA
-AC00299,HH0118,Taxable,Individual
-AC00300,HH0118,Taxable,Joint
-AC00301,HH0118,Taxable,Trust
-AC00302,HH0119,Taxable,Trust
-AC00303,HH0119,Taxable,Individual
-AC00304,HH0120,Retirement,Traditional IRA
-AC00305,HH0121,Taxable,Joint
-AC00306,HH0121,Taxable,Joint
-AC00307,HH0121,Taxable,Individual
-AC00308,HH0121,Taxable,Trust
-AC00309,HH0121,Taxable,Individual
-AC00310,HH0122,Taxable,Joint
-AC00311,HH0123,Taxable,Trust
-AC00312,HH0123,Retirement,Rollover IRA
-AC00313,HH0124,Retirement,Roth IRA
-AC00314,HH0124,Taxable,Individual
-AC00315,HH0124,Retirement,Rollover IRA
-AC00316,HH0125,Retirement,Rollover IRA
-AC00317,HH0126,Taxable,Trust
-AC00318,HH0127,Retirement,Traditional IRA
-AC00319,HH0128,Taxable,Trust
-AC00320,HH0129,Taxable,Joint
-AC00321,HH0129,Taxable,Trust
-AC00322,HH0130,Retirement,Roth IRA
-AC00323,HH0130,Retirement,Roth IRA
-AC00324,HH0130,Taxable,Joint
-AC00325,HH0130,Retirement,Rollover IRA
-AC00326,HH0131,Retirement,Rollover IRA
-AC00327,HH0131,Taxable,Individual
-AC00328,HH0132,Taxable,Joint
-AC00329,HH0132,Retirement,Traditional IRA
-AC00330,HH0133,Taxable,Trust
-AC00331,HH0133,Retirement,Traditional IRA
-AC00332,HH0133,Taxable,Individual
-AC00333,HH0134,Retirement,Traditional IRA
-AC00334,HH0134,Taxable,Individual
-AC00335,HH0135,Retirement,Rollover IRA
-AC00336,HH0135,Taxable,Individual
-AC00337,HH0136,Retirement,Roth IRA
-AC00338,HH0136,Taxable,Joint
-AC00339,HH0137,Taxable,Trust
-AC00340,HH0137,Retirement,Roth IRA
-AC00341,HH0138,Taxable,Trust
-AC00342,HH0138,Taxable,Individual
-AC00343,HH0139,Retirement,Traditional IRA
-AC00344,HH0140,Retirement,Roth IRA
-AC00345,HH0140,Taxable,Individual
-AC00346,HH0140,Retirement,Rollover IRA
-AC00347,HH0140,Taxable,Individual
-AC00348,HH0141,Taxable,Individual
-AC00349,HH0141,Taxable,Joint
-AC00350,HH0141,Retirement,Roth IRA
-AC00351,HH0141,Taxable,Trust
-AC00352,HH0141,Retirement,Traditional IRA
-AC00353,HH0142,Taxable,Individual
-AC00354,HH0142,Retirement,Roth IRA
-AC00355,HH0142,Retirement,Traditional IRA
-AC00356,HH0142,Retirement,Traditional IRA
-AC00357,HH0143,Retirement,Traditional IRA
-AC00358,HH0144,Retirement,Rollover IRA
-AC00359,HH0144,Retirement,Traditional IRA
-AC00360,HH0144,Retirement,Traditional IRA
-AC00361,HH0145,Taxable,Joint
-AC00362,HH0145,Taxable,Trust
-AC00363,HH0145,Taxable,Individual
-AC00364,HH0146,Retirement,Rollover IRA
-AC00365,HH0147,Retirement,Rollover IRA
-AC00366,HH0147,Taxable,Trust
-AC00367,HH0147,Taxable,Joint
-AC00368,HH0147,Taxable,Trust
-AC00369,HH0148,Taxable,Trust
-AC00370,HH0148,Retirement,Rollover IRA
-AC00371,HH0148,Retirement,Roth IRA
-AC00372,HH0149,Retirement,Traditional IRA
-AC00373,HH0150,Retirement,Rollover IRA
-AC00374,HH0150,Retirement,Rollover IRA
-AC00375,HH0150,Taxable,Joint
-AC00376,HH0150,Taxable,Individual
-AC00377,HH0150,Taxable,Trust
-AC00378,HH0151,Retirement,Roth IRA
-AC00379,HH0152,Retirement,Traditional IRA
-AC00380,HH0152,Taxable,Trust
-AC00381,HH0153,Taxable,Trust
-AC00382,HH0154,Taxable,Joint
-AC00383,HH0155,Taxable,Trust
-AC00384,HH0155,Taxable,Individual
-AC00385,HH0155,Retirement,Rollover IRA
-AC00386,HH0155,Taxable,Trust
-AC00387,HH0155,Taxable,Joint
-AC00388,HH0156,Taxable,Joint
-AC00389,HH0156,Taxable,Joint
-AC00390,HH0156,Taxable,Individual
-AC00391,HH0157,Retirement,Traditional IRA
-AC00392,HH0157,Retirement,Roth IRA
-AC00393,HH0158,Retirement,Traditional IRA
-AC00394,HH0158,Retirement,Traditional IRA
-AC00395,HH0158,Retirement,Traditional IRA
-AC00396,HH0159,Taxable,Joint
-AC00397,HH0159,Taxable,Individual
-AC00398,HH0159,Taxable,Joint
-AC00399,HH0159,Retirement,Rollover IRA
-AC00400,HH0160,Retirement,Roth IRA
-AC00401,HH0160,Taxable,Individual
-AC00402,HH0160,Taxable,Individual
-AC00403,HH0160,Retirement,Traditional IRA
-AC00404,HH0161,Retirement,Traditional IRA
-AC00405,HH0161,Retirement,Rollover IRA
-AC00406,HH0161,Taxable,Individual
-AC00407,HH0161,Taxable,Individual
-AC00408,HH0162,Retirement,Traditional IRA
-AC00409,HH0162,Taxable,Individual
-AC00410,HH0162,Retirement,Roth IRA
-AC00411,HH0162,Retirement,Traditional IRA
-AC00412,HH0163,Taxable,Joint
-AC00413,HH0163,Taxable,Joint
-AC00414,HH0163,Retirement,Roth IRA
-AC00415,HH0164,Taxable,Trust
-AC00416,HH0164,Retirement,Traditional IRA
-AC00417,HH0165,Retirement,Rollover IRA
-AC00418,HH0165,Retirement,Rollover IRA
-AC00419,HH0165,Taxable,Trust
-AC00420,HH0165,Taxable,Joint
-AC00421,HH0166,Retirement,Roth IRA
-AC00422,HH0167,Retirement,Rollover IRA
-AC00423,HH0168,Taxable,Joint
-AC00424,HH0168,Retirement,Traditional IRA
-AC00425,HH0169,Taxable,Trust
-AC00426,HH0169,Retirement,Rollover IRA
-AC00427,HH0170,Retirement,Roth IRA
-AC00428,HH0170,Taxable,Joint
-AC00429,HH0170,Taxable,Trust
-AC00430,HH0171,Taxable,Joint
-AC00431,HH0171,Retirement,Roth IRA
-AC00432,HH0171,Taxable,Trust
-AC00433,HH0171,Retirement,Traditional IRA
-AC00434,HH0172,Retirement,Roth IRA
-AC00435,HH0172,Taxable,Joint
-AC00436,HH0173,Taxable,Joint
-AC00437,HH0173,Retirement,Rollover IRA
-AC00438,HH0174,Retirement,Traditional IRA
-AC00439,HH0174,Retirement,Traditional IRA
-AC00440,HH0175,Taxable,Joint
-AC00441,HH0175,Taxable,Trust
-AC00442,HH0175,Taxable,Individual
-AC00443,HH0176,Taxable,Individual
-AC00444,HH0177,Taxable,Joint
-AC00445,HH0178,Retirement,Roth IRA
-AC00446,HH0178,Retirement,Roth IRA
-AC00447,HH0178,Taxable,Joint
-AC00448,HH0179,Retirement,Roth IRA
-AC00449,HH0179,Taxable,Individual
-AC00450,HH0180,Taxable,Individual
-AC00451,HH0180,Retirement,Traditional IRA
-AC00452,HH0181,Taxable,Individual
-AC00453,HH0181,Retirement,Traditional IRA
-AC00454,HH0182,Taxable,Individual
-AC00455,HH0183,Taxable,Joint
-AC00456,HH0183,Retirement,Roth IRA
-AC00457,HH0183,Taxable,Trust
-AC00458,HH0184,Retirement,Rollover IRA
-AC00459,HH0184,Taxable,Joint
-AC00460,HH0185,Retirement,Traditional IRA
-AC00461,HH0185,Taxable,Trust
-AC00462,HH0186,Taxable,Trust
-AC00463,HH0186,Retirement,Traditional IRA
-AC00464,HH0186,Retirement,Roth IRA
-AC00465,HH0186,Retirement,Roth IRA
-AC00466,HH0187,Taxable,Trust
-AC00467,HH0187,Retirement,Rollover IRA
-AC00468,HH0187,Retirement,Traditional IRA
-AC00469,HH0188,Taxable,Individual
-AC00470,HH0189,Taxable,Trust
-AC00471,HH0189,Retirement,Roth IRA
-AC00472,HH0189,Taxable,Trust
-AC00473,HH0190,Taxable,Individual
-AC00474,HH0191,Retirement,Traditional IRA
-AC00475,HH0192,Taxable,Joint
-AC00476,HH0192,Retirement,Roth IRA
-AC00477,HH0192,Retirement,Traditional IRA
-AC00478,HH0193,Taxable,Individual
-AC00479,HH0194,Retirement,Traditional IRA
-AC00480,HH0194,Retirement,Traditional IRA
-AC00481,HH0195,Retirement,Roth IRA
-AC00482,HH0195,Retirement,Roth IRA
-AC00483,HH0195,Retirement,Traditional IRA
-AC00484,HH0195,Retirement,Traditional IRA
-AC00485,HH0196,Retirement,Traditional IRA
-AC00486,HH0196,Retirement,Roth IRA
-AC00487,HH0196,Retirement,Traditional IRA
-AC00488,HH0197,Taxable,Individual
-AC00489,HH0197,Retirement,Roth IRA
-AC00490,HH0197,Taxable,Joint
-AC00491,HH0197,Taxable,Joint
-AC00492,HH0198,Retirement,Rollover IRA
-AC00493,HH0198,Taxable,Trust
-AC00494,HH0198,Retirement,Rollover IRA
-AC00495,HH0198,Retirement,Roth IRA
-AC00496,HH0199,Retirement,Rollover IRA
-AC00497,HH0199,Taxable,Trust
-AC00498,HH0200,Retirement,Rollover IRA
-AC00499,HH0200,Retirement,Roth IRA
-AC00500,HH0200,Retirement,Roth IRA
-AC00501,HH0201,Taxable,Trust
-AC00502,HH0201,Taxable,Trust
-AC00503,HH0202,Taxable,Trust
-AC00504,HH0202,Retirement,Traditional IRA
-AC00505,HH0202,Retirement,Roth IRA
-AC00506,HH0203,Retirement,Rollover IRA
-AC00507,HH0203,Retirement,Rollover IRA
-AC00508,HH0204,Retirement,Rollover IRA
-AC00509,HH0205,Taxable,Joint
-AC00510,HH0206,Taxable,Trust
-AC00511,HH0206,Taxable,Trust
-AC00512,HH0206,Retirement,Roth IRA
-AC00513,HH0207,Taxable,Joint
-AC00514,HH0208,Retirement,Traditional IRA
-AC00515,HH0208,Retirement,Traditional IRA
-AC00516,HH0208,Taxable,Trust
-AC00517,HH0209,Taxable,Individual
-AC00518,HH0209,Retirement,Traditional IRA
-AC00519,HH0209,Retirement,Traditional IRA
-AC00520,HH0209,Retirement,Roth IRA
-AC00521,HH0210,Taxable,Individual
-AC00522,HH0210,Taxable,Trust
-AC00523,HH0210,Retirement,Rollover IRA
-AC00524,HH0211,Taxable,Trust
-AC00525,HH0211,Taxable,Joint
-AC00526,HH0212,Retirement,Rollover IRA
-AC00527,HH0213,Taxable,Individual
-AC00528,HH0213,Taxable,Individual
-AC00529,HH0213,Retirement,Rollover IRA
-AC00530,HH0213,Taxable,Joint
-AC00531,HH0214,Retirement,Traditional IRA
-AC00532,HH0214,Taxable,Joint
-AC00533,HH0214,Taxable,Joint
-AC00534,HH0215,Taxable,Trust
-AC00535,HH0215,Taxable,Joint
-AC00536,HH0216,Retirement,Roth IRA
-AC00537,HH0216,Taxable,Individual
-AC00538,HH0216,Retirement,Rollover IRA
-AC00539,HH0216,Retirement,Traditional IRA
-AC00540,HH0216,Retirement,Rollover IRA
-AC00541,HH0217,Taxable,Trust
-AC00542,HH0218,Taxable,Trust
-AC00543,HH0218,Retirement,Traditional IRA
-AC00544,HH0219,Taxable,Individual
-AC00545,HH0220,Retirement,Traditional IRA
-AC00546,HH0221,Taxable,Joint
-AC00547,HH0221,Taxable,Joint
-AC00548,HH0222,Retirement,Rollover IRA
-AC00549,HH0222,Taxable,Trust
-AC00550,HH0222,Retirement,Roth IRA
-AC00551,HH0223,Taxable,Joint
-AC00552,HH0223,Retirement,Rollover IRA
-AC00553,HH0224,Retirement,Rollover IRA
-AC00554,HH0224,Retirement,Traditional IRA
-AC00555,HH0224,Taxable,Individual
-AC00556,HH0225,Taxable,Individual
-AC00557,HH0225,Taxable,Individual
-AC00558,HH0225,Taxable,Joint
-AC00559,HH0226,Retirement,Traditional IRA
-AC00560,HH0226,Taxable,Trust
-AC00561,HH0226,Retirement,Roth IRA
-AC00562,HH0226,Retirement,Roth IRA
-AC00563,HH0227,Retirement,Traditional IRA
-AC00564,HH0228,Retirement,Roth IRA
-AC00565,HH0228,Taxable,Trust
-AC00566,HH0228,Taxable,Joint
-AC00567,HH0229,Taxable,Joint
-AC00568,HH0230,Retirement,Rollover IRA
-AC00569,HH0230,Retirement,Rollover IRA
-AC00570,HH0230,Retirement,Traditional IRA
-AC00571,HH0231,Retirement,Roth IRA
-AC00572,HH0231,Retirement,Traditional IRA
-AC00573,HH0232,Retirement,Traditional IRA
-AC00574,HH0232,Retirement,Roth IRA
-AC00575,HH0232,Taxable,Trust
-AC00576,HH0233,Taxable,Individual
-AC00577,HH0234,Taxable,Trust
-AC00578,HH0234,Retirement,Traditional IRA
-AC00579,HH0234,Taxable,Joint
-AC00580,HH0235,Taxable,Joint
-AC00581,HH0236,Taxable,Trust
-AC00582,HH0237,Retirement,Rollover IRA
-AC00583,HH0237,Retirement,Rollover IRA
-AC00584,HH0237,Taxable,Joint
-AC00585,HH0238,Retirement,Traditional IRA
-AC00586,HH0238,Taxable,Joint
-AC00587,HH0239,Retirement,Traditional IRA
-AC00588,HH0239,Taxable,Trust
-AC00589,HH0239,Retirement,Traditional IRA
-AC00590,HH0240,Taxable,Trust
-AC00591,HH0240,Taxable,Individual
-AC00592,HH0240,Retirement,Rollover IRA
-AC00593,HH0241,Retirement,Rollover IRA
-AC00594,HH0241,Retirement,Roth IRA
-AC00595,HH0241,Retirement,Traditional IRA
-AC00596,HH0242,Taxable,Joint
-AC00597,HH0242,Retirement,Rollover IRA
-AC00598,HH0242,Taxable,Individual
-AC00599,HH0243,Retirement,Rollover IRA
-AC00600,HH0243,Taxable,Joint
-AC00601,HH0243,Retirement,Roth IRA
-AC00602,HH0244,Taxable,Individual
-AC00603,HH0244,Retirement,Traditional IRA
-AC00604,HH0244,Taxable,Joint
-AC00605,HH0244,Retirement,Roth IRA
-AC00606,HH0245,Retirement,Rollover IRA
-AC00607,HH0246,Taxable,Individual
-AC00608,HH0246,Retirement,Traditional IRA
-AC00609,HH0246,Retirement,Roth IRA
-AC00610,HH0247,Retirement,Roth IRA
-AC00611,HH0247,Retirement,Traditional IRA
-AC00612,HH0247,Retirement,Roth IRA
-AC00613,HH0248,Taxable,Trust
-AC00614,HH0249,Taxable,Joint
-AC00615,HH0249,Retirement,Roth IRA
-AC00616,HH0250,Retirement,Traditional IRA
-AC00617,HH0250,Retirement,Roth IRA
-AC00618,HH0251,Taxable,Joint
-AC00619,HH0251,Retirement,Rollover IRA
-AC00620,HH0251,Retirement,Rollover IRA
-AC00621,HH0252,Retirement,Roth IRA
-AC00622,HH0252,Taxable,Individual
-AC00623,HH0253,Retirement,Roth IRA
-AC00624,HH0253,Retirement,Roth IRA
-AC00625,HH0253,Retirement,Rollover IRA
-AC00626,HH0254,Taxable,Joint
-AC00627,HH0254,Retirement,Traditional IRA
-AC00628,HH0254,Retirement,Traditional IRA
-AC00629,HH0255,Taxable,Joint
-AC00630,HH0255,Taxable,Individual
-AC00631,HH0255,Taxable,Trust
-AC00632,HH0256,Retirement,Roth IRA
-AC00633,HH0256,Taxable,Joint
-AC00634,HH0257,Taxable,Joint
-AC00635,HH0257,Retirement,Traditional IRA
-AC00636,HH0257,Taxable,Individual
-AC00637,HH0258,Retirement,Traditional IRA
-AC00638,HH0258,Taxable,Joint
-AC00639,HH0258,Taxable,Joint
-AC00640,HH0259,Taxable,Joint
-AC00641,HH0260,Retirement,Traditional IRA
-AC00642,HH0261,Taxable,Individual
-AC00643,HH0261,Retirement,Rollover IRA
-AC00644,HH0262,Taxable,Trust
-AC00645,HH0262,Taxable,Trust
-AC00646,HH0262,Taxable,Individual
-AC00647,HH0262,Taxable,Trust
-AC00648,HH0262,Retirement,Traditional IRA
-AC00649,HH0263,Taxable,Joint
-AC00650,HH0263,Taxable,Individual
-AC00651,HH0264,Taxable,Joint
-AC00652,HH0265,Taxable,Individual
-AC00653,HH0266,Taxable,Joint
-AC00654,HH0267,Retirement,Roth IRA
-AC00655,HH0267,Taxable,Individual
-AC00656,HH0268,Retirement,Traditional IRA
-AC00657,HH0268,Retirement,Rollover IRA
-AC00658,HH0268,Retirement,Traditional IRA
-AC00659,HH0269,Taxable,Individual
-AC00660,HH0269,Retirement,Roth IRA
-AC00661,HH0270,Retirement,Traditional IRA
-AC00662,HH0270,Taxable,Individual
-AC00663,HH0270,Retirement,Rollover IRA
-AC00664,HH0270,Retirement,Traditional IRA
-AC00665,HH0271,Retirement,Roth IRA
-AC00666,HH0272,Retirement,Rollover IRA
-AC00667,HH0272,Retirement,Rollover IRA
-AC00668,HH0273,Taxable,Joint
-AC00669,HH0273,Taxable,Individual
-AC00670,HH0273,Retirement,Traditional IRA
-AC00671,HH0274,Taxable,Joint
-AC00672,HH0274,Retirement,Rollover IRA
-AC00673,HH0274,Retirement,Traditional IRA
-AC00674,HH0275,Taxable,Individual
-AC00675,HH0275,Taxable,Joint
-AC00676,HH0275,Retirement,Traditional IRA
-AC00677,HH0275,Taxable,Trust
-AC00678,HH0276,Retirement,Traditional IRA
-AC00679,HH0276,Taxable,Joint
-AC00680,HH0277,Retirement,Roth IRA
-AC00681,HH0277,Retirement,Roth IRA
-AC00682,HH0278,Retirement,Rollover IRA
-AC00683,HH0278,Retirement,Traditional IRA
-AC00684,HH0278,Taxable,Trust
-AC00685,HH0279,Retirement,Rollover IRA
-AC00686,HH0280,Taxable,Trust
-AC00687,HH0280,Taxable,Trust
-AC00688,HH0280,Retirement,Rollover IRA
-AC00689,HH0280,Retirement,Rollover IRA
-AC00690,HH0281,Retirement,Rollover IRA
-AC00691,HH0281,Taxable,Joint
-AC00692,HH0282,Taxable,Joint
-AC00693,HH0283,Taxable,Trust
-AC00694,HH0283,Taxable,Individual
-AC00695,HH0283,Retirement,Traditional IRA
-AC00696,HH0284,Retirement,Rollover IRA
-AC00697,HH0284,Taxable,Joint
-AC00698,HH0284,Retirement,Roth IRA
-AC00699,HH0285,Retirement,Roth IRA
-AC00700,HH0285,Retirement,Rollover IRA
-AC00701,HH0285,Taxable,Trust
-AC00702,HH0285,Retirement,Roth IRA
-AC00703,HH0286,Taxable,Trust
-AC00704,HH0286,Retirement,Traditional IRA
-AC00705,HH0286,Retirement,Roth IRA
-AC00706,HH0286,Retirement,Traditional IRA
-AC00707,HH0287,Taxable,Individual
-AC00708,HH0287,Taxable,Trust
-AC00709,HH0288,Retirement,Roth IRA
-AC00710,HH0288,Taxable,Joint
-AC00711,HH0288,Taxable,Trust
-AC00712,HH0289,Retirement,Rollover IRA
-AC00713,HH0289,Retirement,Rollover IRA
-AC00714,HH0289,Retirement,Rollover IRA
-AC00715,HH0289,Retirement,Rollover IRA
-AC00716,HH0289,Retirement,Traditional IRA
-AC00717,HH0289,Taxable,Individual
-AC00718,HH0289,Taxable,Joint
-AC00719,HH0289,Retirement,Rollover IRA
-AC00720,HH0290,Retirement,Roth IRA
-AC00721,HH0290,Taxable,Trust
-AC00722,HH0291,Retirement,Rollover IRA
-AC00723,HH0291,Taxable,Individual
-AC00724,HH0292,Retirement,Rollover IRA
-AC00725,HH0292,Retirement,Roth IRA
-AC00726,HH0292,Retirement,Traditional IRA
-AC00727,HH0292,Taxable,Trust
-AC00728,HH0293,Taxable,Individual
-AC00729,HH0294,Taxable,Individual
-AC00730,HH0294,Taxable,Joint
-AC00731,HH0294,Retirement,Traditional IRA
-AC00732,HH0294,Retirement,Rollover IRA
-AC00733,HH0295,Taxable,Trust
-AC00734,HH0295,Retirement,Traditional IRA
-AC00735,HH0296,Taxable,Individual
-AC00736,HH0296,Taxable,Trust
-AC00737,HH0296,Retirement,Rollover IRA
-AC00738,HH0296,Taxable,Joint
-AC00739,HH0297,Retirement,Roth IRA
-AC00740,HH0297,Taxable,Individual
-AC00741,HH0297,Taxable,Trust
-AC00742,HH0298,Taxable,Individual
-AC00743,HH0298,Taxable,Trust
-AC00744,HH0298,Retirement,Rollover IRA
-AC00745,HH0299,Retirement,Traditional IRA
-AC00746,HH0299,Retirement,Roth IRA
-AC00747,HH0299,Retirement,Rollover IRA
-AC00748,HH0300,Retirement,Roth IRA
-AC00749,HH0301,Taxable,Joint
-AC00750,HH0301,Retirement,Roth IRA
-AC00751,HH0301,Taxable,Joint
-AC00752,HH0302,Retirement,Traditional IRA
-AC00753,HH0302,Taxable,Individual
-AC00754,HH0302,Retirement,Traditional IRA
-AC00755,HH0302,Retirement,Roth IRA
-AC00756,HH0303,Taxable,Trust
-AC00757,HH0303,Retirement,Roth IRA
-AC00758,HH0303,Taxable,Trust
-AC00759,HH0303,Taxable,Trust
-AC00760,HH0303,Taxable,Trust
-AC00761,HH0304,Taxable,Individual
-AC00762,HH0304,Taxable,Joint
-AC00763,HH0304,Retirement,Rollover IRA
-AC00764,HH0304,Taxable,Trust
-AC00765,HH0304,Taxable,Joint
-AC00766,HH0305,Taxable,Individual
-AC00767,HH0305,Retirement,Rollover IRA
-AC00768,HH0305,Retirement,Traditional IRA
-AC00769,HH0306,Taxable,Individual
-AC00770,HH0306,Retirement,Roth IRA
-AC00771,HH0306,Retirement,Roth IRA
-AC00772,HH0307,Retirement,Roth IRA
-AC00773,HH0307,Retirement,Roth IRA
-AC00774,HH0308,Retirement,Rollover IRA
-AC00775,HH0308,Taxable,Individual
-AC00776,HH0308,Retirement,Roth IRA
-AC00777,HH0309,Retirement,Traditional IRA
-AC00778,HH0309,Retirement,Rollover IRA
-AC00779,HH0309,Retirement,Roth IRA
-AC00780,HH0310,Retirement,Roth IRA
-AC00781,HH0311,Retirement,Roth IRA
-AC00782,HH0312,Taxable,Trust
-AC00783,HH0312,Taxable,Trust
-AC00784,HH0312,Taxable,Individual
-AC00785,HH0313,Taxable,Trust
-AC00786,HH0313,Taxable,Trust
-AC00787,HH0314,Retirement,Traditional IRA
-AC00788,HH0314,Retirement,Rollover IRA
-AC00789,HH0315,Taxable,Individual
-AC00790,HH0316,Taxable,Trust
-AC00791,HH0316,Taxable,Trust
-AC00792,HH0316,Retirement,Roth IRA
-AC00793,HH0317,Retirement,Roth IRA
-AC00794,HH0317,Retirement,Rollover IRA
-AC00795,HH0317,Retirement,Roth IRA
-AC00796,HH0317,Taxable,Trust
-AC00797,HH0317,Taxable,Joint
-AC00798,HH0318,Taxable,Trust
-AC00799,HH0318,Taxable,Individual
-AC00800,HH0318,Retirement,Rollover IRA
-AC00801,HH0319,Taxable,Trust
-AC00802,HH0319,Retirement,Rollover IRA
-AC00803,HH0319,Taxable,Trust
-AC00804,HH0319,Taxable,Joint
-AC00805,HH0319,Taxable,Trust
-AC00806,HH0320,Retirement,Rollover IRA
-AC00807,HH0320,Taxable,Individual
-AC00808,HH0320,Retirement,Rollover IRA
-AC00809,HH0320,Retirement,Rollover IRA
-AC00810,HH0321,Taxable,Trust
-AC00811,HH0322,Retirement,Rollover IRA
-AC00812,HH0323,Retirement,Rollover IRA
-AC00813,HH0324,Retirement,Rollover IRA
-AC00814,HH0325,Retirement,Traditional IRA
-AC00815,HH0325,Retirement,Rollover IRA
-AC00816,HH0325,Taxable,Individual
-AC00817,HH0326,Retirement,Rollover IRA
-AC00818,HH0326,Taxable,Trust
-AC00819,HH0327,Taxable,Individual
-AC00820,HH0327,Retirement,Rollover IRA
-AC00821,HH0327,Taxable,Individual
-AC00822,HH0327,Retirement,Traditional IRA
-AC00823,HH0328,Retirement,Traditional IRA
-AC00824,HH0328,Taxable,Trust
-AC00825,HH0328,Taxable,Individual
-AC00826,HH0329,Retirement,Rollover IRA
-AC00827,HH0329,Taxable,Joint
-AC00828,HH0330,Taxable,Individual
-AC00829,HH0330,Retirement,Rollover IRA
-AC00830,HH0330,Retirement,Traditional IRA
-AC00831,HH0330,Retirement,Roth IRA
-AC00832,HH0330,Retirement,Roth IRA
-AC00833,HH0330,Retirement,Roth IRA
-AC00834,HH0331,Retirement,Roth IRA
-AC00835,HH0331,Retirement,Rollover IRA
-AC00836,HH0331,Taxable,Trust
-AC00837,HH0331,Taxable,Joint
-AC00838,HH0331,Retirement,Roth IRA
-AC00839,HH0332,Taxable,Joint
-AC00840,HH0332,Retirement,Roth IRA
-AC00841,HH0332,Retirement,Traditional IRA
-AC00842,HH0333,Taxable,Joint
-AC00843,HH0333,Taxable,Individual
-AC00844,HH0333,Taxable,Individual
-AC00845,HH0334,Taxable,Joint
-AC00846,HH0334,Retirement,Rollover IRA
-AC00847,HH0334,Taxable,Joint
-AC00848,HH0334,Taxable,Individual
-AC00849,HH0334,Taxable,Individual
-AC00850,HH0335,Taxable,Individual
-AC00851,HH0335,Retirement,Rollover IRA
-AC00852,HH0335,Retirement,Traditional IRA
-AC00853,HH0336,Retirement,Rollover IRA
-AC00854,HH0336,Taxable,Trust
-AC00855,HH0336,Retirement,Traditional IRA
-AC00856,HH0336,Taxable,Joint
-AC00857,HH0337,Retirement,Traditional IRA
-AC00858,HH0338,Taxable,Trust
-AC00859,HH0338,Retirement,Traditional IRA
-AC00860,HH0339,Taxable,Individual
-AC00861,HH0339,Taxable,Joint
-AC00862,HH0340,Taxable,Individual
-AC00863,HH0341,Retirement,Rollover IRA
-AC00864,HH0342,Taxable,Individual
-AC00865,HH0343,Taxable,Individual
-AC00866,HH0343,Retirement,Roth IRA
-AC00867,HH0344,Taxable,Individual
-AC00868,HH0345,Retirement,Roth IRA
-AC00869,HH0345,Retirement,Rollover IRA
-AC00870,HH0346,Retirement,Traditional IRA
-AC00871,HH0346,Retirement,Roth IRA
-AC00872,HH0346,Retirement,Traditional IRA
-AC00873,HH0347,Taxable,Individual
-AC00874,HH0347,Taxable,Individual
-AC00875,HH0347,Retirement,Rollover IRA
-AC00876,HH0348,Retirement,Roth IRA
-AC00877,HH0348,Retirement,Traditional IRA
-AC00878,HH0348,Taxable,Trust
-AC00879,HH0349,Retirement,Traditional IRA
-AC00880,HH0350,Retirement,Rollover IRA
-AC00881,HH0350,Taxable,Trust
-AC00882,HH0350,Taxable,Trust
-AC00883,HH0350,Taxable,Joint
-AC00884,HH0351,Retirement,Rollover IRA
-AC00885,HH0352,Taxable,Joint
-AC00886,HH0352,Taxable,Trust
-AC00887,HH0353,Retirement,Rollover IRA
-AC00888,HH0353,Taxable,Individual
-AC00889,HH0354,Retirement,Traditional IRA
-AC00890,HH0354,Retirement,Roth IRA
-AC00891,HH0354,Taxable,Joint
-AC00892,HH0354,Retirement,Rollover IRA
-AC00893,HH0355,Taxable,Trust
-AC00894,HH0355,Taxable,Individual
-AC00895,HH0355,Taxable,Individual
-AC00896,HH0355,Taxable,Trust
-AC00897,HH0355,Taxable,Individual
-AC00898,HH0355,Taxable,Joint
-AC00899,HH0355,Taxable,Joint
-AC00900,HH0356,Retirement,Roth IRA
-AC00901,HH0356,Retirement,Traditional IRA
-AC00902,HH0356,Retirement,Rollover IRA
-AC00903,HH0357,Taxable,Trust
-AC00904,HH0357,Taxable,Joint
-AC00905,HH0357,Taxable,Joint
-AC00906,HH0358,Taxable,Joint
-AC00907,HH0358,Retirement,Traditional IRA
-AC00908,HH0359,Retirement,Roth IRA
-AC00909,HH0359,Retirement,Traditional IRA
-AC00910,HH0359,Retirement,Rollover IRA
-AC00911,HH0360,Taxable,Individual
-AC00912,HH0361,Taxable,Individual
-AC00913,HH0361,Retirement,Rollover IRA
-AC00914,HH0362,Retirement,Traditional IRA
-AC00915,HH0362,Taxable,Trust
-AC00916,HH0362,Retirement,Roth IRA
-AC00917,HH0362,Retirement,Rollover IRA
-AC00918,HH0362,Taxable,Trust
-AC00919,HH0362,Taxable,Individual
-AC00920,HH0363,Taxable,Joint
-AC00921,HH0363,Retirement,Roth IRA
-AC00922,HH0363,Retirement,Roth IRA
-AC00923,HH0363,Taxable,Individual
-AC00924,HH0363,Taxable,Trust
-AC00925,HH0364,Retirement,Rollover IRA
-AC00926,HH0364,Taxable,Trust
-AC00927,HH0365,Retirement,Roth IRA
-AC00928,HH0365,Taxable,Trust
-AC00929,HH0366,Taxable,Individual
-AC00930,HH0367,Taxable,Joint
-AC00931,HH0367,Taxable,Joint
-AC00932,HH0368,Retirement,Rollover IRA
-AC00933,HH0369,Retirement,Roth IRA
-AC00934,HH0369,Retirement,Roth IRA
-AC00935,HH0369,Retirement,Traditional IRA
-AC00936,HH0370,Taxable,Trust
-AC00937,HH0371,Retirement,Rollover IRA
-AC00938,HH0372,Taxable,Joint
-AC00939,HH0372,Retirement,Traditional IRA
-AC00940,HH0373,Retirement,Rollover IRA
-AC00941,HH0373,Taxable,Joint
-AC00942,HH0373,Retirement,Roth IRA
-AC00943,HH0374,Taxable,Joint
-AC00944,HH0374,Retirement,Roth IRA
-AC00945,HH0375,Retirement,Roth IRA
-AC00946,HH0375,Taxable,Trust
-AC00947,HH0376,Retirement,Roth IRA
-AC00948,HH0376,Retirement,Roth IRA
-AC00949,HH0376,Retirement,Traditional IRA
-AC00950,HH0377,Taxable,Trust
-AC00951,HH0377,Taxable,Trust
-AC00952,HH0377,Taxable,Individual
-AC00953,HH0378,Taxable,Trust
-AC00954,HH0378,Retirement,Roth IRA
-AC00955,HH0379,Taxable,Joint
-AC00956,HH0379,Retirement,Traditional IRA
-AC00957,HH0379,Retirement,Roth IRA
-AC00958,HH0380,Retirement,Traditional IRA
-AC00959,HH0380,Taxable,Individual
-AC00960,HH0381,Taxable,Joint
-AC00961,HH0381,Taxable,Joint
-AC00962,HH0381,Taxable,Individual
-AC00963,HH0382,Taxable,Trust
-AC00964,HH0382,Retirement,Rollover IRA
-AC00965,HH0383,Taxable,Joint
-AC00966,HH0383,Taxable,Joint
-AC00967,HH0383,Retirement,Traditional IRA
-AC00968,HH0383,Taxable,Joint
-AC00969,HH0384,Retirement,Rollover IRA
-AC00970,HH0384,Taxable,Joint
-AC00971,HH0384,Retirement,Rollover IRA
-AC00972,HH0384,Taxable,Joint
-AC00973,HH0384,Taxable,Trust
-AC00974,HH0385,Retirement,Rollover IRA
-AC00975,HH0385,Retirement,Traditional IRA
-AC00976,HH0385,Retirement,Roth IRA
-AC00977,HH0386,Retirement,Rollover IRA
-AC00978,HH0386,Taxable,Joint
-AC00979,HH0386,Taxable,Joint
-AC00980,HH0386,Taxable,Individual
-AC00981,HH0387,Retirement,Traditional IRA
-AC00982,HH0388,Retirement,Traditional IRA
-AC00983,HH0388,Retirement,Traditional IRA
-AC00984,HH0388,Retirement,Roth IRA
-AC00985,HH0389,Taxable,Individual
-AC00986,HH0390,Retirement,Rollover IRA
-AC00987,HH0390,Taxable,Trust
-AC00988,HH0391,Retirement,Traditional IRA
-AC00989,HH0391,Retirement,Traditional IRA
-AC00990,HH0392,Taxable,Trust
-AC00991,HH0392,Taxable,Individual
-AC00992,HH0392,Retirement,Roth IRA
-AC00993,HH0393,Taxable,Joint
-AC00994,HH0393,Taxable,Trust
-AC00995,HH0393,Taxable,Trust
-AC00996,HH0394,Taxable,Trust
-AC00997,HH0394,Retirement,Traditional IRA
-AC00998,HH0394,Taxable,Individual
-AC00999,HH0394,Retirement,Roth IRA
-AC01000,HH0395,Retirement,Traditional IRA
-AC01001,HH0395,Taxable,Joint
-AC01002,HH0396,Retirement,Traditional IRA
-AC01003,HH0396,Retirement,Rollover IRA
-AC01004,HH0396,Retirement,Roth IRA
-AC01005,HH0396,Retirement,Rollover IRA
-AC01006,HH0397,Taxable,Joint
-AC01007,HH0397,Retirement,Rollover IRA
-AC01008,HH0397,Retirement,Traditional IRA
-AC01009,HH0397,Taxable,Joint
-AC01010,HH0398,Retirement,Traditional IRA
-AC01011,HH0398,Taxable,Joint
-AC01012,HH0398,Retirement,Traditional IRA
-AC01013,HH0398,Taxable,Individual
-AC01014,HH0399,Retirement,Roth IRA
-AC01015,HH0400,Taxable,Joint
-AC01016,HH0400,Taxable,Individual
-AC01017,HH0401,Retirement,Traditional IRA
-AC01018,HH0401,Retirement,Rollover IRA
-AC01019,HH0401,Retirement,Rollover IRA
-AC01020,HH0402,Taxable,Trust
-AC01021,HH0402,Retirement,Traditional IRA
-AC01022,HH0402,Retirement,Roth IRA
-AC01023,HH0402,Retirement,Traditional IRA
-AC01024,HH0402,Retirement,Traditional IRA
-AC01025,HH0403,Taxable,Individual
-AC01026,HH0404,Retirement,Roth IRA
-AC01027,HH0404,Taxable,Individual
-AC01028,HH0405,Retirement,Roth IRA
-AC01029,HH0405,Taxable,Trust
-AC01030,HH0406,Taxable,Trust
-AC01031,HH0406,Taxable,Joint
-AC01032,HH0407,Retirement,Roth IRA
-AC01033,HH0407,Taxable,Trust
-AC01034,HH0407,Retirement,Traditional IRA
-AC01035,HH0408,Retirement,Roth IRA
-AC01036,HH0409,Retirement,Roth IRA
-AC01037,HH0409,Taxable,Individual
-AC01038,HH0410,Retirement,Traditional IRA
-AC01039,HH0410,Taxable,Joint
-AC01040,HH0410,Taxable,Trust
-AC01041,HH0411,Retirement,Roth IRA
-AC01042,HH0411,Taxable,Individual
-AC01043,HH0412,Taxable,Individual
-AC01044,HH0413,Retirement,Rollover IRA
-AC01045,HH0413,Retirement,Rollover IRA
-AC01046,HH0413,Retirement,Traditional IRA
-AC01047,HH0414,Taxable,Trust
-AC01048,HH0414,Taxable,Joint
-AC01049,HH0415,Taxable,Individual
-AC01050,HH0415,Retirement,Traditional IRA
-AC01051,HH0415,Retirement,Traditional IRA
-AC01052,HH0415,Taxable,Individual
-AC01053,HH0415,Taxable,Joint
-AC01054,HH0416,Taxable,Joint
-AC01055,HH0416,Retirement,Roth IRA
-AC01056,HH0416,Taxable,Trust
-AC01057,HH0417,Retirement,Rollover IRA
-AC01058,HH0417,Taxable,Trust
-AC01059,HH0417,Taxable,Trust
-AC01060,HH0417,Taxable,Individual
-AC01061,HH0417,Retirement,Roth IRA
-AC01062,HH0417,Retirement,Traditional IRA
-AC01063,HH0418,Retirement,Roth IRA
-AC01064,HH0419,Taxable,Trust
-AC01065,HH0419,Retirement,Rollover IRA
-AC01066,HH0419,Taxable,Individual
-AC01067,HH0420,Taxable,Individual
-AC01068,HH0420,Taxable,Joint
-AC01069,HH0421,Taxable,Trust
-AC01070,HH0421,Taxable,Individual
-AC01071,HH0421,Retirement,Rollover IRA
-AC01072,HH0422,Retirement,Roth IRA
-AC01073,HH0422,Retirement,Roth IRA
-AC01074,HH0423,Taxable,Individual
-AC01075,HH0424,Taxable,Trust
-AC01076,HH0425,Taxable,Joint
-AC01077,HH0425,Retirement,Rollover IRA
-AC01078,HH0425,Retirement,Roth IRA
-AC01079,HH0425,Retirement,Roth IRA
-AC01080,HH0426,Taxable,Trust
-AC01081,HH0426,Taxable,Individual
-AC01082,HH0426,Taxable,Individual
-AC01083,HH0427,Retirement,Traditional IRA
-AC01084,HH0428,Taxable,Joint
-AC01085,HH0428,Retirement,Rollover IRA
-AC01086,HH0428,Taxable,Individual
-AC01087,HH0429,Taxable,Trust
-AC01088,HH0429,Retirement,Rollover IRA
-AC01089,HH0429,Taxable,Joint
-AC01090,HH0430,Taxable,Trust
-AC01091,HH0430,Taxable,Trust
-AC01092,HH0431,Retirement,Roth IRA
-AC01093,HH0431,Retirement,Traditional IRA
-AC01094,HH0432,Taxable,Individual
-AC01095,HH0432,Taxable,Individual
-AC01096,HH0432,Taxable,Individual
-AC01097,HH0432,Retirement,Rollover IRA
-AC01098,HH0433,Taxable,Trust
-AC01099,HH0433,Taxable,Joint
-AC01100,HH0433,Retirement,Traditional IRA
-AC01101,HH0434,Retirement,Rollover IRA
-AC01102,HH0434,Retirement,Rollover IRA
-AC01103,HH0434,Taxable,Joint
-AC01104,HH0435,Retirement,Rollover IRA
-AC01105,HH0435,Taxable,Individual
-AC01106,HH0435,Taxable,Trust
-AC01107,HH0436,Retirement,Rollover IRA
-AC01108,HH0436,Retirement,Rollover IRA
-AC01109,HH0436,Taxable,Joint
-AC01110,HH0437,Taxable,Trust
-AC01111,HH0438,Taxable,Trust
-AC01112,HH0438,Retirement,Rollover IRA
-AC01113,HH0438,Retirement,Roth IRA
-AC01114,HH0438,Retirement,Rollover IRA
-AC01115,HH0439,Retirement,Roth IRA
-AC01116,HH0439,Taxable,Trust
-AC01117,HH0440,Retirement,Rollover IRA
-AC01118,HH0440,Retirement,Rollover IRA
-AC01119,HH0440,Retirement,Traditional IRA
-AC01120,HH0441,Retirement,Roth IRA
-AC01121,HH0441,Retirement,Roth IRA
-AC01122,HH0441,Retirement,Roth IRA
-AC01123,HH0441,Taxable,Joint
-AC01124,HH0442,Taxable,Joint
-AC01125,HH0442,Retirement,Roth IRA
-AC01126,HH0442,Taxable,Joint
-AC01127,HH0443,Retirement,Traditional IRA
-AC01128,HH0443,Retirement,Traditional IRA
-AC01129,HH0444,Taxable,Trust
-AC01130,HH0445,Retirement,Rollover IRA
-AC01131,HH0445,Taxable,Individual
-AC01132,HH0446,Retirement,Roth IRA
-AC01133,HH0446,Retirement,Roth IRA
-AC01134,HH0446,Taxable,Trust
-AC01135,HH0447,Retirement,Traditional IRA
-AC01136,HH0448,Taxable,Trust
-AC01137,HH0449,Taxable,Individual
-AC01138,HH0449,Taxable,Trust
-AC01139,HH0449,Taxable,Trust
-AC01140,HH0449,Retirement,Roth IRA
-AC01141,HH0449,Retirement,Roth IRA
-AC01142,HH0449,Taxable,Individual
-AC01143,HH0450,Retirement,Roth IRA
-AC01144,HH0450,Taxable,Individual
-AC01145,HH0451,Taxable,Trust
-AC01146,HH0451,Taxable,Individual
-AC01147,HH0452,Taxable,Joint
-AC01148,HH0452,Taxable,Trust
-AC01149,HH0453,Taxable,Individual
-AC01150,HH0453,Retirement,Rollover IRA
-AC01151,HH0453,Retirement,Traditional IRA
-AC01152,HH0454,Retirement,Traditional IRA
-AC01153,HH0454,Taxable,Individual
-AC01154,HH0455,Taxable,Joint
-AC01155,HH0455,Taxable,Trust
-AC01156,HH0455,Taxable,Trust
-AC01157,HH0456,Taxable,Trust
-AC01158,HH0456,Taxable,Joint
-AC01159,HH0457,Retirement,Rollover IRA
-AC01160,HH0458,Taxable,Joint
-AC01161,HH0458,Taxable,Individual
-AC01162,HH0459,Taxable,Joint
-AC01163,HH0460,Taxable,Joint
-AC01164,HH0460,Retirement,Traditional IRA
-AC01165,HH0460,Retirement,Rollover IRA
-AC01166,HH0461,Retirement,Roth IRA
-AC01167,HH0462,Taxable,Individual
-AC01168,HH0463,Retirement,Rollover IRA
-AC01169,HH0463,Taxable,Individual
-AC01170,HH0464,Retirement,Traditional IRA
-AC01171,HH0465,Taxable,Joint
-AC01172,HH0465,Retirement,Roth IRA
-AC01173,HH0466,Retirement,Rollover IRA
-AC01174,HH0466,Taxable,Individual
-AC01175,HH0467,Retirement,Roth IRA
-AC01176,HH0467,Taxable,Joint
-AC01177,HH0467,Retirement,Roth IRA
-AC01178,HH0467,Retirement,Roth IRA
-AC01179,HH0467,Retirement,Traditional IRA
-AC01180,HH0468,Taxable,Individual
-AC01181,HH0469,Taxable,Individual
-AC01182,HH0469,Taxable,Joint
-AC01183,HH0470,Retirement,Traditional IRA
-AC01184,HH0470,Retirement,Roth IRA
-AC01185,HH0470,Retirement,Traditional IRA
-AC01186,HH0471,Retirement,Rollover IRA
-AC01187,HH0472,Retirement,Traditional IRA
-AC01188,HH0472,Retirement,Traditional IRA
-AC01189,HH0472,Retirement,Rollover IRA
-AC01190,HH0473,Retirement,Rollover IRA
-AC01191,HH0473,Taxable,Trust
-AC01192,HH0473,Taxable,Joint
-AC01193,HH0473,Taxable,Joint
-AC01194,HH0474,Taxable,Trust
-AC01195,HH0474,Retirement,Traditional IRA
-AC01196,HH0474,Retirement,Roth IRA
-AC01197,HH0475,Taxable,Individual
-AC01198,HH0475,Taxable,Trust
-AC01199,HH0475,Retirement,Traditional IRA
-AC01200,HH0475,Taxable,Individual
-AC01201,HH0476,Taxable,Trust
-AC01202,HH0476,Taxable,Individual
-AC01203,HH0476,Taxable,Trust
-AC01204,HH0477,Taxable,Joint
-AC01205,HH0477,Retirement,Traditional IRA
-AC01206,HH0478,Taxable,Individual
-AC01207,HH0478,Retirement,Rollover IRA
-AC01208,HH0478,Retirement,Traditional IRA
-AC01209,HH0478,Retirement,Roth IRA
-AC01210,HH0479,Retirement,Traditional IRA
-AC01211,HH0480,Retirement,Roth IRA
-AC01212,HH0480,Retirement,Roth IRA
-AC01213,HH0481,Retirement,Traditional IRA
-AC01214,HH0481,Taxable,Trust
-AC01215,HH0481,Taxable,Joint
-AC01216,HH0482,Taxable,Trust
-AC01217,HH0482,Taxable,Individual
-AC01218,HH0482,Taxable,Joint
-AC01219,HH0482,Retirement,Traditional IRA
-AC01220,HH0483,Taxable,Individual
-AC01221,HH0483,Retirement,Rollover IRA
-AC01222,HH0483,Taxable,Individual
-AC01223,HH0483,Taxable,Joint
-AC01224,HH0484,Taxable,Individual
-AC01225,HH0485,Retirement,Roth IRA
-AC01226,HH0485,Retirement,Roth IRA
-AC01227,HH0485,Retirement,Roth IRA
-AC01228,HH0486,Taxable,Trust
-AC01229,HH0487,Retirement,Rollover IRA
-AC01230,HH0487,Taxable,Trust
-AC01231,HH0487,Retirement,Rollover IRA
-AC01232,HH0488,Taxable,Trust
-AC01233,HH0488,Retirement,Traditional IRA
-AC01234,HH0488,Taxable,Joint
-AC01235,HH0489,Retirement,Traditional IRA
-AC01236,HH0490,Taxable,Individual
-AC01237,HH0490,Retirement,Traditional IRA
-AC01238,HH0490,Taxable,Trust
-AC01239,HH0491,Retirement,Roth IRA
-AC01240,HH0491,Taxable,Joint
-AC01241,HH0492,Retirement,Rollover IRA
-AC01242,HH0492,Taxable,Trust
-AC01243,HH0493,Retirement,Roth IRA
-AC01244,HH0493,Retirement,Rollover IRA
-AC01245,HH0493,Taxable,Individual
-AC01246,HH0493,Retirement,Traditional IRA
-AC01247,HH0493,Retirement,Rollover IRA
-AC01248,HH0494,Taxable,Individual
-AC01249,HH0494,Taxable,Trust
-AC01250,HH0494,Taxable,Individual
-AC01251,HH0495,Taxable,Joint
-AC01252,HH0495,Retirement,Traditional IRA
-AC01253,HH0496,Retirement,Roth IRA
-AC01254,HH0497,Retirement,Traditional IRA
-AC01255,HH0498,Retirement,Traditional IRA
-AC01256,HH0499,Retirement,Rollover IRA
-AC01257,HH0499,Retirement,Traditional IRA
-AC01258,HH0500,Retirement,Traditional IRA
-AC01259,HH0500,Retirement,Traditional IRA
-AC01260,HH0501,Taxable,Joint
-AC01261,HH0501,Taxable,Individual
-AC01262,HH0502,Retirement,Traditional IRA
-AC01263,HH0502,Taxable,Trust
-AC01264,HH0502,Taxable,Trust
-AC01265,HH0503,Retirement,Traditional IRA
-AC01266,HH0504,Taxable,Trust
-AC01267,HH0504,Taxable,Joint
-AC01268,HH0504,Taxable,Joint
-AC01269,HH0505,Retirement,Roth IRA
-AC01270,HH0505,Taxable,Trust
-AC01271,HH0505,Taxable,Joint
-AC01272,HH0505,Retirement,Rollover IRA
-AC01273,HH0506,Taxable,Individual
-AC01274,HH0507,Retirement,Rollover IRA
-AC01275,HH0507,Retirement,Traditional IRA
-AC01276,HH0507,Taxable,Individual
-AC01277,HH0508,Retirement,Traditional IRA
-AC01278,HH0509,Taxable,Individual
-AC01279,HH0509,Retirement,Traditional IRA
-AC01280,HH0510,Taxable,Joint
-AC01281,HH0510,Taxable,Trust
-AC01282,HH0510,Retirement,Roth IRA
-AC01283,HH0511,Taxable,Trust
-AC01284,HH0512,Retirement,Traditional IRA
-AC01285,HH0512,Taxable,Joint
-AC01286,HH0513,Taxable,Joint
-AC01287,HH0513,Retirement,Rollover IRA
-AC01288,HH0513,Retirement,Rollover IRA
-AC01289,HH0513,Retirement,Rollover IRA
-AC01290,HH0514,Retirement,Roth IRA
-AC01291,HH0515,Retirement,Roth IRA
-AC01292,HH0515,Retirement,Rollover IRA
-AC01293,HH0515,Retirement,Traditional IRA
-AC01294,HH0516,Taxable,Individual
-AC01295,HH0516,Retirement,Rollover IRA
-AC01296,HH0516,Retirement,Roth IRA
-AC01297,HH0517,Retirement,Traditional IRA
-AC01298,HH0518,Taxable,Trust
-AC01299,HH0518,Retirement,Rollover IRA
-AC01300,HH0518,Taxable,Joint
-AC01301,HH0519,Retirement,Traditional IRA
-AC01302,HH0519,Taxable,Trust
-AC01303,HH0520,Retirement,Rollover IRA
-AC01304,HH0521,Retirement,Traditional IRA
-AC01305,HH0521,Taxable,Individual
-AC01306,HH0521,Retirement,Traditional IRA
-AC01307,HH0521,Taxable,Trust
-AC01308,HH0521,Retirement,Rollover IRA
-AC01309,HH0522,Taxable,Joint
-AC01310,HH0522,Retirement,Roth IRA
-AC01311,HH0523,Retirement,Rollover IRA
-AC01312,HH0523,Taxable,Joint
-AC01313,HH0523,Retirement,Roth IRA
-AC01314,HH0524,Retirement,Rollover IRA
-AC01315,HH0525,Retirement,Roth IRA
-AC01316,HH0526,Taxable,Joint
-AC01317,HH0526,Retirement,Roth IRA
+AC00001,HH0001,Retirement,Rollover IRA
+AC00002,HH0001,Taxable,Joint
+AC00003,HH0001,Retirement,Rollover IRA
+AC00004,HH0001,Retirement,Rollover IRA
+AC00005,HH0002,Retirement,Rollover IRA
+AC00006,HH0002,Retirement,Traditional IRA
+AC00007,HH0002,Retirement,Traditional IRA
+AC00008,HH0002,Taxable,Joint
+AC00009,HH0003,Taxable,Trust
+AC00010,HH0003,Taxable,Individual
+AC00011,HH0004,Taxable,Joint
+AC00012,HH0004,Taxable,Trust
+AC00013,HH0004,Retirement,Roth IRA
+AC00014,HH0005,Taxable,Trust
+AC00015,HH0005,Retirement,Roth IRA
+AC00016,HH0005,Retirement,Roth IRA
+AC00017,HH0005,Retirement,Traditional IRA
+AC00018,HH0005,Taxable,Trust
+AC00019,HH0005,Taxable,Trust
+AC00020,HH0005,Taxable,Individual
+AC00021,HH0005,Retirement,Traditional IRA
+AC00022,HH0006,Taxable,Individual
+AC00023,HH0006,Taxable,Trust
+AC00024,HH0007,Retirement,Roth IRA
+AC00025,HH0007,Taxable,Trust
+AC00026,HH0008,Taxable,Individual
+AC00027,HH0008,Retirement,Roth IRA
+AC00028,HH0008,Taxable,Joint
+AC00029,HH0008,Retirement,Rollover IRA
+AC00030,HH0009,Retirement,Traditional IRA
+AC00031,HH0010,Taxable,Joint
+AC00032,HH0010,Taxable,Individual
+AC00033,HH0010,Taxable,Trust
+AC00034,HH0010,Retirement,Roth IRA
+AC00035,HH0011,Taxable,Trust
+AC00036,HH0011,Taxable,Joint
+AC00037,HH0012,Taxable,Joint
+AC00038,HH0012,Retirement,Roth IRA
+AC00039,HH0012,Taxable,Trust
+AC00040,HH0012,Retirement,Roth IRA
+AC00041,HH0013,Retirement,Traditional IRA
+AC00042,HH0013,Retirement,Rollover IRA
+AC00043,HH0013,Retirement,Traditional IRA
+AC00044,HH0014,Retirement,Traditional IRA
+AC00045,HH0014,Taxable,Individual
+AC00046,HH0014,Retirement,Traditional IRA
+AC00047,HH0015,Taxable,Individual
+AC00048,HH0015,Taxable,Individual
+AC00049,HH0015,Taxable,Trust
+AC00050,HH0016,Retirement,Roth IRA
+AC00051,HH0017,Taxable,Individual
+AC00052,HH0017,Retirement,Roth IRA
+AC00053,HH0017,Retirement,Traditional IRA
+AC00054,HH0018,Taxable,Trust
+AC00055,HH0018,Taxable,Trust
+AC00056,HH0018,Retirement,Rollover IRA
+AC00057,HH0018,Retirement,Traditional IRA
+AC00058,HH0019,Taxable,Joint
+AC00059,HH0019,Retirement,Traditional IRA
+AC00060,HH0019,Taxable,Individual
+AC00061,HH0019,Retirement,Roth IRA
+AC00062,HH0019,Retirement,Rollover IRA
+AC00063,HH0020,Retirement,Roth IRA
+AC00064,HH0020,Taxable,Joint
+AC00065,HH0020,Retirement,Traditional IRA
+AC00066,HH0020,Taxable,Trust
+AC00067,HH0020,Taxable,Individual
+AC00068,HH0021,Taxable,Trust
+AC00069,HH0021,Taxable,Individual
+AC00070,HH0021,Retirement,Rollover IRA
+AC00071,HH0022,Retirement,Rollover IRA
+AC00072,HH0022,Taxable,Joint
+AC00073,HH0022,Retirement,Traditional IRA
+AC00074,HH0023,Taxable,Trust
+AC00075,HH0023,Retirement,Roth IRA
+AC00076,HH0024,Retirement,Traditional IRA
+AC00077,HH0024,Retirement,Traditional IRA
+AC00078,HH0024,Retirement,Roth IRA
+AC00079,HH0025,Taxable,Trust
+AC00080,HH0025,Retirement,Roth IRA
+AC00081,HH0025,Taxable,Trust
+AC00082,HH0026,Retirement,Traditional IRA
+AC00083,HH0027,Taxable,Trust
+AC00084,HH0028,Taxable,Trust
+AC00085,HH0028,Retirement,Roth IRA
+AC00086,HH0028,Taxable,Joint
+AC00087,HH0029,Taxable,Joint
+AC00088,HH0029,Retirement,Rollover IRA
+AC00089,HH0030,Retirement,Rollover IRA
+AC00090,HH0030,Retirement,Traditional IRA
+AC00091,HH0031,Taxable,Individual
+AC00092,HH0032,Retirement,Rollover IRA
+AC00093,HH0032,Retirement,Traditional IRA
+AC00094,HH0032,Retirement,Rollover IRA
+AC00095,HH0033,Taxable,Trust
+AC00096,HH0033,Retirement,Rollover IRA
+AC00097,HH0033,Retirement,Traditional IRA
+AC00098,HH0033,Retirement,Traditional IRA
+AC00099,HH0033,Retirement,Roth IRA
+AC00100,HH0034,Taxable,Joint
+AC00101,HH0034,Retirement,Roth IRA
+AC00102,HH0034,Taxable,Joint
+AC00103,HH0035,Retirement,Rollover IRA
+AC00104,HH0035,Retirement,Traditional IRA
+AC00105,HH0035,Taxable,Trust
+AC00106,HH0035,Retirement,Rollover IRA
+AC00107,HH0035,Retirement,Traditional IRA
+AC00108,HH0036,Taxable,Trust
+AC00109,HH0036,Taxable,Trust
+AC00110,HH0036,Taxable,Individual
+AC00111,HH0036,Retirement,Traditional IRA
+AC00112,HH0037,Taxable,Individual
+AC00113,HH0038,Taxable,Individual
+AC00114,HH0039,Taxable,Individual
+AC00115,HH0040,Taxable,Trust
+AC00116,HH0041,Taxable,Joint
+AC00117,HH0041,Taxable,Individual
+AC00118,HH0041,Taxable,Joint
+AC00119,HH0042,Taxable,Individual
+AC00120,HH0042,Taxable,Trust
+AC00121,HH0043,Retirement,Traditional IRA
+AC00122,HH0043,Taxable,Individual
+AC00123,HH0043,Retirement,Rollover IRA
+AC00124,HH0043,Retirement,Traditional IRA
+AC00125,HH0044,Retirement,Traditional IRA
+AC00126,HH0044,Retirement,Roth IRA
+AC00127,HH0044,Retirement,Rollover IRA
+AC00128,HH0045,Taxable,Trust
+AC00129,HH0045,Retirement,Rollover IRA
+AC00130,HH0046,Taxable,Trust
+AC00131,HH0046,Retirement,Traditional IRA
+AC00132,HH0046,Taxable,Trust
+AC00133,HH0046,Taxable,Trust
+AC00134,HH0046,Retirement,Rollover IRA
+AC00135,HH0046,Retirement,Traditional IRA
+AC00136,HH0047,Retirement,Traditional IRA
+AC00137,HH0047,Taxable,Trust
+AC00138,HH0047,Taxable,Trust
+AC00139,HH0047,Taxable,Individual
+AC00140,HH0047,Retirement,Roth IRA
+AC00141,HH0048,Taxable,Individual
+AC00142,HH0048,Retirement,Rollover IRA
+AC00143,HH0048,Taxable,Individual
+AC00144,HH0049,Retirement,Roth IRA
+AC00145,HH0049,Retirement,Roth IRA
+AC00146,HH0049,Retirement,Traditional IRA
+AC00147,HH0050,Retirement,Traditional IRA
+AC00148,HH0050,Retirement,Roth IRA
+AC00149,HH0050,Retirement,Roth IRA
+AC00150,HH0050,Taxable,Trust
+AC00151,HH0050,Retirement,Roth IRA
+AC00152,HH0051,Taxable,Trust
+AC00153,HH0051,Taxable,Joint
+AC00154,HH0051,Retirement,Traditional IRA
+AC00155,HH0052,Taxable,Joint
+AC00156,HH0052,Taxable,Trust
+AC00157,HH0052,Taxable,Trust
+AC00158,HH0052,Taxable,Trust
+AC00159,HH0053,Retirement,Traditional IRA
+AC00160,HH0054,Taxable,Joint
+AC00161,HH0054,Retirement,Rollover IRA
+AC00162,HH0055,Taxable,Individual
+AC00163,HH0055,Taxable,Joint
+AC00164,HH0056,Taxable,Individual
+AC00165,HH0057,Taxable,Joint
+AC00166,HH0058,Retirement,Roth IRA
+AC00167,HH0059,Taxable,Joint
+AC00168,HH0059,Retirement,Rollover IRA
+AC00169,HH0060,Taxable,Joint
+AC00170,HH0061,Retirement,Roth IRA
+AC00171,HH0061,Taxable,Trust
+AC00172,HH0062,Taxable,Individual
+AC00173,HH0062,Taxable,Joint
+AC00174,HH0062,Taxable,Trust
+AC00175,HH0063,Retirement,Roth IRA
+AC00176,HH0063,Retirement,Traditional IRA
+AC00177,HH0063,Taxable,Individual
+AC00178,HH0064,Taxable,Joint
+AC00179,HH0064,Retirement,Traditional IRA
+AC00180,HH0064,Taxable,Trust
+AC00181,HH0065,Taxable,Trust
+AC00182,HH0066,Retirement,Traditional IRA
+AC00183,HH0066,Retirement,Rollover IRA
+AC00184,HH0066,Retirement,Rollover IRA
+AC00185,HH0066,Retirement,Rollover IRA
+AC00186,HH0067,Taxable,Joint
+AC00187,HH0068,Retirement,Traditional IRA
+AC00188,HH0068,Taxable,Trust
+AC00189,HH0069,Taxable,Trust
+AC00190,HH0069,Retirement,Traditional IRA
+AC00191,HH0070,Retirement,Traditional IRA
+AC00192,HH0070,Taxable,Individual
+AC00193,HH0070,Retirement,Roth IRA
+AC00194,HH0070,Taxable,Individual
+AC00195,HH0071,Retirement,Traditional IRA
+AC00196,HH0071,Retirement,Roth IRA
+AC00197,HH0071,Retirement,Traditional IRA
+AC00198,HH0071,Taxable,Joint
+AC00199,HH0071,Retirement,Traditional IRA
+AC00200,HH0071,Taxable,Joint
+AC00201,HH0071,Taxable,Joint
+AC00202,HH0072,Retirement,Rollover IRA
+AC00203,HH0072,Taxable,Joint
+AC00204,HH0072,Retirement,Traditional IRA
+AC00205,HH0073,Taxable,Trust
+AC00206,HH0073,Retirement,Rollover IRA
+AC00207,HH0073,Taxable,Individual
+AC00208,HH0074,Taxable,Individual
+AC00209,HH0074,Retirement,Traditional IRA
+AC00210,HH0075,Retirement,Rollover IRA
+AC00211,HH0075,Taxable,Trust
+AC00212,HH0075,Taxable,Individual
+AC00213,HH0076,Taxable,Joint
+AC00214,HH0077,Retirement,Rollover IRA
+AC00215,HH0077,Retirement,Rollover IRA
+AC00216,HH0078,Retirement,Roth IRA
+AC00217,HH0078,Taxable,Individual
+AC00218,HH0078,Taxable,Trust
+AC00219,HH0078,Taxable,Trust
+AC00220,HH0078,Taxable,Trust
+AC00221,HH0078,Taxable,Joint
+AC00222,HH0079,Retirement,Traditional IRA
+AC00223,HH0079,Retirement,Traditional IRA
+AC00224,HH0079,Taxable,Individual
+AC00225,HH0079,Retirement,Rollover IRA
+AC00226,HH0079,Taxable,Individual
+AC00227,HH0080,Retirement,Rollover IRA
+AC00228,HH0080,Retirement,Rollover IRA
+AC00229,HH0081,Retirement,Rollover IRA
+AC00230,HH0081,Taxable,Individual
+AC00231,HH0082,Taxable,Joint
+AC00232,HH0083,Retirement,Roth IRA
+AC00233,HH0083,Retirement,Rollover IRA
+AC00234,HH0084,Taxable,Trust
+AC00235,HH0085,Retirement,Rollover IRA
+AC00236,HH0085,Taxable,Joint
+AC00237,HH0085,Taxable,Trust
+AC00238,HH0086,Retirement,Rollover IRA
+AC00239,HH0087,Retirement,Roth IRA
+AC00240,HH0088,Taxable,Individual
+AC00241,HH0088,Retirement,Traditional IRA
+AC00242,HH0089,Retirement,Traditional IRA
+AC00243,HH0089,Taxable,Individual
+AC00244,HH0089,Retirement,Rollover IRA
+AC00245,HH0090,Taxable,Trust
+AC00246,HH0090,Taxable,Trust
+AC00247,HH0091,Retirement,Roth IRA
+AC00248,HH0091,Retirement,Rollover IRA
+AC00249,HH0092,Taxable,Trust
+AC00250,HH0092,Retirement,Traditional IRA
+AC00251,HH0092,Retirement,Traditional IRA
+AC00252,HH0093,Taxable,Individual
+AC00253,HH0093,Taxable,Individual
+AC00254,HH0093,Taxable,Joint
+AC00255,HH0094,Retirement,Roth IRA
+AC00256,HH0094,Retirement,Traditional IRA
+AC00257,HH0095,Retirement,Roth IRA
+AC00258,HH0095,Taxable,Trust
+AC00259,HH0095,Taxable,Trust
+AC00260,HH0096,Taxable,Individual
+AC00261,HH0096,Taxable,Individual
+AC00262,HH0097,Retirement,Rollover IRA
+AC00263,HH0097,Taxable,Individual
+AC00264,HH0097,Retirement,Traditional IRA
+AC00265,HH0098,Retirement,Traditional IRA
+AC00266,HH0098,Taxable,Individual
+AC00267,HH0099,Retirement,Rollover IRA
+AC00268,HH0099,Taxable,Individual
+AC00269,HH0099,Taxable,Trust
+AC00270,HH0099,Taxable,Trust
+AC00271,HH0100,Retirement,Rollover IRA
+AC00272,HH0100,Taxable,Joint
+AC00273,HH0100,Taxable,Joint
+AC00274,HH0100,Retirement,Traditional IRA
+AC00275,HH0100,Taxable,Trust
+AC00276,HH0101,Retirement,Rollover IRA
+AC00277,HH0101,Retirement,Traditional IRA
+AC00278,HH0101,Retirement,Roth IRA
+AC00279,HH0102,Taxable,Trust
+AC00280,HH0102,Taxable,Trust
+AC00281,HH0102,Retirement,Traditional IRA
+AC00282,HH0102,Retirement,Rollover IRA
+AC00283,HH0103,Taxable,Joint
+AC00284,HH0104,Taxable,Individual
+AC00285,HH0104,Retirement,Roth IRA
+AC00286,HH0104,Taxable,Joint
+AC00287,HH0105,Taxable,Trust
+AC00288,HH0106,Retirement,Rollover IRA
+AC00289,HH0106,Taxable,Joint
+AC00290,HH0107,Retirement,Rollover IRA
+AC00291,HH0107,Taxable,Trust
+AC00292,HH0108,Retirement,Roth IRA
+AC00293,HH0108,Taxable,Joint
+AC00294,HH0108,Retirement,Traditional IRA
+AC00295,HH0109,Taxable,Trust
+AC00296,HH0109,Retirement,Rollover IRA
+AC00297,HH0109,Taxable,Trust
+AC00298,HH0110,Retirement,Rollover IRA
+AC00299,HH0110,Retirement,Traditional IRA
+AC00300,HH0110,Retirement,Roth IRA
+AC00301,HH0110,Retirement,Roth IRA
+AC00302,HH0111,Taxable,Joint
+AC00303,HH0111,Retirement,Roth IRA
+AC00304,HH0112,Taxable,Joint
+AC00305,HH0112,Taxable,Joint
+AC00306,HH0112,Retirement,Roth IRA
+AC00307,HH0112,Retirement,Rollover IRA
+AC00308,HH0113,Taxable,Joint
+AC00309,HH0113,Retirement,Roth IRA
+AC00310,HH0113,Retirement,Roth IRA
+AC00311,HH0113,Retirement,Roth IRA
+AC00312,HH0114,Taxable,Individual
+AC00313,HH0114,Retirement,Traditional IRA
+AC00314,HH0114,Taxable,Joint
+AC00315,HH0114,Retirement,Rollover IRA
+AC00316,HH0115,Retirement,Roth IRA
+AC00317,HH0116,Retirement,Roth IRA
+AC00318,HH0116,Retirement,Rollover IRA
+AC00319,HH0117,Taxable,Joint
+AC00320,HH0117,Taxable,Trust
+AC00321,HH0117,Retirement,Traditional IRA
+AC00322,HH0118,Taxable,Joint
+AC00323,HH0118,Retirement,Rollover IRA
+AC00324,HH0118,Taxable,Joint
+AC00325,HH0118,Taxable,Trust
+AC00326,HH0118,Retirement,Traditional IRA
+AC00327,HH0119,Taxable,Joint
+AC00328,HH0120,Taxable,Joint
+AC00329,HH0120,Taxable,Trust
+AC00330,HH0121,Retirement,Traditional IRA
+AC00331,HH0121,Taxable,Joint
+AC00332,HH0122,Taxable,Joint
+AC00333,HH0122,Retirement,Traditional IRA
+AC00334,HH0123,Retirement,Roth IRA
+AC00335,HH0123,Retirement,Traditional IRA
+AC00336,HH0123,Taxable,Trust
+AC00337,HH0124,Taxable,Joint
+AC00338,HH0125,Taxable,Joint
+AC00339,HH0125,Retirement,Roth IRA
+AC00340,HH0126,Retirement,Roth IRA
+AC00341,HH0126,Taxable,Individual
+AC00342,HH0126,Retirement,Rollover IRA
+AC00343,HH0127,Retirement,Traditional IRA
+AC00344,HH0127,Taxable,Trust
+AC00345,HH0128,Retirement,Traditional IRA
+AC00346,HH0129,Taxable,Individual
+AC00347,HH0129,Taxable,Joint
+AC00348,HH0129,Taxable,Individual
+AC00349,HH0130,Taxable,Joint
+AC00350,HH0130,Retirement,Traditional IRA
+AC00351,HH0131,Retirement,Rollover IRA
+AC00352,HH0131,Taxable,Individual
+AC00353,HH0131,Taxable,Individual
+AC00354,HH0131,Retirement,Traditional IRA
+AC00355,HH0131,Taxable,Joint
+AC00356,HH0132,Retirement,Traditional IRA
+AC00357,HH0132,Retirement,Traditional IRA
+AC00358,HH0132,Taxable,Trust
+AC00359,HH0133,Retirement,Roth IRA
+AC00360,HH0133,Taxable,Joint
+AC00361,HH0133,Retirement,Roth IRA
+AC00362,HH0133,Taxable,Joint
+AC00363,HH0133,Retirement,Rollover IRA
+AC00364,HH0133,Retirement,Traditional IRA
+AC00365,HH0134,Taxable,Trust
+AC00366,HH0135,Taxable,Individual
+AC00367,HH0135,Taxable,Joint
+AC00368,HH0135,Taxable,Joint
+AC00369,HH0136,Taxable,Joint
+AC00370,HH0136,Retirement,Traditional IRA
+AC00371,HH0137,Retirement,Traditional IRA
+AC00372,HH0137,Retirement,Traditional IRA
+AC00373,HH0137,Taxable,Joint
+AC00374,HH0138,Retirement,Traditional IRA
+AC00375,HH0138,Retirement,Rollover IRA
+AC00376,HH0139,Taxable,Trust
+AC00377,HH0140,Retirement,Traditional IRA
+AC00378,HH0141,Taxable,Individual
+AC00379,HH0141,Retirement,Rollover IRA
+AC00380,HH0141,Retirement,Traditional IRA
+AC00381,HH0141,Retirement,Rollover IRA
+AC00382,HH0142,Retirement,Traditional IRA
+AC00383,HH0142,Taxable,Joint
+AC00384,HH0142,Retirement,Traditional IRA
+AC00385,HH0143,Retirement,Rollover IRA
+AC00386,HH0144,Taxable,Trust
+AC00387,HH0144,Retirement,Traditional IRA
+AC00388,HH0144,Taxable,Trust
+AC00389,HH0145,Retirement,Roth IRA
+AC00390,HH0145,Taxable,Individual
+AC00391,HH0145,Retirement,Traditional IRA
+AC00392,HH0146,Taxable,Joint
+AC00393,HH0146,Retirement,Rollover IRA
+AC00394,HH0147,Retirement,Traditional IRA
+AC00395,HH0147,Taxable,Joint
+AC00396,HH0148,Retirement,Traditional IRA
+AC00397,HH0148,Taxable,Individual
+AC00398,HH0148,Retirement,Rollover IRA
+AC00399,HH0148,Taxable,Individual
+AC00400,HH0149,Retirement,Rollover IRA
+AC00401,HH0149,Taxable,Individual
+AC00402,HH0149,Taxable,Individual
+AC00403,HH0150,Retirement,Rollover IRA
+AC00404,HH0150,Retirement,Rollover IRA
+AC00405,HH0150,Taxable,Trust
+AC00406,HH0151,Retirement,Traditional IRA
+AC00407,HH0151,Retirement,Traditional IRA
+AC00408,HH0151,Retirement,Rollover IRA
+AC00409,HH0152,Retirement,Traditional IRA
+AC00410,HH0152,Retirement,Rollover IRA
+AC00411,HH0152,Retirement,Traditional IRA
+AC00412,HH0153,Retirement,Roth IRA
+AC00413,HH0154,Taxable,Individual
+AC00414,HH0154,Retirement,Traditional IRA
+AC00415,HH0154,Taxable,Joint
+AC00416,HH0154,Retirement,Rollover IRA
+AC00417,HH0155,Taxable,Joint
+AC00418,HH0155,Taxable,Individual
+AC00419,HH0156,Taxable,Trust
+AC00420,HH0156,Retirement,Traditional IRA
+AC00421,HH0156,Taxable,Trust
+AC00422,HH0156,Retirement,Rollover IRA
+AC00423,HH0157,Retirement,Rollover IRA
+AC00424,HH0157,Taxable,Trust
+AC00425,HH0157,Retirement,Traditional IRA
+AC00426,HH0157,Retirement,Traditional IRA
+AC00427,HH0158,Taxable,Trust
+AC00428,HH0158,Retirement,Traditional IRA
+AC00429,HH0158,Retirement,Traditional IRA
+AC00430,HH0159,Retirement,Rollover IRA
+AC00431,HH0159,Taxable,Trust
+AC00432,HH0159,Retirement,Roth IRA
+AC00433,HH0160,Taxable,Individual
+AC00434,HH0161,Retirement,Rollover IRA
+AC00435,HH0161,Retirement,Roth IRA
+AC00436,HH0162,Retirement,Roth IRA
+AC00437,HH0162,Taxable,Individual
+AC00438,HH0162,Retirement,Traditional IRA
+AC00439,HH0163,Retirement,Rollover IRA
+AC00440,HH0164,Taxable,Joint
+AC00441,HH0165,Retirement,Traditional IRA
+AC00442,HH0165,Taxable,Individual
+AC00443,HH0165,Taxable,Joint
+AC00444,HH0165,Taxable,Joint
+AC00445,HH0165,Taxable,Individual
+AC00446,HH0165,Retirement,Rollover IRA
+AC00447,HH0166,Taxable,Individual
+AC00448,HH0166,Retirement,Roth IRA
+AC00449,HH0167,Retirement,Roth IRA
+AC00450,HH0167,Taxable,Trust
+AC00451,HH0168,Taxable,Individual
+AC00452,HH0168,Retirement,Rollover IRA
+AC00453,HH0169,Retirement,Roth IRA
+AC00454,HH0169,Retirement,Roth IRA
+AC00455,HH0169,Retirement,Traditional IRA
+AC00456,HH0170,Taxable,Joint
+AC00457,HH0170,Retirement,Roth IRA
+AC00458,HH0171,Taxable,Individual
+AC00459,HH0171,Retirement,Rollover IRA
+AC00460,HH0171,Taxable,Joint
+AC00461,HH0172,Retirement,Traditional IRA
+AC00462,HH0172,Taxable,Joint
+AC00463,HH0173,Taxable,Individual
+AC00464,HH0174,Taxable,Joint
+AC00465,HH0174,Taxable,Trust
+AC00466,HH0175,Taxable,Joint
+AC00467,HH0176,Retirement,Rollover IRA
+AC00468,HH0176,Retirement,Rollover IRA
+AC00469,HH0176,Taxable,Trust
+AC00470,HH0176,Taxable,Trust
+AC00471,HH0177,Taxable,Trust
+AC00472,HH0178,Retirement,Traditional IRA
+AC00473,HH0179,Retirement,Traditional IRA
+AC00474,HH0179,Retirement,Roth IRA
+AC00475,HH0180,Taxable,Joint
+AC00476,HH0181,Retirement,Rollover IRA
+AC00477,HH0181,Retirement,Rollover IRA
+AC00478,HH0182,Retirement,Traditional IRA
+AC00479,HH0182,Taxable,Individual
+AC00480,HH0183,Taxable,Trust
+AC00481,HH0183,Retirement,Roth IRA
+AC00482,HH0183,Taxable,Trust
+AC00483,HH0183,Taxable,Trust
+AC00484,HH0183,Retirement,Roth IRA
+AC00485,HH0184,Taxable,Joint
+AC00486,HH0185,Taxable,Trust
+AC00487,HH0185,Retirement,Rollover IRA
+AC00488,HH0186,Taxable,Joint
+AC00489,HH0186,Retirement,Roth IRA
+AC00490,HH0186,Taxable,Joint
+AC00491,HH0187,Taxable,Joint
+AC00492,HH0188,Retirement,Roth IRA
+AC00493,HH0188,Taxable,Trust
+AC00494,HH0188,Retirement,Traditional IRA
+AC00495,HH0189,Retirement,Roth IRA
+AC00496,HH0189,Retirement,Traditional IRA
+AC00497,HH0189,Retirement,Traditional IRA
+AC00498,HH0189,Taxable,Individual
+AC00499,HH0190,Retirement,Rollover IRA
+AC00500,HH0190,Retirement,Rollover IRA
+AC00501,HH0190,Retirement,Roth IRA
+AC00502,HH0191,Taxable,Individual
+AC00503,HH0191,Retirement,Traditional IRA
+AC00504,HH0191,Taxable,Trust
+AC00505,HH0191,Taxable,Individual
+AC00506,HH0192,Retirement,Roth IRA
+AC00507,HH0192,Taxable,Trust
+AC00508,HH0192,Taxable,Individual
+AC00509,HH0193,Taxable,Trust
+AC00510,HH0193,Retirement,Traditional IRA
+AC00511,HH0194,Retirement,Rollover IRA
+AC00512,HH0194,Taxable,Individual
+AC00513,HH0194,Retirement,Rollover IRA
+AC00514,HH0194,Taxable,Individual
+AC00515,HH0195,Taxable,Trust
+AC00516,HH0196,Retirement,Rollover IRA
+AC00517,HH0196,Taxable,Joint
+AC00518,HH0196,Taxable,Joint
+AC00519,HH0197,Taxable,Individual
+AC00520,HH0197,Retirement,Roth IRA
+AC00521,HH0197,Retirement,Traditional IRA
+AC00522,HH0198,Taxable,Trust
+AC00523,HH0198,Retirement,Roth IRA
+AC00524,HH0198,Retirement,Roth IRA
+AC00525,HH0198,Retirement,Rollover IRA
+AC00526,HH0199,Retirement,Rollover IRA
+AC00527,HH0199,Taxable,Trust
+AC00528,HH0199,Taxable,Trust
+AC00529,HH0199,Retirement,Traditional IRA
+AC00530,HH0200,Retirement,Traditional IRA
+AC00531,HH0201,Retirement,Roth IRA
+AC00532,HH0201,Taxable,Trust
+AC00533,HH0201,Taxable,Trust
+AC00534,HH0202,Taxable,Trust
+AC00535,HH0203,Taxable,Joint
+AC00536,HH0203,Retirement,Traditional IRA
+AC00537,HH0203,Retirement,Rollover IRA
+AC00538,HH0204,Taxable,Joint
+AC00539,HH0204,Taxable,Individual
+AC00540,HH0204,Taxable,Individual
+AC00541,HH0205,Taxable,Individual
+AC00542,HH0206,Retirement,Traditional IRA
+AC00543,HH0206,Retirement,Rollover IRA
+AC00544,HH0206,Taxable,Trust
+AC00545,HH0206,Taxable,Joint
+AC00546,HH0207,Taxable,Joint
+AC00547,HH0207,Retirement,Roth IRA
+AC00548,HH0208,Retirement,Rollover IRA
+AC00549,HH0208,Retirement,Traditional IRA
+AC00550,HH0209,Retirement,Traditional IRA
+AC00551,HH0209,Retirement,Traditional IRA
+AC00552,HH0209,Taxable,Trust
+AC00553,HH0209,Retirement,Traditional IRA
+AC00554,HH0209,Taxable,Joint
+AC00555,HH0210,Taxable,Trust
+AC00556,HH0210,Retirement,Roth IRA
+AC00557,HH0210,Retirement,Roth IRA
+AC00558,HH0211,Retirement,Rollover IRA
+AC00559,HH0211,Taxable,Trust
+AC00560,HH0211,Taxable,Individual
+AC00561,HH0212,Taxable,Joint
+AC00562,HH0213,Taxable,Trust
+AC00563,HH0214,Taxable,Trust
+AC00564,HH0215,Taxable,Individual
+AC00565,HH0215,Retirement,Rollover IRA
+AC00566,HH0216,Retirement,Traditional IRA
+AC00567,HH0216,Taxable,Individual
+AC00568,HH0217,Retirement,Traditional IRA
+AC00569,HH0217,Retirement,Traditional IRA
+AC00570,HH0218,Taxable,Individual
+AC00571,HH0218,Taxable,Individual
+AC00572,HH0218,Taxable,Joint
+AC00573,HH0219,Retirement,Traditional IRA
+AC00574,HH0220,Retirement,Traditional IRA
+AC00575,HH0220,Retirement,Traditional IRA
+AC00576,HH0220,Taxable,Individual
+AC00577,HH0221,Retirement,Roth IRA
+AC00578,HH0221,Retirement,Traditional IRA
+AC00579,HH0221,Taxable,Joint
+AC00580,HH0221,Taxable,Individual
+AC00581,HH0222,Retirement,Rollover IRA
+AC00582,HH0223,Retirement,Roth IRA
+AC00583,HH0223,Taxable,Trust
+AC00584,HH0223,Retirement,Roth IRA
+AC00585,HH0224,Taxable,Joint
+AC00586,HH0225,Taxable,Individual
+AC00587,HH0225,Taxable,Joint
+AC00588,HH0226,Retirement,Traditional IRA
+AC00589,HH0226,Taxable,Trust
+AC00590,HH0226,Retirement,Traditional IRA
+AC00591,HH0227,Taxable,Joint
+AC00592,HH0228,Retirement,Roth IRA
+AC00593,HH0228,Retirement,Traditional IRA
+AC00594,HH0229,Taxable,Trust
+AC00595,HH0229,Retirement,Traditional IRA
+AC00596,HH0229,Taxable,Trust
+AC00597,HH0229,Taxable,Individual
+AC00598,HH0230,Retirement,Traditional IRA
+AC00599,HH0231,Taxable,Joint
+AC00600,HH0231,Taxable,Trust
+AC00601,HH0231,Retirement,Traditional IRA
+AC00602,HH0232,Taxable,Joint
+AC00603,HH0232,Taxable,Joint
+AC00604,HH0232,Retirement,Roth IRA
+AC00605,HH0233,Taxable,Trust
+AC00606,HH0234,Retirement,Roth IRA
+AC00607,HH0234,Retirement,Roth IRA
+AC00608,HH0234,Taxable,Trust
+AC00609,HH0235,Taxable,Individual
+AC00610,HH0235,Taxable,Trust
+AC00611,HH0236,Retirement,Rollover IRA
+AC00612,HH0237,Taxable,Trust
+AC00613,HH0237,Retirement,Roth IRA
+AC00614,HH0237,Taxable,Joint
+AC00615,HH0237,Retirement,Roth IRA
+AC00616,HH0237,Taxable,Individual
+AC00617,HH0238,Taxable,Joint
+AC00618,HH0238,Taxable,Trust
+AC00619,HH0239,Retirement,Rollover IRA
+AC00620,HH0239,Retirement,Rollover IRA
+AC00621,HH0239,Retirement,Traditional IRA
+AC00622,HH0240,Retirement,Traditional IRA
+AC00623,HH0241,Retirement,Roth IRA
+AC00624,HH0242,Retirement,Traditional IRA
+AC00625,HH0242,Retirement,Rollover IRA
+AC00626,HH0242,Retirement,Traditional IRA
+AC00627,HH0243,Retirement,Roth IRA
+AC00628,HH0243,Retirement,Rollover IRA
+AC00629,HH0243,Taxable,Individual
+AC00630,HH0244,Taxable,Joint
+AC00631,HH0244,Taxable,Trust
+AC00632,HH0245,Taxable,Trust
+AC00633,HH0245,Taxable,Joint
+AC00634,HH0245,Retirement,Roth IRA
+AC00635,HH0246,Taxable,Joint
+AC00636,HH0246,Taxable,Individual
+AC00637,HH0247,Retirement,Rollover IRA
+AC00638,HH0247,Taxable,Individual
+AC00639,HH0248,Retirement,Traditional IRA
+AC00640,HH0248,Retirement,Traditional IRA
+AC00641,HH0248,Taxable,Trust
+AC00642,HH0249,Retirement,Roth IRA
+AC00643,HH0249,Taxable,Trust
+AC00644,HH0249,Retirement,Traditional IRA
+AC00645,HH0250,Retirement,Rollover IRA
+AC00646,HH0250,Retirement,Rollover IRA
+AC00647,HH0251,Retirement,Roth IRA
+AC00648,HH0251,Taxable,Trust
+AC00649,HH0251,Taxable,Joint
+AC00650,HH0252,Taxable,Individual
+AC00651,HH0252,Taxable,Trust
+AC00652,HH0253,Retirement,Traditional IRA
+AC00653,HH0253,Taxable,Individual
+AC00654,HH0253,Taxable,Trust
+AC00655,HH0253,Taxable,Joint
+AC00656,HH0254,Taxable,Individual
+AC00657,HH0254,Taxable,Trust
+AC00658,HH0254,Taxable,Trust
+AC00659,HH0255,Taxable,Joint
+AC00660,HH0255,Taxable,Trust
+AC00661,HH0256,Retirement,Traditional IRA
+AC00662,HH0256,Retirement,Traditional IRA
+AC00663,HH0257,Retirement,Rollover IRA
+AC00664,HH0257,Retirement,Roth IRA
+AC00665,HH0257,Taxable,Individual
+AC00666,HH0257,Retirement,Traditional IRA
+AC00667,HH0257,Taxable,Individual
+AC00668,HH0258,Retirement,Traditional IRA
+AC00669,HH0258,Taxable,Individual
+AC00670,HH0258,Retirement,Roth IRA
+AC00671,HH0258,Taxable,Individual
+AC00672,HH0259,Taxable,Joint
+AC00673,HH0260,Retirement,Roth IRA
+AC00674,HH0260,Retirement,Roth IRA
+AC00675,HH0261,Taxable,Joint
+AC00676,HH0261,Taxable,Joint
+AC00677,HH0262,Taxable,Joint
+AC00678,HH0262,Taxable,Individual
+AC00679,HH0262,Retirement,Rollover IRA
+AC00680,HH0262,Retirement,Roth IRA
+AC00681,HH0263,Retirement,Rollover IRA
+AC00682,HH0263,Retirement,Roth IRA
+AC00683,HH0263,Taxable,Trust
+AC00684,HH0263,Taxable,Individual
+AC00685,HH0264,Retirement,Traditional IRA
+AC00686,HH0264,Retirement,Traditional IRA
+AC00687,HH0264,Taxable,Trust
+AC00688,HH0265,Retirement,Roth IRA
+AC00689,HH0265,Taxable,Individual
+AC00690,HH0266,Retirement,Rollover IRA
+AC00691,HH0266,Retirement,Rollover IRA
+AC00692,HH0266,Taxable,Trust
+AC00693,HH0266,Taxable,Joint
+AC00694,HH0267,Taxable,Joint
+AC00695,HH0268,Taxable,Trust
+AC00696,HH0268,Taxable,Joint
+AC00697,HH0269,Retirement,Roth IRA
+AC00698,HH0269,Retirement,Rollover IRA
+AC00699,HH0270,Taxable,Individual
+AC00700,HH0270,Retirement,Rollover IRA
+AC00701,HH0271,Taxable,Joint
+AC00702,HH0271,Taxable,Trust
+AC00703,HH0272,Retirement,Rollover IRA
+AC00704,HH0273,Taxable,Trust
+AC00705,HH0274,Taxable,Individual
+AC00706,HH0274,Taxable,Joint
+AC00707,HH0274,Taxable,Individual
+AC00708,HH0275,Taxable,Trust
+AC00709,HH0276,Taxable,Joint
+AC00710,HH0276,Taxable,Individual
+AC00711,HH0277,Taxable,Trust
+AC00712,HH0278,Retirement,Traditional IRA
+AC00713,HH0278,Retirement,Rollover IRA
+AC00714,HH0279,Taxable,Individual
+AC00715,HH0279,Retirement,Traditional IRA
+AC00716,HH0280,Taxable,Joint
+AC00717,HH0280,Taxable,Individual
+AC00718,HH0280,Retirement,Rollover IRA
+AC00719,HH0281,Taxable,Trust
+AC00720,HH0281,Retirement,Rollover IRA
+AC00721,HH0282,Taxable,Trust
+AC00722,HH0282,Taxable,Individual
+AC00723,HH0283,Retirement,Traditional IRA
+AC00724,HH0283,Retirement,Traditional IRA
+AC00725,HH0283,Retirement,Rollover IRA
+AC00726,HH0283,Taxable,Individual
+AC00727,HH0284,Retirement,Rollover IRA
+AC00728,HH0285,Retirement,Roth IRA
+AC00729,HH0285,Taxable,Joint
+AC00730,HH0285,Taxable,Joint
+AC00731,HH0286,Retirement,Traditional IRA
+AC00732,HH0286,Retirement,Rollover IRA
+AC00733,HH0287,Taxable,Trust
+AC00734,HH0287,Taxable,Joint
+AC00735,HH0287,Retirement,Traditional IRA
+AC00736,HH0287,Retirement,Roth IRA
+AC00737,HH0288,Retirement,Roth IRA
+AC00738,HH0289,Retirement,Traditional IRA
+AC00739,HH0289,Taxable,Individual
+AC00740,HH0290,Taxable,Joint
+AC00741,HH0290,Retirement,Traditional IRA
+AC00742,HH0290,Taxable,Joint
+AC00743,HH0291,Retirement,Rollover IRA
+AC00744,HH0291,Retirement,Roth IRA
+AC00745,HH0291,Taxable,Trust
+AC00746,HH0292,Retirement,Roth IRA
+AC00747,HH0292,Retirement,Traditional IRA
+AC00748,HH0292,Retirement,Roth IRA
+AC00749,HH0293,Taxable,Individual
+AC00750,HH0294,Retirement,Rollover IRA
+AC00751,HH0294,Retirement,Roth IRA
+AC00752,HH0295,Taxable,Joint
+AC00753,HH0295,Retirement,Roth IRA
+AC00754,HH0295,Taxable,Individual
+AC00755,HH0295,Retirement,Roth IRA
+AC00756,HH0296,Retirement,Roth IRA
+AC00757,HH0296,Taxable,Joint
+AC00758,HH0296,Retirement,Roth IRA
+AC00759,HH0296,Taxable,Trust
+AC00760,HH0297,Retirement,Rollover IRA
+AC00761,HH0297,Retirement,Traditional IRA
+AC00762,HH0298,Taxable,Joint
+AC00763,HH0298,Retirement,Roth IRA
+AC00764,HH0299,Taxable,Joint
+AC00765,HH0299,Taxable,Trust
+AC00766,HH0299,Taxable,Trust
+AC00767,HH0300,Retirement,Rollover IRA
+AC00768,HH0300,Retirement,Roth IRA
+AC00769,HH0300,Taxable,Trust
+AC00770,HH0301,Taxable,Trust
+AC00771,HH0301,Retirement,Roth IRA
+AC00772,HH0301,Taxable,Joint
+AC00773,HH0301,Retirement,Roth IRA
+AC00774,HH0302,Taxable,Trust
+AC00775,HH0302,Taxable,Trust
+AC00776,HH0302,Taxable,Individual
+AC00777,HH0302,Taxable,Individual
+AC00778,HH0303,Retirement,Roth IRA
+AC00779,HH0303,Retirement,Traditional IRA
+AC00780,HH0304,Retirement,Traditional IRA
+AC00781,HH0304,Retirement,Traditional IRA
+AC00782,HH0304,Retirement,Traditional IRA
+AC00783,HH0305,Retirement,Traditional IRA
+AC00784,HH0305,Taxable,Joint
+AC00785,HH0306,Taxable,Joint
+AC00786,HH0307,Retirement,Traditional IRA
+AC00787,HH0307,Retirement,Rollover IRA
+AC00788,HH0307,Retirement,Traditional IRA
+AC00789,HH0308,Retirement,Traditional IRA
+AC00790,HH0308,Taxable,Joint
+AC00791,HH0308,Taxable,Individual
+AC00792,HH0309,Retirement,Roth IRA
+AC00793,HH0310,Taxable,Trust
+AC00794,HH0310,Retirement,Roth IRA
+AC00795,HH0310,Taxable,Trust
+AC00796,HH0311,Taxable,Trust
+AC00797,HH0311,Retirement,Rollover IRA
+AC00798,HH0312,Taxable,Individual
+AC00799,HH0313,Taxable,Joint
+AC00800,HH0313,Retirement,Roth IRA
+AC00801,HH0313,Taxable,Joint
+AC00802,HH0314,Taxable,Trust
+AC00803,HH0314,Taxable,Joint
+AC00804,HH0314,Taxable,Trust
+AC00805,HH0315,Retirement,Traditional IRA
+AC00806,HH0315,Taxable,Trust
+AC00807,HH0316,Taxable,Joint
+AC00808,HH0317,Retirement,Rollover IRA
+AC00809,HH0317,Taxable,Joint
+AC00810,HH0318,Retirement,Rollover IRA
+AC00811,HH0319,Retirement,Rollover IRA
+AC00812,HH0319,Taxable,Trust
+AC00813,HH0319,Retirement,Rollover IRA
+AC00814,HH0319,Retirement,Roth IRA
+AC00815,HH0320,Retirement,Rollover IRA
+AC00816,HH0320,Retirement,Roth IRA
+AC00817,HH0321,Retirement,Traditional IRA
+AC00818,HH0321,Retirement,Roth IRA
+AC00819,HH0321,Taxable,Joint
+AC00820,HH0321,Taxable,Trust
+AC00821,HH0322,Retirement,Rollover IRA
+AC00822,HH0323,Taxable,Trust
+AC00823,HH0324,Taxable,Joint
+AC00824,HH0324,Taxable,Individual
+AC00825,HH0325,Retirement,Roth IRA
+AC00826,HH0325,Taxable,Individual
+AC00827,HH0325,Taxable,Individual
+AC00828,HH0326,Retirement,Traditional IRA
+AC00829,HH0326,Retirement,Rollover IRA
+AC00830,HH0326,Retirement,Rollover IRA
+AC00831,HH0326,Taxable,Individual
+AC00832,HH0326,Retirement,Traditional IRA
+AC00833,HH0327,Taxable,Joint
+AC00834,HH0327,Retirement,Roth IRA
+AC00835,HH0328,Taxable,Trust
+AC00836,HH0328,Taxable,Joint
+AC00837,HH0329,Taxable,Joint
+AC00838,HH0330,Taxable,Joint
+AC00839,HH0330,Retirement,Rollover IRA
+AC00840,HH0330,Taxable,Individual
+AC00841,HH0331,Taxable,Individual
+AC00842,HH0331,Taxable,Individual
+AC00843,HH0332,Retirement,Rollover IRA
+AC00844,HH0332,Taxable,Joint
+AC00845,HH0332,Taxable,Trust
+AC00846,HH0332,Retirement,Rollover IRA
+AC00847,HH0333,Taxable,Trust
+AC00848,HH0333,Taxable,Joint
+AC00849,HH0334,Taxable,Trust
+AC00850,HH0334,Taxable,Joint
+AC00851,HH0334,Taxable,Individual
+AC00852,HH0335,Retirement,Roth IRA
+AC00853,HH0335,Taxable,Joint
+AC00854,HH0335,Taxable,Individual
+AC00855,HH0335,Retirement,Roth IRA
+AC00856,HH0336,Retirement,Roth IRA
+AC00857,HH0337,Retirement,Roth IRA
+AC00858,HH0337,Taxable,Joint
+AC00859,HH0338,Taxable,Individual
+AC00860,HH0338,Taxable,Individual
+AC00861,HH0338,Taxable,Trust
+AC00862,HH0338,Retirement,Traditional IRA
+AC00863,HH0339,Taxable,Individual
+AC00864,HH0339,Taxable,Individual
+AC00865,HH0340,Taxable,Individual
+AC00866,HH0340,Retirement,Roth IRA
+AC00867,HH0341,Retirement,Roth IRA
+AC00868,HH0341,Retirement,Traditional IRA
+AC00869,HH0341,Retirement,Roth IRA
+AC00870,HH0341,Taxable,Individual
+AC00871,HH0342,Taxable,Individual
+AC00872,HH0343,Retirement,Rollover IRA
+AC00873,HH0343,Retirement,Roth IRA
+AC00874,HH0343,Retirement,Rollover IRA
+AC00875,HH0343,Retirement,Traditional IRA
+AC00876,HH0344,Retirement,Traditional IRA
+AC00877,HH0344,Taxable,Joint
+AC00878,HH0345,Taxable,Individual
+AC00879,HH0345,Retirement,Roth IRA
+AC00880,HH0345,Taxable,Individual
+AC00881,HH0346,Retirement,Traditional IRA
+AC00882,HH0346,Retirement,Roth IRA
+AC00883,HH0347,Retirement,Rollover IRA
+AC00884,HH0347,Retirement,Roth IRA
+AC00885,HH0348,Retirement,Roth IRA
+AC00886,HH0349,Taxable,Trust
+AC00887,HH0350,Retirement,Traditional IRA
+AC00888,HH0350,Retirement,Rollover IRA
+AC00889,HH0351,Taxable,Joint
+AC00890,HH0351,Retirement,Roth IRA
+AC00891,HH0352,Taxable,Individual
+AC00892,HH0352,Taxable,Individual
+AC00893,HH0352,Taxable,Individual
+AC00894,HH0353,Retirement,Rollover IRA
+AC00895,HH0354,Retirement,Traditional IRA
+AC00896,HH0355,Retirement,Roth IRA
+AC00897,HH0356,Retirement,Traditional IRA
+AC00898,HH0356,Taxable,Joint
+AC00899,HH0357,Taxable,Trust
+AC00900,HH0357,Taxable,Trust
+AC00901,HH0358,Retirement,Traditional IRA
+AC00902,HH0359,Taxable,Joint
+AC00903,HH0359,Taxable,Trust
+AC00904,HH0359,Retirement,Rollover IRA
+AC00905,HH0360,Taxable,Joint
+AC00906,HH0360,Taxable,Joint
+AC00907,HH0360,Retirement,Traditional IRA
+AC00908,HH0361,Retirement,Roth IRA
+AC00909,HH0361,Taxable,Individual
+AC00910,HH0361,Taxable,Trust
+AC00911,HH0362,Retirement,Rollover IRA
+AC00912,HH0362,Retirement,Traditional IRA
+AC00913,HH0363,Taxable,Trust
+AC00914,HH0363,Taxable,Joint
+AC00915,HH0363,Taxable,Trust
+AC00916,HH0363,Taxable,Joint
+AC00917,HH0364,Retirement,Traditional IRA
+AC00918,HH0364,Retirement,Rollover IRA
+AC00919,HH0364,Taxable,Trust
+AC00920,HH0365,Taxable,Trust
+AC00921,HH0365,Retirement,Roth IRA
+AC00922,HH0365,Taxable,Individual
+AC00923,HH0366,Retirement,Rollover IRA
+AC00924,HH0367,Retirement,Roth IRA
+AC00925,HH0367,Taxable,Trust
+AC00926,HH0368,Retirement,Roth IRA
+AC00927,HH0368,Retirement,Roth IRA
+AC00928,HH0369,Retirement,Traditional IRA
+AC00929,HH0369,Taxable,Joint
+AC00930,HH0370,Retirement,Roth IRA
+AC00931,HH0370,Retirement,Rollover IRA
+AC00932,HH0370,Retirement,Roth IRA
+AC00933,HH0371,Taxable,Joint
+AC00934,HH0371,Taxable,Trust
+AC00935,HH0372,Retirement,Traditional IRA
+AC00936,HH0373,Retirement,Roth IRA
+AC00937,HH0374,Taxable,Individual
+AC00938,HH0375,Retirement,Roth IRA
+AC00939,HH0375,Retirement,Rollover IRA
+AC00940,HH0376,Taxable,Joint
+AC00941,HH0377,Taxable,Trust
+AC00942,HH0377,Taxable,Individual
+AC00943,HH0378,Taxable,Trust
+AC00944,HH0378,Retirement,Rollover IRA
+AC00945,HH0379,Taxable,Individual
+AC00946,HH0379,Retirement,Roth IRA
+AC00947,HH0380,Taxable,Individual
+AC00948,HH0380,Taxable,Trust
+AC00949,HH0380,Retirement,Traditional IRA
+AC00950,HH0380,Taxable,Individual
+AC00951,HH0380,Retirement,Roth IRA
+AC00952,HH0381,Retirement,Traditional IRA
+AC00953,HH0381,Retirement,Roth IRA
+AC00954,HH0381,Retirement,Roth IRA
+AC00955,HH0381,Retirement,Traditional IRA
+AC00956,HH0382,Taxable,Trust
+AC00957,HH0382,Retirement,Roth IRA
+AC00958,HH0382,Taxable,Trust
+AC00959,HH0383,Taxable,Individual
+AC00960,HH0383,Taxable,Trust
+AC00961,HH0384,Taxable,Joint
+AC00962,HH0384,Retirement,Roth IRA
+AC00963,HH0384,Taxable,Trust
+AC00964,HH0385,Taxable,Trust
+AC00965,HH0385,Retirement,Roth IRA
+AC00966,HH0385,Taxable,Joint
+AC00967,HH0385,Retirement,Traditional IRA
+AC00968,HH0386,Taxable,Trust
+AC00969,HH0386,Retirement,Roth IRA
+AC00970,HH0387,Retirement,Traditional IRA
+AC00971,HH0388,Taxable,Joint
+AC00972,HH0388,Taxable,Trust
+AC00973,HH0388,Taxable,Individual
+AC00974,HH0389,Taxable,Individual
+AC00975,HH0390,Retirement,Roth IRA
+AC00976,HH0390,Retirement,Traditional IRA
+AC00977,HH0390,Taxable,Trust
+AC00978,HH0391,Taxable,Individual
+AC00979,HH0392,Taxable,Joint
+AC00980,HH0393,Taxable,Individual
+AC00981,HH0393,Taxable,Trust
+AC00982,HH0393,Taxable,Trust
+AC00983,HH0394,Retirement,Roth IRA
+AC00984,HH0394,Retirement,Traditional IRA
+AC00985,HH0394,Retirement,Traditional IRA
+AC00986,HH0395,Retirement,Roth IRA
+AC00987,HH0395,Retirement,Traditional IRA
+AC00988,HH0395,Retirement,Roth IRA
+AC00989,HH0396,Taxable,Trust
+AC00990,HH0396,Retirement,Roth IRA
+AC00991,HH0396,Taxable,Individual
+AC00992,HH0396,Taxable,Individual
+AC00993,HH0397,Taxable,Joint
+AC00994,HH0397,Retirement,Traditional IRA
+AC00995,HH0397,Taxable,Trust
+AC00996,HH0397,Retirement,Roth IRA
+AC00997,HH0398,Taxable,Trust
+AC00998,HH0398,Retirement,Traditional IRA
+AC00999,HH0399,Retirement,Rollover IRA
+AC01000,HH0399,Retirement,Rollover IRA
+AC01001,HH0399,Retirement,Rollover IRA
+AC01002,HH0399,Taxable,Trust
+AC01003,HH0399,Retirement,Traditional IRA
+AC01004,HH0399,Taxable,Joint
+AC01005,HH0399,Taxable,Individual
+AC01006,HH0400,Retirement,Roth IRA
+AC01007,HH0400,Taxable,Trust
+AC01008,HH0401,Taxable,Trust
+AC01009,HH0402,Taxable,Individual
+AC01010,HH0402,Retirement,Traditional IRA
+AC01011,HH0402,Retirement,Traditional IRA
+AC01012,HH0402,Taxable,Individual
+AC01013,HH0403,Retirement,Traditional IRA
+AC01014,HH0403,Taxable,Individual
+AC01015,HH0404,Taxable,Joint
+AC01016,HH0404,Retirement,Rollover IRA
+AC01017,HH0404,Retirement,Roth IRA
+AC01018,HH0404,Retirement,Rollover IRA
+AC01019,HH0405,Retirement,Rollover IRA
+AC01020,HH0406,Retirement,Traditional IRA
+AC01021,HH0407,Taxable,Trust
+AC01022,HH0408,Retirement,Roth IRA
+AC01023,HH0408,Taxable,Joint
+AC01024,HH0408,Retirement,Roth IRA
+AC01025,HH0409,Retirement,Traditional IRA
+AC01026,HH0409,Taxable,Individual
+AC01027,HH0409,Taxable,Individual
+AC01028,HH0409,Taxable,Individual
+AC01029,HH0410,Taxable,Individual
+AC01030,HH0410,Retirement,Traditional IRA
+AC01031,HH0411,Retirement,Roth IRA
+AC01032,HH0412,Retirement,Roth IRA
+AC01033,HH0412,Taxable,Individual
+AC01034,HH0413,Taxable,Trust
+AC01035,HH0413,Taxable,Joint
+AC01036,HH0414,Retirement,Traditional IRA
+AC01037,HH0414,Taxable,Joint
+AC01038,HH0414,Retirement,Rollover IRA
+AC01039,HH0415,Retirement,Traditional IRA
+AC01040,HH0415,Retirement,Rollover IRA
+AC01041,HH0415,Retirement,Traditional IRA
+AC01042,HH0416,Retirement,Rollover IRA
+AC01043,HH0417,Taxable,Joint
+AC01044,HH0417,Retirement,Traditional IRA
+AC01045,HH0418,Taxable,Joint
+AC01046,HH0418,Retirement,Traditional IRA
+AC01047,HH0418,Taxable,Joint
+AC01048,HH0419,Retirement,Traditional IRA
+AC01049,HH0419,Retirement,Traditional IRA
+AC01050,HH0420,Retirement,Traditional IRA
+AC01051,HH0420,Retirement,Traditional IRA
+AC01052,HH0421,Retirement,Traditional IRA
+AC01053,HH0421,Retirement,Roth IRA
+AC01054,HH0421,Retirement,Traditional IRA
+AC01055,HH0422,Taxable,Trust
+AC01056,HH0422,Taxable,Trust
+AC01057,HH0423,Retirement,Roth IRA
+AC01058,HH0424,Retirement,Rollover IRA
+AC01059,HH0424,Retirement,Roth IRA
+AC01060,HH0425,Taxable,Individual
+AC01061,HH0425,Retirement,Traditional IRA
+AC01062,HH0425,Taxable,Joint
+AC01063,HH0426,Taxable,Joint
+AC01064,HH0426,Retirement,Rollover IRA
+AC01065,HH0427,Taxable,Trust
+AC01066,HH0427,Retirement,Rollover IRA
+AC01067,HH0427,Taxable,Trust
+AC01068,HH0427,Retirement,Rollover IRA
+AC01069,HH0428,Taxable,Joint
+AC01070,HH0428,Retirement,Rollover IRA
+AC01071,HH0429,Taxable,Joint
+AC01072,HH0429,Taxable,Trust
+AC01073,HH0430,Retirement,Rollover IRA
+AC01074,HH0430,Taxable,Joint
+AC01075,HH0430,Taxable,Individual
+AC01076,HH0431,Retirement,Rollover IRA
+AC01077,HH0431,Taxable,Joint
+AC01078,HH0432,Taxable,Trust
+AC01079,HH0432,Retirement,Roth IRA
+AC01080,HH0433,Retirement,Roth IRA
+AC01081,HH0434,Taxable,Individual
+AC01082,HH0434,Taxable,Joint
+AC01083,HH0434,Taxable,Joint
+AC01084,HH0435,Taxable,Trust
+AC01085,HH0435,Taxable,Joint
+AC01086,HH0436,Retirement,Traditional IRA
+AC01087,HH0436,Taxable,Joint
+AC01088,HH0436,Retirement,Rollover IRA
+AC01089,HH0436,Taxable,Joint
+AC01090,HH0437,Retirement,Roth IRA
+AC01091,HH0437,Retirement,Roth IRA
+AC01092,HH0438,Taxable,Joint
+AC01093,HH0438,Retirement,Rollover IRA
+AC01094,HH0439,Taxable,Joint
+AC01095,HH0439,Retirement,Roth IRA
+AC01096,HH0440,Taxable,Joint
+AC01097,HH0441,Retirement,Roth IRA
+AC01098,HH0441,Retirement,Traditional IRA
+AC01099,HH0441,Retirement,Rollover IRA
+AC01100,HH0441,Retirement,Rollover IRA
+AC01101,HH0442,Retirement,Rollover IRA
+AC01102,HH0443,Retirement,Roth IRA
+AC01103,HH0443,Taxable,Joint
+AC01104,HH0443,Retirement,Rollover IRA
+AC01105,HH0443,Retirement,Traditional IRA
+AC01106,HH0444,Retirement,Roth IRA
+AC01107,HH0445,Taxable,Joint
+AC01108,HH0445,Retirement,Traditional IRA
+AC01109,HH0446,Retirement,Roth IRA
+AC01110,HH0447,Retirement,Traditional IRA
+AC01111,HH0447,Taxable,Joint
+AC01112,HH0447,Retirement,Rollover IRA
+AC01113,HH0448,Retirement,Roth IRA
+AC01114,HH0449,Retirement,Roth IRA
+AC01115,HH0449,Taxable,Trust
+AC01116,HH0449,Taxable,Trust
+AC01117,HH0450,Retirement,Rollover IRA
+AC01118,HH0450,Taxable,Trust
+AC01119,HH0450,Taxable,Trust
+AC01120,HH0450,Taxable,Trust
+AC01121,HH0451,Retirement,Rollover IRA
+AC01122,HH0451,Retirement,Roth IRA
+AC01123,HH0451,Taxable,Individual
+AC01124,HH0452,Retirement,Traditional IRA
+AC01125,HH0453,Taxable,Trust
+AC01126,HH0453,Retirement,Rollover IRA
+AC01127,HH0453,Retirement,Traditional IRA
+AC01128,HH0454,Retirement,Roth IRA
+AC01129,HH0454,Taxable,Individual
+AC01130,HH0455,Retirement,Roth IRA
+AC01131,HH0456,Taxable,Joint
+AC01132,HH0456,Taxable,Trust
+AC01133,HH0457,Taxable,Trust
+AC01134,HH0457,Retirement,Roth IRA
+AC01135,HH0457,Taxable,Joint
+AC01136,HH0457,Retirement,Rollover IRA
+AC01137,HH0458,Retirement,Rollover IRA
+AC01138,HH0458,Retirement,Traditional IRA
+AC01139,HH0459,Taxable,Joint
+AC01140,HH0459,Taxable,Trust
+AC01141,HH0459,Taxable,Joint
+AC01142,HH0460,Taxable,Trust
+AC01143,HH0460,Taxable,Trust
+AC01144,HH0460,Retirement,Traditional IRA
+AC01145,HH0461,Taxable,Joint
+AC01146,HH0461,Retirement,Traditional IRA
+AC01147,HH0462,Retirement,Roth IRA
+AC01148,HH0462,Retirement,Rollover IRA
+AC01149,HH0463,Retirement,Rollover IRA
+AC01150,HH0463,Retirement,Rollover IRA
+AC01151,HH0463,Retirement,Roth IRA
+AC01152,HH0464,Taxable,Trust
+AC01153,HH0464,Retirement,Rollover IRA
+AC01154,HH0465,Taxable,Trust
+AC01155,HH0466,Retirement,Rollover IRA
+AC01156,HH0466,Retirement,Rollover IRA
+AC01157,HH0467,Retirement,Traditional IRA
+AC01158,HH0467,Retirement,Roth IRA
+AC01159,HH0467,Retirement,Traditional IRA
+AC01160,HH0467,Retirement,Roth IRA
+AC01161,HH0468,Retirement,Traditional IRA
+AC01162,HH0468,Taxable,Joint
+AC01163,HH0469,Retirement,Rollover IRA
+AC01164,HH0469,Taxable,Trust
+AC01165,HH0470,Taxable,Joint
+AC01166,HH0471,Taxable,Joint
+AC01167,HH0472,Taxable,Trust
+AC01168,HH0472,Taxable,Trust
+AC01169,HH0472,Retirement,Traditional IRA
+AC01170,HH0472,Retirement,Traditional IRA
+AC01171,HH0472,Taxable,Individual
+AC01172,HH0473,Taxable,Trust
+AC01173,HH0473,Taxable,Individual
+AC01174,HH0473,Retirement,Roth IRA
+AC01175,HH0474,Taxable,Joint
+AC01176,HH0474,Retirement,Rollover IRA
+AC01177,HH0474,Taxable,Trust
+AC01178,HH0475,Taxable,Trust
+AC01179,HH0475,Taxable,Trust
+AC01180,HH0475,Retirement,Traditional IRA
+AC01181,HH0476,Retirement,Rollover IRA
+AC01182,HH0476,Taxable,Joint
+AC01183,HH0477,Retirement,Traditional IRA
+AC01184,HH0477,Taxable,Individual
+AC01185,HH0477,Retirement,Roth IRA
+AC01186,HH0477,Taxable,Joint
+AC01187,HH0478,Retirement,Roth IRA
+AC01188,HH0478,Retirement,Traditional IRA
+AC01189,HH0478,Retirement,Roth IRA
+AC01190,HH0478,Retirement,Roth IRA
+AC01191,HH0478,Retirement,Traditional IRA
+AC01192,HH0479,Taxable,Trust
+AC01193,HH0479,Retirement,Traditional IRA
+AC01194,HH0479,Taxable,Trust
+AC01195,HH0480,Retirement,Traditional IRA
+AC01196,HH0480,Taxable,Joint
+AC01197,HH0480,Taxable,Joint
+AC01198,HH0481,Retirement,Traditional IRA
+AC01199,HH0481,Taxable,Trust
+AC01200,HH0482,Retirement,Rollover IRA
+AC01201,HH0482,Taxable,Individual
+AC01202,HH0482,Taxable,Trust
+AC01203,HH0482,Taxable,Individual
+AC01204,HH0483,Retirement,Roth IRA
+AC01205,HH0484,Retirement,Rollover IRA
+AC01206,HH0484,Retirement,Rollover IRA
+AC01207,HH0484,Taxable,Joint
+AC01208,HH0485,Taxable,Individual
+AC01209,HH0485,Retirement,Roth IRA
+AC01210,HH0486,Taxable,Individual
+AC01211,HH0486,Taxable,Individual
+AC01212,HH0486,Retirement,Rollover IRA
+AC01213,HH0487,Retirement,Roth IRA
+AC01214,HH0487,Taxable,Joint
+AC01215,HH0487,Taxable,Joint
+AC01216,HH0487,Retirement,Rollover IRA
+AC01217,HH0488,Taxable,Trust
+AC01218,HH0488,Taxable,Trust
+AC01219,HH0488,Taxable,Individual
+AC01220,HH0489,Taxable,Individual
+AC01221,HH0490,Retirement,Traditional IRA
+AC01222,HH0490,Retirement,Roth IRA
+AC01223,HH0490,Retirement,Rollover IRA
+AC01224,HH0491,Retirement,Roth IRA
+AC01225,HH0491,Taxable,Trust
+AC01226,HH0491,Taxable,Joint
+AC01227,HH0491,Retirement,Traditional IRA
+AC01228,HH0492,Taxable,Individual
+AC01229,HH0492,Retirement,Roth IRA
+AC01230,HH0492,Retirement,Roth IRA
+AC01231,HH0493,Retirement,Roth IRA
+AC01232,HH0493,Retirement,Rollover IRA
+AC01233,HH0493,Taxable,Trust
+AC01234,HH0493,Retirement,Traditional IRA
+AC01235,HH0494,Taxable,Joint
+AC01236,HH0494,Retirement,Roth IRA
+AC01237,HH0494,Retirement,Rollover IRA
+AC01238,HH0494,Retirement,Traditional IRA
+AC01239,HH0495,Taxable,Joint
+AC01240,HH0495,Taxable,Individual
+AC01241,HH0495,Retirement,Rollover IRA
+AC01242,HH0495,Retirement,Roth IRA
+AC01243,HH0496,Retirement,Rollover IRA
+AC01244,HH0496,Taxable,Individual
+AC01245,HH0497,Taxable,Individual
+AC01246,HH0497,Retirement,Traditional IRA
+AC01247,HH0498,Retirement,Traditional IRA
+AC01248,HH0498,Retirement,Rollover IRA
+AC01249,HH0498,Retirement,Traditional IRA
+AC01250,HH0498,Retirement,Traditional IRA
+AC01251,HH0499,Taxable,Trust
+AC01252,HH0499,Taxable,Joint
+AC01253,HH0499,Retirement,Traditional IRA
+AC01254,HH0499,Retirement,Roth IRA
+AC01255,HH0500,Retirement,Rollover IRA
+AC01256,HH0501,Taxable,Individual
+AC01257,HH0502,Taxable,Trust
+AC01258,HH0502,Taxable,Joint
+AC01259,HH0503,Retirement,Rollover IRA
+AC01260,HH0503,Retirement,Rollover IRA
+AC01261,HH0503,Taxable,Trust
+AC01262,HH0504,Taxable,Joint
+AC01263,HH0504,Retirement,Traditional IRA
+AC01264,HH0504,Taxable,Individual
+AC01265,HH0504,Taxable,Individual
+AC01266,HH0505,Retirement,Roth IRA
+AC01267,HH0505,Taxable,Trust
+AC01268,HH0505,Taxable,Trust
+AC01269,HH0506,Retirement,Roth IRA
+AC01270,HH0507,Taxable,Trust
+AC01271,HH0507,Retirement,Traditional IRA
+AC01272,HH0508,Retirement,Roth IRA
+AC01273,HH0508,Retirement,Traditional IRA
+AC01274,HH0508,Retirement,Traditional IRA
+AC01275,HH0508,Taxable,Individual
+AC01276,HH0509,Retirement,Rollover IRA
+AC01277,HH0509,Taxable,Joint
+AC01278,HH0510,Retirement,Rollover IRA
+AC01279,HH0511,Retirement,Roth IRA
+AC01280,HH0511,Taxable,Individual
+AC01281,HH0512,Taxable,Individual
+AC01282,HH0512,Retirement,Traditional IRA
+AC01283,HH0512,Retirement,Roth IRA
+AC01284,HH0513,Taxable,Trust
+AC01285,HH0513,Taxable,Trust
+AC01286,HH0514,Retirement,Roth IRA
+AC01287,HH0515,Retirement,Roth IRA
+AC01288,HH0515,Taxable,Joint
+AC01289,HH0516,Retirement,Traditional IRA
+AC01290,HH0516,Taxable,Trust
+AC01291,HH0516,Retirement,Traditional IRA
+AC01292,HH0516,Taxable,Individual
+AC01293,HH0516,Retirement,Roth IRA
+AC01294,HH0517,Retirement,Roth IRA
+AC01295,HH0517,Retirement,Traditional IRA
+AC01296,HH0518,Retirement,Roth IRA
+AC01297,HH0518,Retirement,Roth IRA
+AC01298,HH0519,Retirement,Traditional IRA
+AC01299,HH0520,Taxable,Individual
+AC01300,HH0520,Retirement,Roth IRA
+AC01301,HH0521,Retirement,Roth IRA
+AC01302,HH0521,Taxable,Joint
+AC01303,HH0521,Retirement,Traditional IRA
+AC01304,HH0521,Retirement,Rollover IRA
+AC01305,HH0522,Retirement,Traditional IRA
+AC01306,HH0522,Taxable,Trust
+AC01307,HH0522,Retirement,Traditional IRA
+AC01308,HH0523,Taxable,Trust
+AC01309,HH0523,Taxable,Trust
+AC01310,HH0524,Taxable,Individual
+AC01311,HH0524,Retirement,Traditional IRA
+AC01312,HH0524,Retirement,Rollover IRA
+AC01313,HH0524,Taxable,Joint
+AC01314,HH0525,Retirement,Rollover IRA
+AC01315,HH0525,Retirement,Traditional IRA
+AC01316,HH0526,Retirement,Traditional IRA
+AC01317,HH0526,Taxable,Trust
 AC01318,HH0526,Taxable,Individual
-AC01319,HH0527,Retirement,Traditional IRA
-AC01320,HH0527,Retirement,Roth IRA
-AC01321,HH0527,Taxable,Joint
-AC01322,HH0528,Retirement,Traditional IRA
-AC01323,HH0528,Retirement,Traditional IRA
-AC01324,HH0529,Retirement,Traditional IRA
-AC01325,HH0529,Retirement,Roth IRA
-AC01326,HH0529,Retirement,Rollover IRA
-AC01327,HH0530,Retirement,Roth IRA
-AC01328,HH0530,Taxable,Individual
-AC01329,HH0531,Taxable,Joint
-AC01330,HH0531,Taxable,Trust
-AC01331,HH0532,Taxable,Joint
-AC01332,HH0532,Retirement,Rollover IRA
-AC01333,HH0532,Retirement,Traditional IRA
-AC01334,HH0533,Retirement,Roth IRA
-AC01335,HH0533,Retirement,Traditional IRA
-AC01336,HH0533,Taxable,Joint
-AC01337,HH0534,Retirement,Rollover IRA
-AC01338,HH0534,Retirement,Traditional IRA
-AC01339,HH0535,Retirement,Roth IRA
-AC01340,HH0535,Retirement,Traditional IRA
-AC01341,HH0535,Taxable,Trust
-AC01342,HH0536,Retirement,Roth IRA
-AC01343,HH0536,Taxable,Joint
-AC01344,HH0537,Retirement,Rollover IRA
-AC01345,HH0537,Retirement,Rollover IRA
-AC01346,HH0537,Taxable,Joint
+AC01319,HH0526,Taxable,Individual
+AC01320,HH0527,Taxable,Joint
+AC01321,HH0528,Taxable,Trust
+AC01322,HH0528,Taxable,Joint
+AC01323,HH0529,Taxable,Individual
+AC01324,HH0529,Retirement,Rollover IRA
+AC01325,HH0529,Retirement,Traditional IRA
+AC01326,HH0529,Retirement,Traditional IRA
+AC01327,HH0530,Retirement,Traditional IRA
+AC01328,HH0530,Taxable,Joint
+AC01329,HH0530,Retirement,Roth IRA
+AC01330,HH0530,Retirement,Roth IRA
+AC01331,HH0531,Taxable,Joint
+AC01332,HH0531,Taxable,Trust
+AC01333,HH0531,Retirement,Roth IRA
+AC01334,HH0532,Taxable,Joint
+AC01335,HH0532,Retirement,Rollover IRA
+AC01336,HH0532,Taxable,Individual
+AC01337,HH0533,Retirement,Rollover IRA
+AC01338,HH0533,Taxable,Individual
+AC01339,HH0533,Retirement,Roth IRA
+AC01340,HH0534,Retirement,Traditional IRA
+AC01341,HH0534,Retirement,Traditional IRA
+AC01342,HH0534,Retirement,Rollover IRA
+AC01343,HH0535,Taxable,Trust
+AC01344,HH0535,Retirement,Rollover IRA
+AC01345,HH0536,Taxable,Trust
+AC01346,HH0536,Taxable,Joint
 AC01347,HH0537,Retirement,Roth IRA
-AC01348,HH0538,Taxable,Individual
-AC01349,HH0538,Retirement,Rollover IRA
-AC01350,HH0538,Taxable,Individual
-AC01351,HH0539,Taxable,Trust
-AC01352,HH0539,Retirement,Roth IRA
-AC01353,HH0540,Taxable,Trust
-AC01354,HH0540,Retirement,Traditional IRA
-AC01355,HH0541,Taxable,Joint
-AC01356,HH0541,Retirement,Roth IRA
-AC01357,HH0541,Taxable,Individual
-AC01358,HH0541,Taxable,Joint
-AC01359,HH0541,Retirement,Roth IRA
-AC01360,HH0542,Taxable,Trust
-AC01361,HH0542,Taxable,Individual
-AC01362,HH0542,Taxable,Joint
-AC01363,HH0542,Retirement,Roth IRA
-AC01364,HH0543,Retirement,Traditional IRA
-AC01365,HH0544,Retirement,Traditional IRA
-AC01366,HH0544,Retirement,Rollover IRA
-AC01367,HH0545,Taxable,Joint
-AC01368,HH0545,Retirement,Roth IRA
-AC01369,HH0546,Retirement,Traditional IRA
-AC01370,HH0546,Retirement,Roth IRA
-AC01371,HH0546,Taxable,Trust
-AC01372,HH0546,Taxable,Individual
-AC01373,HH0547,Taxable,Trust
-AC01374,HH0547,Taxable,Individual
-AC01375,HH0547,Taxable,Joint
-AC01376,HH0547,Retirement,Rollover IRA
-AC01377,HH0548,Retirement,Rollover IRA
-AC01378,HH0548,Taxable,Joint
-AC01379,HH0548,Retirement,Rollover IRA
-AC01380,HH0549,Taxable,Trust
-AC01381,HH0549,Taxable,Trust
-AC01382,HH0550,Taxable,Individual
-AC01383,HH0550,Taxable,Joint
-AC01384,HH0550,Taxable,Trust
-AC01385,HH0550,Taxable,Joint
-AC01386,HH0551,Retirement,Rollover IRA
-AC01387,HH0552,Retirement,Traditional IRA
-AC01388,HH0552,Retirement,Rollover IRA
-AC01389,HH0553,Retirement,Traditional IRA
-AC01390,HH0553,Taxable,Trust
-AC01391,HH0554,Taxable,Individual
-AC01392,HH0554,Taxable,Joint
-AC01393,HH0555,Retirement,Traditional IRA
-AC01394,HH0555,Retirement,Rollover IRA
-AC01395,HH0556,Retirement,Rollover IRA
-AC01396,HH0557,Taxable,Individual
-AC01397,HH0558,Taxable,Individual
-AC01398,HH0558,Retirement,Roth IRA
+AC01348,HH0537,Retirement,Roth IRA
+AC01349,HH0537,Retirement,Traditional IRA
+AC01350,HH0538,Taxable,Joint
+AC01351,HH0538,Taxable,Trust
+AC01352,HH0539,Taxable,Trust
+AC01353,HH0539,Retirement,Rollover IRA
+AC01354,HH0539,Taxable,Joint
+AC01355,HH0539,Retirement,Traditional IRA
+AC01356,HH0540,Retirement,Traditional IRA
+AC01357,HH0540,Retirement,Traditional IRA
+AC01358,HH0541,Taxable,Trust
+AC01359,HH0542,Taxable,Trust
+AC01360,HH0543,Taxable,Individual
+AC01361,HH0543,Taxable,Trust
+AC01362,HH0543,Retirement,Rollover IRA
+AC01363,HH0543,Taxable,Individual
+AC01364,HH0544,Retirement,Traditional IRA
+AC01365,HH0545,Taxable,Joint
+AC01366,HH0545,Retirement,Rollover IRA
+AC01367,HH0545,Retirement,Traditional IRA
+AC01368,HH0545,Taxable,Individual
+AC01369,HH0546,Taxable,Joint
+AC01370,HH0547,Retirement,Rollover IRA
+AC01371,HH0547,Retirement,Rollover IRA
+AC01372,HH0548,Taxable,Individual
+AC01373,HH0548,Taxable,Individual
+AC01374,HH0548,Retirement,Roth IRA
+AC01375,HH0549,Retirement,Traditional IRA
+AC01376,HH0549,Taxable,Joint
+AC01377,HH0550,Retirement,Rollover IRA
+AC01378,HH0550,Retirement,Traditional IRA
+AC01379,HH0550,Retirement,Rollover IRA
+AC01380,HH0551,Retirement,Rollover IRA
+AC01381,HH0552,Retirement,Rollover IRA
+AC01382,HH0552,Taxable,Individual
+AC01383,HH0553,Retirement,Traditional IRA
+AC01384,HH0553,Retirement,Roth IRA
+AC01385,HH0553,Taxable,Individual
+AC01386,HH0554,Retirement,Roth IRA
+AC01387,HH0554,Retirement,Traditional IRA
+AC01388,HH0554,Retirement,Roth IRA
+AC01389,HH0554,Taxable,Joint
+AC01390,HH0555,Taxable,Trust
+AC01391,HH0556,Retirement,Roth IRA
+AC01392,HH0556,Retirement,Rollover IRA
+AC01393,HH0557,Taxable,Trust
+AC01394,HH0557,Retirement,Roth IRA
+AC01395,HH0557,Retirement,Traditional IRA
+AC01396,HH0558,Taxable,Joint
+AC01397,HH0558,Retirement,Roth IRA
+AC01398,HH0558,Taxable,Trust
 AC01399,HH0558,Taxable,Trust
-AC01400,HH0559,Taxable,Individual
-AC01401,HH0560,Retirement,Roth IRA
-AC01402,HH0560,Taxable,Joint
-AC01403,HH0561,Taxable,Trust
-AC01404,HH0562,Taxable,Joint
-AC01405,HH0562,Retirement,Roth IRA
-AC01406,HH0563,Retirement,Rollover IRA
-AC01407,HH0563,Taxable,Joint
-AC01408,HH0564,Taxable,Joint
-AC01409,HH0564,Taxable,Individual
-AC01410,HH0564,Taxable,Joint
-AC01411,HH0565,Retirement,Rollover IRA
-AC01412,HH0565,Retirement,Roth IRA
-AC01413,HH0566,Retirement,Rollover IRA
-AC01414,HH0566,Retirement,Rollover IRA
-AC01415,HH0567,Taxable,Individual
-AC01416,HH0567,Taxable,Trust
-AC01417,HH0567,Taxable,Trust
-AC01418,HH0567,Taxable,Individual
-AC01419,HH0568,Retirement,Roth IRA
-AC01420,HH0569,Retirement,Rollover IRA
-AC01421,HH0569,Retirement,Rollover IRA
-AC01422,HH0569,Retirement,Roth IRA
-AC01423,HH0570,Retirement,Traditional IRA
-AC01424,HH0570,Retirement,Roth IRA
-AC01425,HH0571,Retirement,Traditional IRA
-AC01426,HH0571,Retirement,Roth IRA
-AC01427,HH0571,Retirement,Rollover IRA
-AC01428,HH0571,Taxable,Individual
-AC01429,HH0572,Taxable,Individual
-AC01430,HH0573,Retirement,Roth IRA
-AC01431,HH0573,Retirement,Rollover IRA
-AC01432,HH0573,Retirement,Roth IRA
-AC01433,HH0574,Taxable,Joint
-AC01434,HH0574,Taxable,Trust
-AC01435,HH0574,Retirement,Roth IRA
-AC01436,HH0575,Taxable,Joint
-AC01437,HH0575,Retirement,Rollover IRA
-AC01438,HH0575,Taxable,Joint
-AC01439,HH0576,Retirement,Rollover IRA
-AC01440,HH0576,Retirement,Roth IRA
-AC01441,HH0576,Taxable,Joint
-AC01442,HH0577,Taxable,Individual
-AC01443,HH0578,Retirement,Roth IRA
-AC01444,HH0578,Retirement,Traditional IRA
-AC01445,HH0579,Taxable,Trust
-AC01446,HH0579,Retirement,Roth IRA
-AC01447,HH0579,Taxable,Individual
-AC01448,HH0579,Retirement,Traditional IRA
-AC01449,HH0580,Retirement,Rollover IRA
-AC01450,HH0580,Retirement,Traditional IRA
-AC01451,HH0580,Taxable,Individual
-AC01452,HH0580,Taxable,Joint
-AC01453,HH0581,Taxable,Joint
-AC01454,HH0581,Taxable,Trust
-AC01455,HH0582,Retirement,Roth IRA
-AC01456,HH0582,Retirement,Roth IRA
-AC01457,HH0583,Taxable,Joint
-AC01458,HH0583,Retirement,Traditional IRA
-AC01459,HH0583,Taxable,Trust
-AC01460,HH0584,Taxable,Individual
-AC01461,HH0584,Retirement,Rollover IRA
-AC01462,HH0584,Taxable,Joint
-AC01463,HH0585,Retirement,Roth IRA
-AC01464,HH0585,Taxable,Individual
-AC01465,HH0585,Retirement,Traditional IRA
-AC01466,HH0585,Retirement,Roth IRA
-AC01467,HH0586,Retirement,Traditional IRA
-AC01468,HH0586,Taxable,Individual
-AC01469,HH0586,Taxable,Joint
-AC01470,HH0587,Taxable,Trust
-AC01471,HH0587,Retirement,Traditional IRA
-AC01472,HH0588,Retirement,Traditional IRA
-AC01473,HH0588,Taxable,Trust
-AC01474,HH0588,Retirement,Rollover IRA
-AC01475,HH0589,Retirement,Roth IRA
-AC01476,HH0589,Taxable,Individual
-AC01477,HH0590,Taxable,Joint
+AC01400,HH0558,Taxable,Joint
+AC01401,HH0559,Retirement,Roth IRA
+AC01402,HH0559,Taxable,Trust
+AC01403,HH0559,Taxable,Individual
+AC01404,HH0559,Retirement,Roth IRA
+AC01405,HH0560,Taxable,Joint
+AC01406,HH0560,Taxable,Individual
+AC01407,HH0560,Retirement,Rollover IRA
+AC01408,HH0561,Taxable,Individual
+AC01409,HH0561,Taxable,Joint
+AC01410,HH0562,Taxable,Joint
+AC01411,HH0562,Retirement,Rollover IRA
+AC01412,HH0563,Taxable,Individual
+AC01413,HH0563,Retirement,Rollover IRA
+AC01414,HH0563,Retirement,Rollover IRA
+AC01415,HH0563,Retirement,Rollover IRA
+AC01416,HH0564,Retirement,Roth IRA
+AC01417,HH0564,Retirement,Traditional IRA
+AC01418,HH0564,Taxable,Individual
+AC01419,HH0564,Taxable,Trust
+AC01420,HH0565,Taxable,Trust
+AC01421,HH0565,Taxable,Trust
+AC01422,HH0565,Taxable,Joint
+AC01423,HH0566,Retirement,Traditional IRA
+AC01424,HH0566,Taxable,Joint
+AC01425,HH0566,Retirement,Roth IRA
+AC01426,HH0567,Retirement,Roth IRA
+AC01427,HH0567,Taxable,Trust
+AC01428,HH0567,Retirement,Traditional IRA
+AC01429,HH0568,Retirement,Rollover IRA
+AC01430,HH0569,Retirement,Roth IRA
+AC01431,HH0569,Retirement,Traditional IRA
+AC01432,HH0570,Retirement,Roth IRA
+AC01433,HH0570,Taxable,Individual
+AC01434,HH0570,Taxable,Individual
+AC01435,HH0570,Taxable,Joint
+AC01436,HH0570,Retirement,Rollover IRA
+AC01437,HH0571,Taxable,Trust
+AC01438,HH0571,Taxable,Individual
+AC01439,HH0572,Taxable,Individual
+AC01440,HH0573,Retirement,Rollover IRA
+AC01441,HH0573,Retirement,Roth IRA
+AC01442,HH0574,Retirement,Rollover IRA
+AC01443,HH0574,Retirement,Traditional IRA
+AC01444,HH0575,Taxable,Individual
+AC01445,HH0575,Taxable,Joint
+AC01446,HH0575,Taxable,Individual
+AC01447,HH0576,Retirement,Rollover IRA
+AC01448,HH0576,Taxable,Individual
+AC01449,HH0576,Retirement,Traditional IRA
+AC01450,HH0577,Retirement,Rollover IRA
+AC01451,HH0578,Taxable,Joint
+AC01452,HH0578,Taxable,Individual
+AC01453,HH0579,Retirement,Rollover IRA
+AC01454,HH0580,Taxable,Individual
+AC01455,HH0580,Taxable,Joint
+AC01456,HH0580,Retirement,Rollover IRA
+AC01457,HH0580,Retirement,Traditional IRA
+AC01458,HH0581,Retirement,Roth IRA
+AC01459,HH0582,Taxable,Joint
+AC01460,HH0582,Taxable,Individual
+AC01461,HH0583,Retirement,Traditional IRA
+AC01462,HH0583,Retirement,Rollover IRA
+AC01463,HH0584,Retirement,Traditional IRA
+AC01464,HH0584,Taxable,Trust
+AC01465,HH0585,Retirement,Roth IRA
+AC01466,HH0585,Taxable,Individual
+AC01467,HH0586,Retirement,Roth IRA
+AC01468,HH0586,Taxable,Joint
+AC01469,HH0586,Taxable,Trust
+AC01470,HH0587,Taxable,Individual
+AC01471,HH0587,Taxable,Trust
+AC01472,HH0588,Taxable,Individual
+AC01473,HH0589,Taxable,Individual
+AC01474,HH0589,Taxable,Trust
+AC01475,HH0590,Retirement,Roth IRA
+AC01476,HH0590,Taxable,Individual
+AC01477,HH0591,Retirement,Rollover IRA
 AC01478,HH0591,Taxable,Joint
-AC01479,HH0591,Taxable,Trust
-AC01480,HH0591,Taxable,Individual
+AC01479,HH0592,Retirement,Rollover IRA
+AC01480,HH0592,Retirement,Traditional IRA
 AC01481,HH0592,Taxable,Trust
-AC01482,HH0592,Retirement,Roth IRA
+AC01482,HH0593,Taxable,Trust
 AC01483,HH0593,Retirement,Rollover IRA
-AC01484,HH0594,Taxable,Trust
-AC01485,HH0594,Retirement,Roth IRA
-AC01486,HH0594,Taxable,Joint
-AC01487,HH0595,Retirement,Rollover IRA
-AC01488,HH0595,Taxable,Trust
-AC01489,HH0596,Retirement,Traditional IRA
-AC01490,HH0597,Taxable,Trust
-AC01491,HH0597,Taxable,Trust
-AC01492,HH0597,Taxable,Individual
-AC01493,HH0598,Retirement,Rollover IRA
-AC01494,HH0598,Taxable,Trust
-AC01495,HH0598,Taxable,Trust
-AC01496,HH0599,Taxable,Individual
-AC01497,HH0599,Taxable,Joint
-AC01498,HH0600,Retirement,Traditional IRA
-AC01499,HH0600,Taxable,Individual
+AC01484,HH0594,Retirement,Traditional IRA
+AC01485,HH0594,Taxable,Trust
+AC01486,HH0594,Taxable,Trust
+AC01487,HH0595,Taxable,Trust
+AC01488,HH0596,Retirement,Rollover IRA
+AC01489,HH0596,Taxable,Trust
+AC01490,HH0596,Taxable,Trust
+AC01491,HH0597,Retirement,Roth IRA
+AC01492,HH0597,Retirement,Rollover IRA
+AC01493,HH0598,Taxable,Individual
+AC01494,HH0598,Taxable,Joint
+AC01495,HH0598,Taxable,Individual
+AC01496,HH0599,Retirement,Roth IRA
+AC01497,HH0599,Retirement,Traditional IRA
+AC01498,HH0599,Retirement,Traditional IRA
+AC01499,HH0600,Retirement,Roth IRA
 AC01500,HH0600,Taxable,Joint
