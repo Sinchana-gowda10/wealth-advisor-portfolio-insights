@@ -7,4 +7,5 @@ node_modules/
 .pytest_cache/
 site/
 test-results/
+qa-results/
 *.pyc

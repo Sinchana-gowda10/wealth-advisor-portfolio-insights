@@ -210,7 +210,7 @@ def test_alert_to_client_ready_proposal_in_two_clicks(open_app):
     names = [e["name"] for e in page.evaluate("window.MWP_EVENTS")]
     assert names[-2:] == ["proposal_opened", "proposal_downloaded"]
     assert elapsed < 5.0
-    out = ROOT / "test-results"
+    out = ROOT / "qa-results"
     out.mkdir(exist_ok=True)
     (out / "ui_metrics.json").write_text(json.dumps({"clicks_alert_to_download": 2, "seconds_alert_to_download": round(elapsed, 3)}),
                                          encoding="utf-8")

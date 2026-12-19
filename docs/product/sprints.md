@@ -43,7 +43,8 @@ Goal: one-click proposal, client-ready output and in-app help.
 
 - Review: demoed alert -> proposal -> download in two clicks, print layout, tooltips, glossary search, help articles and the first-visit tour.
 - Found in testing: proposals spread trades pro-rata over every position, a median of 30 trades per drifted household (logged as KI-03); tax-aware sells stay in the backlog (US-15).
-- Known issues logged with workarounds in `known_issues.md`.
+- Found in UI testing: values that round to zero rendered as '-0.0%'; fixed with a regression test (KI-06).
+- Six known issues logged with severity, impact and workarounds in `known_issues.md`.
 - Carry-over: US-15 stays in the backlog pending cost-basis data.
 
 ## Backlog after Sprint 2
