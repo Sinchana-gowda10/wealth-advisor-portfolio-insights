@@ -67,7 +67,7 @@ The analytics engine is in [src/wealth/analytics.py](src/wealth/analytics.py). I
 
 ## 5. Test
 
-- **68 automated tests, all passing:** 43 pytest tests (analytics checked against hand-computed examples, data quality, the feedback NLP pipeline and usage analytics) and 25 Playwright UI tests (overview, household view, drift alerts, proposal generation, download and print, tooltips, glossary, Help Center and the tour).
+- **78 automated tests, all passing:** 53 pytest tests (including 10 that check the v1.1.0 product artifacts) covering analytics checked against hand-computed examples, data quality, the feedback NLP pipeline and usage analytics, and 25 Playwright UI tests (overview, household view, drift alerts, proposal generation, download and print, tooltips, glossary, Help Center and the tour).
 - **Traceability:** 14 of 14 in-scope stories are linked to passing tests through `@pytest.mark.story` tags. See [test_plan.md](docs/test_plan.md) and [test_results.md](docs/test_results.md).
 - **Bugs found and fixed with regression tests:** the engine emitted $0.00 trades, and values that round to zero showed as "-0.0%".
 - **Known issues** (6 logged, each with severity, user impact, steps to reproduce and a workaround): [known_issues.md](docs/product/known_issues.md).
@@ -97,9 +97,20 @@ Evidence already measured in the build:
 
 These are modeled and automated measurements, not real post-launch data.
 
+## Product artifacts
+
+| Artifact | What it is |
+|---|---|
+| [backlog.xlsx](docs/product/backlog.xlsx) | All 15 user stories in an Excel Table with filters, a live RICE formula per row (`=Reach*Impact*Confidence/Effort`), a RANK priority, color-scale and data-bar formatting on RICE, and a Summary sheet built on COUNTIFS/SUMIFS by sprint and status |
+| [sprint_review.pptx](docs/product/sprint_review.pptx) | 7-slide sprint review: goal, feedback and usage insights (charts), RICE top 5, demo screenshots of the drift alert and proposal, test results, known issues by owner team, next steps |
+| [content_data_handoff.md](docs/product/content_data_handoff.md) | The 21 data-quality exceptions in 5 groups, each with impact, owner team, the handoff note for the Content/Data team and an expected fix SLA |
+| [known_issues.md](docs/product/known_issues.md) | 6 known issues, each routed to an owner team: Product 1, Content/Data 2, Engineering 3 |
+
+The three new files are generated from the processed data with `python -m wealth.artifacts`.
+
 ## Tech stack
 
-Python 3.12, pandas, NumPy, scikit-learn (TF-IDF + NMF), matplotlib, Plotly.js, vanilla JavaScript, pytest, Playwright, GitHub Actions and GitHub Pages. No paid APIs, no LLM calls and no API keys.
+Python 3.12, pandas, NumPy, scikit-learn (TF-IDF + NMF), matplotlib, openpyxl, python-pptx, Plotly.js, vanilla JavaScript, pytest, Playwright, GitHub Actions and GitHub Pages. No paid APIs, no LLM calls and no API keys.
 
 ## Run it locally (Windows PowerShell)
 

@@ -2,6 +2,21 @@
 
 All notable changes to Portfolio Insights (Meridian Wealth Platform, fictional). Format based on Keep a Changelog; versions follow Semantic Versioning.
 
+## [1.1.0] - 2026-12-19
+
+### Release notes
+
+v1.1.0 adds cross-team handoffs and stakeholder-ready product artifacts. The app is unchanged.
+
+### Added
+
+- **Owner teams on known issues.** Each of the 6 issues is routed to Product (1), Content/Data (2) or Engineering (3), with the next action for that team.
+- **Content/Data handoff** (`docs/product/content_data_handoff.md`). The 21 data-quality exceptions are grouped into 5 types: reconciliation breaks, as-of missing prices, unmapped securities, stale prices and historical missing prices. Each has its impact (households affected, alerting households, value at risk), owner team, handoff note and expected fix SLA (1 to 5 business days).
+- **Excel backlog** (`docs/product/backlog.xlsx`). 15 user stories in an Excel Table with filters, a live RICE formula and RANK priority per row, conditional formatting on RICE, and a Summary sheet using COUNTIFS/SUMIFS by sprint and status. Author: Sinchana H M.
+- **Sprint review deck** (`docs/product/sprint_review.pptx`). 7 slides: goal, insights with charts, RICE top 5, demo screenshots, test results, known issues and next steps. Author: Sinchana H M.
+- `python -m wealth.artifacts` regenerates all three files from the processed data.
+- 10 new tests for the artifacts (78 tests in total, all passing).
+
 ## [1.0.0] - 2026-12-19
 
 ### Release notes
