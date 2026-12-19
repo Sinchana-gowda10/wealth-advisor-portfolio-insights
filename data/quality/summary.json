@@ -1,0 +1,9 @@
+{
+  "total": 21,
+  "by_check": {
+    "MISSING_PRICE": 8,
+    "RECON_BREAK": 6,
+    "STALE_PRICE": 3,
+    "UNMAPPED_SEC": 4
+  }
+}
