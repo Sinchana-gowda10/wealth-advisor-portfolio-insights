@@ -1,4 +1,4 @@
-﻿"""Advisor feedback: synthetic dataset + local NLP theme discovery.
+"""Advisor feedback: synthetic dataset + local NLP theme discovery.
 
 1. generate()  writes data/feedback/advisor_feedback.csv (~250 items: survey comments,
    support tickets, interview notes). The latent theme used to write each item is NOT
