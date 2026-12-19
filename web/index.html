@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Insights - Meridian Wealth Platform (fictional)</title>
+  <meta name="description" content="Product analyst case study: drift alerts and one-click rebalance proposals for financial advisors. Synthetic data, fictional platform.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo" aria-hidden="true">M</span><div><strong>Meridian Wealth Platform</strong><small>Portfolio Insights</small></div></div>
+    <nav aria-label="Main">
+      <a href="#/overview" id="nav-overview">Overview</a>
+      <a href="#/alerts" id="nav-alerts">Drift alerts <span class="badge" id="alert-badge"></span></a>
+      <a href="#/help" id="nav-help">Help Center</a>
+      <a href="#/glossary" id="nav-glossary">Glossary</a>
+    </nav>
+    <label class="advisor">Advisor
+      <select id="advisor-select" aria-label="Advisor"></select>
+    </label>
+  </header>
+  <div class="notice" role="note">Synthetic data. Meridian Wealth Platform is a fictional company. Not investment advice. Data as of <span id="asof"></span>.</div>
+  <main id="app" tabindex="-1"></main>
+  <div id="tooltip" role="tooltip" hidden></div>
+  <div id="tour" hidden>
+    <div class="tour-backdrop"></div>
+    <div class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tour-title">
+      <div class="tour-progress" id="tour-progress"></div>
+      <h2 id="tour-title"></h2>
+      <p id="tour-text"></p>
+      <div class="tour-actions">
+        <button type="button" class="link" id="tour-skip">Skip tour</button>
+        <span class="spacer"></span>
+        <button type="button" id="tour-back">Back</button>
+        <button type="button" class="primary" id="tour-next">Next</button>
+      </div>
+    </div>
+  </div>
+  <footer>Case study by Sinchana H M. Synthetic data; fictional platform. Built with Python, pandas and Plotly.</footer>
+  <script src="vendor/plotly.min.js"></script>
+  <script src="data/app_data.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
