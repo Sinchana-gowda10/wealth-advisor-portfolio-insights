@@ -1,0 +1,284 @@
+{
+  "reach_inputs": {
+    "advisors_with_alerts": 30,
+    "proposal_users": 30,
+    "export_users": 30,
+    "household_users": 30,
+    "performance_users": 30,
+    "overview_users": 30,
+    "help_users": 29,
+    "help_theme_advisors": 21,
+    "dq_advisors": 30,
+    "dq_households": 429,
+    "taxable_alert_advisors": 29
+  },
+  "stories": [
+    {
+      "id": "US-01",
+      "title": "Drift alerts on the book overview",
+      "story": "As an advisor, I want households outside their model band flagged on my book overview, so that I find drift without opening a separate report.",
+      "ac": [
+        "Given a household whose largest asset-class drift exceeds the threshold, when I open the book overview, then it appears in the Drift alerts list with its largest drift in percentage points.",
+        "Given a household within the band, when I open the book overview, then it is not listed.",
+        "Given alerts exist, when I view the KPI tiles, then 'Households with drift alerts' equals the number of listed households."
+      ],
+      "reach": 30,
+      "reach_src": "advisors with >= 1 alerting household (portfolio data)",
+      "impact": 3,
+      "conf": 1.0,
+      "effort": 3,
+      "points": 8,
+      "sprint": 1,
+      "evidence": "Top feedback theme (70 items, 74% negative); only 15.3% of sessions reach the drift report",
+      "rice": 30.0
+    },
+    {
+      "id": "US-02",
+      "title": "One-click rebalance proposal with suggested trades",
+      "story": "As an advisor, I want the platform to suggest the trades that bring a drifted household back to its model, so that I do not calculate trades in a spreadsheet.",
+      "ac": [
+        "Given an alerting household, when I click 'Create rebalance proposal', then a proposal opens listing buy and sell trades by account and security.",
+        "Given the proposal, when the trades are applied, then every asset class is within the drift threshold of its target.",
+        "Given an asset class with no current position, when a buy is needed, then the model's default security is bought in the largest account.",
+        "Given a trade smaller than the minimum trade size, when the proposal is built, then it is left out."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who started a proposal Jun-Nov (usage events)",
+      "impact": 3,
+      "conf": 0.8,
+      "effort": 4,
+      "points": 13,
+      "sprint": 2,
+      "evidence": "Proposal theme (43 items); 36% of proposals abandoned; median 44 min to complete",
+      "rice": 18.0
+    },
+    {
+      "id": "US-03",
+      "title": "Client-ready proposal download and print",
+      "story": "As an advisor, I want to download or print the proposal in a client-ready format, so that I can share it in the review meeting.",
+      "ac": [
+        "Given an open proposal, when I click 'Download proposal (HTML)', then a file named proposal_<household>_<date>.html downloads containing current vs target allocation and the trade list.",
+        "Given an open proposal, when I click 'Print / Save as PDF', then the browser print dialog opens with a print layout without navigation chrome."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who exported a proposal Jun-Nov (usage events)",
+      "impact": 2,
+      "conf": 0.8,
+      "effort": 2,
+      "points": 5,
+      "sprint": 2,
+      "evidence": "251 sessions exported a proposal; compliance asks for a standard format (feedback)",
+      "rice": 24.0
+    },
+    {
+      "id": "US-04",
+      "title": "Adjustable drift threshold",
+      "story": "As an advisor, I want to change the drift threshold, so that I can match the band in my client's investment policy statement.",
+      "ac": [
+        "Given the alerts view, when I change the threshold from 5 to 10 percentage points, then only households with a drift above 10 pp remain listed and the count updates.",
+        "Given a drift exactly equal to the threshold, when alerts are evaluated, then it is not an alert."
+      ],
+      "reach": 30,
+      "reach_src": "advisors with alerts (portfolio data)",
+      "impact": 0.5,
+      "conf": 0.8,
+      "effort": 1,
+      "points": 3,
+      "sprint": 1,
+      "evidence": "Interview requests to align with IPS bands",
+      "rice": 12.0
+    },
+    {
+      "id": "US-05",
+      "title": "Household allocation vs model",
+      "story": "As an advisor, I want to see a household's current allocation next to its model target with drift per asset class, so that I can explain where the portfolio is off.",
+      "ac": [
+        "Given a household, when I open it, then a chart shows current vs target weight for Equity, Fixed Income, Alternatives and Cash.",
+        "Given a household with unmapped positions, when I open it, then an 'Unclassified' amount is shown and excluded from drift."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who viewed a household (usage events)",
+      "impact": 1,
+      "conf": 1.0,
+      "effort": 2,
+      "points": 5,
+      "sprint": 1,
+      "evidence": "Partially exists today as a static table",
+      "rice": 15.0
+    },
+    {
+      "id": "US-06",
+      "title": "Performance vs benchmark",
+      "story": "As an advisor, I want time-weighted returns for 1M, YTD, 1Y and since inception next to the 60/40 benchmark, so that I can explain performance to clients.",
+      "ac": [
+        "Given a household, when I open it, then 1M, YTD, 1Y and since-inception TWR are shown with the benchmark for the same periods.",
+        "Given deposits or withdrawals, when returns are computed, then flows do not count as performance."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who viewed performance (usage events)",
+      "impact": 1,
+      "conf": 0.8,
+      "effort": 3,
+      "points": 5,
+      "sprint": 1,
+      "evidence": "Performance theme (24 items)",
+      "rice": 8.0
+    },
+    {
+      "id": "US-07",
+      "title": "Risk metrics",
+      "story": "As an advisor, I want volatility, maximum drawdown and Sharpe ratio for each household, so that I can discuss risk as well as return.",
+      "ac": [
+        "Given a household, when I open it, then annualised volatility, max drawdown and Sharpe ratio are shown with a '?' definition each."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who viewed performance (usage events)",
+      "impact": 0.5,
+      "conf": 0.8,
+      "effort": 2,
+      "points": 3,
+      "sprint": 1,
+      "evidence": "Feedback: risk numbers missing from performance view",
+      "rice": 6.0
+    },
+    {
+      "id": "US-08",
+      "title": "Concentration and top holdings",
+      "story": "As an advisor, I want the top 10 holdings and their combined share, so that I can spot concentration risk.",
+      "ac": [
+        "Given a household, when I open it, then the 10 largest securities are listed by value and the top-10 share is shown."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who viewed a household (usage events)",
+      "impact": 0.5,
+      "conf": 0.8,
+      "effort": 1,
+      "points": 2,
+      "sprint": 2,
+      "evidence": "Compliance concentration reviews",
+      "rice": 12.0
+    },
+    {
+      "id": "US-09",
+      "title": "Estimated income yield",
+      "story": "As an advisor, I want an estimated annual income yield for each household, so that I can answer retirees' income questions.",
+      "ac": [
+        "Given a household, when I open it, then the value-weighted income yield is shown; unmapped positions count as zero yield."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who viewed a household (usage events)",
+      "impact": 0.25,
+      "conf": 0.5,
+      "effort": 1,
+      "points": 2,
+      "sprint": 2,
+      "evidence": "Occasional interview mention",
+      "rice": 3.8
+    },
+    {
+      "id": "US-10",
+      "title": "Advisor book overview KPIs",
+      "story": "As an advisor, I want my AUM, households, accounts and alerts at a glance, so that I start the day knowing where to focus.",
+      "ac": [
+        "Given I select an advisor, when the overview loads, then AUM, households, accounts and alert counts match that advisor's book.",
+        "Given 'All advisors', when the overview loads, then totals equal the sum across advisors."
+      ],
+      "reach": 30,
+      "reach_src": "advisors who opened the book overview (usage events)",
+      "impact": 1,
+      "conf": 1.0,
+      "effort": 2,
+      "points": 5,
+      "sprint": 1,
+      "evidence": "94% of sessions open the overview",
+      "rice": 15.0
+    },
+    {
+      "id": "US-11",
+      "title": "Data quality flags",
+      "story": "As an advisor, I want to see when a household is affected by a pricing or reconciliation exception, so that I do not act on wrong numbers.",
+      "ac": [
+        "Given a household holding a security with a missing or stale price, an unmapped security, or an account with a reconciliation break, when I open it, then a data-quality banner lists the exception."
+      ],
+      "reach": 30,
+      "reach_src": "advisors with a household touched by a data exception (429 households)",
+      "impact": 1,
+      "conf": 0.8,
+      "effort": 2,
+      "points": 3,
+      "sprint": 2,
+      "evidence": "Data accuracy theme (28 items, 79% negative)",
+      "rice": 12.0
+    },
+    {
+      "id": "US-12",
+      "title": "Metric tooltips and glossary",
+      "story": "As an advisor, I want a plain-English definition behind a '?' on every metric and a searchable glossary, so that I and my clients understand the numbers.",
+      "ac": [
+        "Given any metric label, when I hover or focus its '?', then a definition appears.",
+        "Given the glossary, when I search 'drift', then only matching terms are shown."
+      ],
+      "reach": 21,
+      "reach_src": "advisors who raised help/definitions feedback",
+      "impact": 1,
+      "conf": 0.8,
+      "effort": 1.5,
+      "points": 3,
+      "sprint": 2,
+      "evidence": "Help theme (33 items)",
+      "rice": 11.2
+    },
+    {
+      "id": "US-13",
+      "title": "First-visit onboarding tour",
+      "story": "As a new advisor, I want a short guided tour the first time I open the app, so that I learn where alerts and proposals live.",
+      "ac": [
+        "Given a first visit, when the app loads, then a 5-step tour starts; given I finish or skip it, when I reload, then it does not start again.",
+        "Given the Help Center, when I click 'Restart tour', then the tour starts again."
+      ],
+      "reach": 30,
+      "reach_src": "every advisor sees it once after launch",
+      "impact": 0.5,
+      "conf": 0.5,
+      "effort": 1,
+      "points": 2,
+      "sprint": 2,
+      "evidence": "Feedback: 2-hour training video is too long",
+      "rice": 7.5
+    },
+    {
+      "id": "US-14",
+      "title": "Help Center with how-to articles",
+      "story": "As an advisor, I want task-based help articles inside the app, so that I can self-serve instead of filing tickets.",
+      "ac": [
+        "Given the Help Center, when I open it, then I see how-to articles; when I open one, then its steps are shown with a link back."
+      ],
+      "reach": 29,
+      "reach_src": "advisors who opened help Jun-Nov (usage events)",
+      "impact": 0.5,
+      "conf": 0.8,
+      "effort": 1.5,
+      "points": 3,
+      "sprint": 2,
+      "evidence": "Help theme; support ticket deflection",
+      "rice": 7.7
+    },
+    {
+      "id": "US-15",
+      "title": "Tax-aware rebalancing (deferred)",
+      "story": "As an advisor, I want sells to prefer retirement accounts and avoid short-term gains in taxable accounts, so that rebalancing does not create avoidable tax.",
+      "ac": [
+        "Given a household with taxable and retirement accounts, when a sell is required, then retirement accounts are used first and lots with gains are flagged."
+      ],
+      "reach": 29,
+      "reach_src": "advisors with alerting households holding taxable accounts",
+      "impact": 2,
+      "conf": 0.5,
+      "effort": 8,
+      "points": 13,
+      "sprint": null,
+      "evidence": "Needs cost-basis data the platform does not hold yet",
+      "rice": 3.6
+    }
+  ]
+}

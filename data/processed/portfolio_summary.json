@@ -32,5 +32,7 @@
     "Balanced": 279,
     "Growth": 173,
     "Conservative": 148
-  }
+  },
+  "alerts_remaining_after_proposals": 0,
+  "max_abs_drift_after_proposals": 0.015739
 }

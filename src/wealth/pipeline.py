@@ -36,6 +36,15 @@ def write_analytics() -> dict:
     res["trades"].to_csv(PROCESSED / "rebalance_trades.csv", index=False, lineterminator="\n")
     alerts = hh.alerts.str.len() > 0
     b = res["benchmark"]
+    # modeled impact: re-run drift after executing each alerting household's proposal
+    from .config import MODELS
+    pos, tr = res["positions"], res["trades"]
+    still = []
+    for h in hh.loc[alerts].itertuples():
+        after = analytics.apply_trades(pos.loc[pos.household_id == h.household_id], tr.loc[tr.household_id == h.household_id])
+        mapped = after.loc[after.asset_class != "Unclassified"]
+        d = analytics.drift(analytics.allocation(mapped), MODELS[h.model])
+        still.append(float(d.abs().max()))
     summary = {
         "as_of": AS_OF, "drift_threshold": DRIFT_THRESHOLD,
         "advisors": int(len(res["advisors"])), "households": int(len(hh)), "accounts": int(hh.accounts.sum()),
@@ -52,6 +61,8 @@ def write_analytics() -> dict:
         "benchmark_volatility": round(analytics.volatility(b), 6),
         "median_household_1y": round(float(hh.returns.map(lambda r: r["1Y"]).median()), 6),
         "households_by_model": hh.model.value_counts().to_dict(),
+        "alerts_remaining_after_proposals": int(sum(x > DRIFT_THRESHOLD for x in still)),
+        "max_abs_drift_after_proposals": round(max(still), 6),
     }
     (PROCESSED / "portfolio_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({k: summary[k] for k in ["total_aum", "households_with_alerts", "suggested_trades"]}))
