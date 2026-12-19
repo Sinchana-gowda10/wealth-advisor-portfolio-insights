@@ -1,0 +1,301 @@
+security_id,name,asset_class,sector,region,income_yield
+SEC0001,Silvervale Power,Equity,Utilities,Developed ex-US,0.0279
+SEC0002,Bluefield Systems,Equity,Technology,Emerging Markets,0.0304
+SEC0003,Maplevale Energy,Equity,Energy,US,0.0148
+SEC0004,Granitebrook Properties,Equity,Real Estate,US,0.0329
+SEC0005,Stonepoint Brands,Equity,Consumer,US,0.0026
+SEC0006,Summitwood Media,Equity,Communication,US,0.0303
+SEC0007,Mapleridge Systems,Equity,Technology,Developed ex-US,0.0311
+SEC0008,Falconvale Therapeutics,Equity,Healthcare,US,0.0018
+SEC0009,Stonebrook Materials,Equity,Materials,Developed ex-US,0.0387
+SEC0010,Eaglepoint Industries,Equity,Industrials,US,0.0188
+SEC0011,Atlasbrook Brands,Equity,Consumer,US,0.0091
+SEC0012,Granitewater Power,Equity,Utilities,US,0.0333
+SEC0013,Pioneervale Systems,Equity,Technology,Developed ex-US,0.0322
+SEC0014,Brightwood Industries,Equity,Industrials,US,0.0273
+SEC0015,Pioneerbrook Media,Equity,Communication,US,0.0315
+SEC0016,Harborvale Power,Equity,Utilities,Developed ex-US,0.0312
+SEC0017,Clearpoint Energy,Equity,Energy,US,0.0046
+SEC0018,Clearpoint Power,Equity,Utilities,US,0.0226
+SEC0019,Silvervale Energy,Equity,Energy,US,0.0224
+SEC0020,Pioneervale Industries,Equity,Industrials,US,0.0175
+SEC0021,Falconfield Bancorp,Equity,Financials,Developed ex-US,0.0094
+SEC0022,Bluewood Systems,Equity,Technology,US,0.0117
+SEC0023,Bluecrest Therapeutics,Equity,Healthcare,Developed ex-US,0.0266
+SEC0024,Clearpoint Brands,Equity,Consumer,Developed ex-US,0.0067
+SEC0025,Brightgate Therapeutics,Equity,Healthcare,Developed ex-US,0.0185
+SEC0026,Silvervale Therapeutics,Equity,Healthcare,US,0.0061
+SEC0027,Redcrest Brands,Equity,Consumer,US,0.0121
+SEC0028,Bluecrest Power,Equity,Utilities,US,0.0035
+SEC0029,Brightbrook Industries,Equity,Industrials,Emerging Markets,0.028
+SEC0030,Falconpoint Bancorp,Equity,Financials,Emerging Markets,0.0312
+SEC0031,Cedarvale Materials,Equity,Materials,US,0.0039
+SEC0032,Bluepoint Properties,Equity,Real Estate,US,0.0081
+SEC0033,Mapleridge Media,Equity,Communication,US,0.0343
+SEC0034,Cleargate Materials,Equity,Materials,Developed ex-US,0.0173
+SEC0035,Brightcrest Therapeutics,Equity,Healthcare,US,0.0034
+SEC0036,Clearvale Brands,Equity,Consumer,US,0.0198
+SEC0037,Harborridge Power,Equity,Utilities,US,0.0235
+SEC0038,Granitevale Therapeutics,Equity,Healthcare,Emerging Markets,0.0232
+SEC0039,Blueridge Power,Equity,Utilities,US,0.0383
+SEC0040,Cedarpoint Power,Equity,Utilities,Emerging Markets,0.0229
+SEC0041,Redwater Brands,Equity,Consumer,US,0.0133
+SEC0042,Stonewater Media,Equity,Communication,US,0.0331
+SEC0043,Bluegate Media,Equity,Communication,US,0.0222
+SEC0044,Brightbrook Power,Equity,Utilities,US,0.0264
+SEC0045,Eaglevale Materials,Equity,Materials,Developed ex-US,0.0043
+SEC0046,Pioneerhaven Properties,Equity,Real Estate,US,0.0222
+SEC0047,Summitwater Industries,Equity,Industrials,Developed ex-US,0.0323
+SEC0048,Falconridge Bancorp,Equity,Financials,US,0.0206
+SEC0049,Falconhaven Bancorp,Equity,Financials,Emerging Markets,0.0066
+SEC0050,Stonegate Bancorp,Equity,Financials,Emerging Markets,0.0357
+SEC0051,Bluegate Materials,Equity,Materials,Developed ex-US,0.0357
+SEC0052,Granitewater Brands,Equity,Consumer,Developed ex-US,0.0265
+SEC0053,Brightpoint Industries,Equity,Industrials,US,0.0299
+SEC0054,Ironfield Systems,Equity,Technology,US,0.0049
+SEC0055,Crescentgate Media,Equity,Communication,US,0.0072
+SEC0056,Ironwater Materials,Equity,Materials,US,0.0124
+SEC0057,Vertexhaven Materials,Equity,Materials,Emerging Markets,0.02
+SEC0058,Bluebrook Properties,Equity,Real Estate,US,0.0053
+SEC0059,Northgate Power,Equity,Utilities,US,0.0203
+SEC0060,Crescentcrest Materials,Equity,Materials,US,0.0322
+SEC0061,Bluebrook Energy,Equity,Energy,US,0.012
+SEC0062,Crescentbrook Brands,Equity,Consumer,Developed ex-US,0.0382
+SEC0063,Stonefield Properties,Equity,Real Estate,US,0.0222
+SEC0064,Crescentbrook Power,Equity,Utilities,US,0.0056
+SEC0065,Maplepoint Systems,Equity,Technology,US,0.0373
+SEC0066,Falconvale Media,Equity,Communication,US,0.0314
+SEC0067,Lumengate Power,Equity,Utilities,Developed ex-US,0.0319
+SEC0068,Granitepoint Bancorp,Equity,Financials,US,0.0242
+SEC0069,Crescentwood Materials,Equity,Materials,US,0.015
+SEC0070,Pioneerhaven Brands,Equity,Consumer,Developed ex-US,0.0347
+SEC0071,Cedarpoint Energy,Equity,Energy,US,0.0298
+SEC0072,Redwater Industries,Equity,Industrials,Developed ex-US,0.0124
+SEC0073,Granitehaven Therapeutics,Equity,Healthcare,Emerging Markets,0.0066
+SEC0074,Harborfield Energy,Equity,Energy,US,0.0008
+SEC0075,Harborvale Systems,Equity,Technology,US,0.0021
+SEC0076,Bluewater Energy,Equity,Energy,US,0.0127
+SEC0077,Eaglehaven Energy,Equity,Energy,Developed ex-US,0.034
+SEC0078,Stonegate Brands,Equity,Consumer,US,0.01
+SEC0079,Harborcrest Energy,Equity,Energy,US,0.002
+SEC0080,Northridge Properties,Equity,Real Estate,US,0.0333
+SEC0081,Stonebrook Systems,Equity,Technology,Emerging Markets,0.004
+SEC0082,Lumenwood Media,Equity,Communication,Emerging Markets,0.0321
+SEC0083,Crescentwater Materials,Equity,Materials,US,0.0312
+SEC0084,Maplebrook Media,Equity,Communication,US,0.0343
+SEC0085,Stonewood Brands,Equity,Consumer,US,0.0256
+SEC0086,Summitfield Systems,Equity,Technology,US,0.0167
+SEC0087,Granitecrest Bancorp,Equity,Financials,US,0.0147
+SEC0088,Mapleridge Brands,Equity,Consumer,Developed ex-US,0.0119
+SEC0089,Ironvale Properties,Equity,Real Estate,Emerging Markets,0.0192
+SEC0090,Atlasridge Brands,Equity,Consumer,Developed ex-US,0.0261
+SEC0091,Stonefield Media,Equity,Communication,US,0.0253
+SEC0092,Silverfield Therapeutics,Equity,Healthcare,US,0.0278
+SEC0093,Maplewater Media,Equity,Communication,US,0.0246
+SEC0094,Pioneergate Power,Equity,Utilities,US,0.0374
+SEC0095,Maplevale Therapeutics,Equity,Healthcare,Emerging Markets,0.032
+SEC0096,Bluewater Brands,Equity,Consumer,Developed ex-US,0.0378
+SEC0097,Atlasgate Bancorp,Equity,Financials,US,0.0038
+SEC0098,Stonecrest Therapeutics,Equity,Healthcare,US,0.0229
+SEC0099,Harborpoint Brands,Equity,Consumer,US,0.0306
+SEC0100,Crescentvale Energy,Equity,Energy,US,0.0372
+SEC0101,Redwood Therapeutics,Equity,Healthcare,US,0.0035
+SEC0102,Redcrest Materials,Equity,Materials,Developed ex-US,0.0268
+SEC0103,Bluevale Industries,Equity,Industrials,Developed ex-US,0.0305
+SEC0104,Pioneerfield Materials,Equity,Materials,US,0.0063
+SEC0105,Ironhaven Therapeutics,Equity,Healthcare,Emerging Markets,0.0175
+SEC0106,Mapleridge Therapeutics,Equity,Healthcare,US,0.0374
+SEC0107,Mapleridge Materials,Equity,Materials,US,0.0151
+SEC0108,Eaglehaven Systems,Equity,Technology,Emerging Markets,0.0047
+SEC0109,Maplefield Media,Equity,Communication,US,0.0049
+SEC0110,Redwater Systems,Equity,Technology,US,0.0182
+SEC0111,Eaglevale Media,Equity,Communication,US,0.0183
+SEC0112,Brightpoint Systems,Equity,Technology,Emerging Markets,0.0313
+SEC0113,Brightwater Therapeutics,Equity,Healthcare,Emerging Markets,0.0352
+SEC0114,Eaglefield Materials,Equity,Materials,US,0.04
+SEC0115,Eaglewood Media,Equity,Communication,US,0.0057
+SEC0116,Northwood Materials,Equity,Materials,US,0.0364
+SEC0117,Cedarcrest Properties,Equity,Real Estate,US,0.0021
+SEC0118,Northwood Power,Equity,Utilities,Developed ex-US,0.0095
+SEC0119,Cedarwood Bancorp,Equity,Financials,Developed ex-US,0.0371
+SEC0120,Silverbrook Materials,Equity,Materials,Developed ex-US,0.0335
+SEC0121,Bluegate Brands,Equity,Consumer,US,0.0202
+SEC0122,Summitwater Materials,Equity,Materials,US,0.034
+SEC0123,Bluebrook Media,Equity,Communication,US,0.0108
+SEC0124,Maplegate Materials,Equity,Materials,Emerging Markets,0.0245
+SEC0125,Stonegate Systems,Equity,Technology,US,0.0354
+SEC0126,Pioneerpoint Materials,Equity,Materials,US,0.0037
+SEC0127,Atlasbrook Industries,Equity,Industrials,US,0.0314
+SEC0128,Falconfield Power,Equity,Utilities,US,0.0058
+SEC0129,Summithaven Energy,Equity,Energy,US,0.028
+SEC0130,Brightfield Power,Equity,Utilities,Emerging Markets,0.0059
+SEC0131,Redwater Power,Equity,Utilities,US,0.0048
+SEC0132,Bluehaven Therapeutics,Equity,Healthcare,US,0.0122
+SEC0133,Pioneerbrook Brands,Equity,Consumer,US,0.0235
+SEC0134,Pioneerridge Properties,Equity,Real Estate,US,0.019
+SEC0135,Northbrook Bancorp,Equity,Financials,US,0.0226
+SEC0136,Clearvale Energy,Equity,Energy,Developed ex-US,0.0126
+SEC0137,Stonecrest Energy,Equity,Energy,US,0.0295
+SEC0138,Ironwater Media,Equity,Communication,Emerging Markets,0.0201
+SEC0139,Maplewater Bancorp,Equity,Financials,US,0.0335
+SEC0140,Vertexwood Media,Equity,Communication,US,0.0134
+SEC0141,Silverpoint Therapeutics,Equity,Healthcare,US,0.0297
+SEC0142,Crescentgate Brands,Equity,Consumer,Developed ex-US,0.0149
+SEC0143,Lumenvale Therapeutics,Equity,Healthcare,US,0.0048
+SEC0144,Stoneridge Energy,Equity,Energy,Emerging Markets,0.0309
+SEC0145,Falconpoint Industries,Equity,Industrials,Developed ex-US,0.0282
+SEC0146,Atlasridge Properties,Equity,Real Estate,US,0.0084
+SEC0147,Pioneervale Energy,Equity,Energy,US,0.0066
+SEC0148,Bluewood Properties,Equity,Real Estate,US,0.0336
+SEC0149,Falconwood Properties,Equity,Real Estate,US,0.0179
+SEC0150,Lumenridge Industries,Equity,Industrials,Developed ex-US,0.0174
+SEC0151,Silverpoint Brands,Equity,Consumer,US,0.0072
+SEC0152,Summithaven Properties,Equity,Real Estate,US,0.0117
+SEC0153,Northbrook Brands,Equity,Consumer,US,0.0197
+SEC0154,Northgate Bancorp,Equity,Financials,Developed ex-US,0.0255
+SEC0155,Summitwater Power,Equity,Utilities,Developed ex-US,0.0305
+SEC0156,Pioneergate Materials,Equity,Materials,US,0.0135
+SEC0157,Ironhaven Media,Equity,Communication,US,0.0307
+SEC0158,Eaglewood Industries,Equity,Industrials,Emerging Markets,0.0235
+SEC0159,Stonebrook Media,Equity,Communication,US,0.02
+SEC0160,Lumenwater Energy,Equity,Energy,US,0.0367
+SEC0161,Granitecrest Power,Equity,Utilities,US,0.0136
+SEC0162,Brightbrook Bancorp,Equity,Financials,Emerging Markets,0.0179
+SEC0163,Northpoint Industries,Equity,Industrials,US,0.0003
+SEC0164,Bluefield Therapeutics,Equity,Healthcare,US,0.0393
+SEC0165,Maplewood Power,Equity,Utilities,US,0.0305
+SEC0166,Maplepoint Media,Equity,Communication,US,0.0293
+SEC0167,Lumenpoint Power,Equity,Utilities,Developed ex-US,0.0388
+SEC0168,Clearbrook Properties,Equity,Real Estate,US,0.0294
+SEC0169,Falconvale Power,Equity,Utilities,US,0.0016
+SEC0170,Brightwater Materials,Equity,Materials,US,0.0394
+SEC0171,Vertexpoint Industries,Equity,Industrials,US,0.0317
+SEC0172,Falconcrest Systems,Equity,Technology,US,0.0321
+SEC0173,Cedarhaven Brands,Equity,Consumer,US,0.0149
+SEC0174,Lumenhaven Systems,Equity,Technology,US,0.027
+SEC0175,Atlasvale Power,Equity,Utilities,Developed ex-US,0.0296
+SEC0176,Atlasridge Media,Equity,Communication,US,0.0094
+SEC0177,Vertexfield Power,Equity,Utilities,US,0.0161
+SEC0178,Eaglewood Power,Equity,Utilities,US,0.0341
+SEC0179,Eaglewater Industries,Equity,Industrials,Developed ex-US,0.012
+SEC0180,Maplewater Brands,Equity,Consumer,US,0.0355
+SEC0181,Ironwood Government Bond Fund,Fixed Income,Government,US,0.042
+SEC0182,Bluevale Corporate HY Bond Fund,Fixed Income,Corporate HY,Global,0.0404
+SEC0183,Lumenvale Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0501
+SEC0184,Harborhaven Securitized Bond Fund,Fixed Income,Securitized,US,0.0437
+SEC0185,Maplepoint Securitized Bond Fund,Fixed Income,Securitized,US,0.0347
+SEC0186,Graniteridge Government Bond Fund,Fixed Income,Government,US,0.0306
+SEC0187,Silverridge Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.042
+SEC0188,Bluepoint Securitized Bond Fund,Fixed Income,Securitized,US,0.0489
+SEC0189,Falconhaven Corporate IG Bond Fund,Fixed Income,Corporate IG,Global,0.0382
+SEC0190,Clearridge Securitized Bond Fund,Fixed Income,Securitized,US,0.056
+SEC0191,Crescentfield Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0405
+SEC0192,Vertexfield Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0606
+SEC0193,Brightgate Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0577
+SEC0194,Clearvale Municipal Bond Fund,Fixed Income,Municipal,US,0.0648
+SEC0195,Bluewater Municipal Bond Fund,Fixed Income,Municipal,Global,0.0616
+SEC0196,Cedarvale Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0336
+SEC0197,Harborpoint Municipal Bond Fund,Fixed Income,Municipal,Global,0.0479
+SEC0198,Crescentpoint Government Bond Fund,Fixed Income,Government,Global,0.0336
+SEC0199,Northfield Government Bond Fund,Fixed Income,Government,US,0.0323
+SEC0200,Falconpoint Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0318
+SEC0201,Stonewood Government Bond Fund,Fixed Income,Government,US,0.0321
+SEC0202,Vertexcrest Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0438
+SEC0203,Summitfield Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0339
+SEC0204,Bluewood Government Bond Fund,Fixed Income,Government,US,0.0471
+SEC0205,Northgate Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0573
+SEC0206,Redwood Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0385
+SEC0207,Cedarhaven Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.038
+SEC0208,Mapleridge Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0461
+SEC0209,Crescentwood Municipal Bond Fund,Fixed Income,Municipal,US,0.0317
+SEC0210,Brightbrook Government Bond Fund,Fixed Income,Government,US,0.0366
+SEC0211,Crescentwood Government Bond Fund,Fixed Income,Government,US,0.0517
+SEC0212,Redfield Government Bond Fund,Fixed Income,Government,US,0.0597
+SEC0213,Clearpoint Government Bond Fund,Fixed Income,Government,Global,0.0517
+SEC0214,Redbrook Securitized Bond Fund,Fixed Income,Securitized,Global,0.0389
+SEC0215,Atlasfield Securitized Bond Fund,Fixed Income,Securitized,US,0.0511
+SEC0216,Crescenthaven Government Bond Fund,Fixed Income,Government,Global,0.0411
+SEC0217,Ironwater Municipal Bond Fund,Fixed Income,Municipal,US,0.0376
+SEC0218,Stonepoint Municipal Bond Fund,Fixed Income,Municipal,US,0.031
+SEC0219,Brightvale Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0358
+SEC0220,Eaglevale Securitized Bond Fund,Fixed Income,Securitized,US,0.0411
+SEC0221,Maplebrook Securitized Bond Fund,Fixed Income,Securitized,US,0.0344
+SEC0222,Atlasbrook Municipal Bond Fund,Fixed Income,Municipal,US,0.0478
+SEC0223,Eaglebrook Securitized Bond Fund,Fixed Income,Securitized,US,0.0306
+SEC0224,Clearhaven Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0614
+SEC0225,Cleargate Securitized Bond Fund,Fixed Income,Securitized,US,0.0518
+SEC0226,Harborfield Municipal Bond Fund,Fixed Income,Municipal,US,0.0403
+SEC0227,Silverridge Municipal Bond Fund,Fixed Income,Municipal,Global,0.0306
+SEC0228,Silverwater Government Bond Fund,Fixed Income,Government,Global,0.0389
+SEC0229,Summitcrest Municipal Bond Fund,Fixed Income,Municipal,US,0.0439
+SEC0230,Atlascrest Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0565
+SEC0231,Maplevale Securitized Bond Fund,Fixed Income,Securitized,US,0.048
+SEC0232,Crescentgate Government Bond Fund,Fixed Income,Government,US,0.0443
+SEC0233,Atlashaven Government Bond Fund,Fixed Income,Government,Global,0.0438
+SEC0234,Harborcrest Corporate HY Bond Fund,Fixed Income,Corporate HY,Global,0.0362
+SEC0235,Granitecrest Government Bond Fund,Fixed Income,Government,Global,0.0619
+SEC0236,Summitfield Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0607
+SEC0237,Redcrest Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.056
+SEC0238,Eaglevale Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0337
+SEC0239,Atlasvale Securitized Bond Fund,Fixed Income,Securitized,Global,0.0579
+SEC0240,Stonegate Government Bond Fund,Fixed Income,Government,US,0.0308
+SEC0241,Summitfield Securitized Bond Fund,Fixed Income,Securitized,US,0.0552
+SEC0242,Ironwater Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0511
+SEC0243,Redridge Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0357
+SEC0244,Brightcrest Government Bond Fund,Fixed Income,Government,Global,0.0385
+SEC0245,Brightfield Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0483
+SEC0246,Summitgate Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0316
+SEC0247,Northpoint Government Bond Fund,Fixed Income,Government,US,0.0473
+SEC0248,Falconwood Government Bond Fund,Fixed Income,Government,US,0.0403
+SEC0249,Vertexcrest Securitized Bond Fund,Fixed Income,Securitized,Global,0.0325
+SEC0250,Bluebrook Securitized Bond Fund,Fixed Income,Securitized,US,0.0334
+SEC0251,Brightwood Securitized Bond Fund,Fixed Income,Securitized,US,0.049
+SEC0252,Stonebrook Government Bond Fund,Fixed Income,Government,US,0.0598
+SEC0253,Cedarridge Corporate HY Bond Fund,Fixed Income,Corporate HY,US,0.0404
+SEC0254,Lumenridge Securitized Bond Fund,Fixed Income,Securitized,US,0.057
+SEC0255,Bluegate Corporate IG Bond Fund,Fixed Income,Corporate IG,Global,0.0342
+SEC0256,Summitwood Municipal Bond Fund,Fixed Income,Municipal,US,0.0596
+SEC0257,Harborfield Securitized Bond Fund,Fixed Income,Securitized,Global,0.0606
+SEC0258,Maplevale Corporate IG Bond Fund,Fixed Income,Corporate IG,US,0.0387
+SEC0259,Brightfield Corporate IG Bond Fund,Fixed Income,Corporate IG,Global,0.0611
+SEC0260,Harborgate Municipal Bond Fund,Fixed Income,Municipal,US,0.0472
+SEC0261,Redwater Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0317
+SEC0262,Stoneridge Real Assets Fund,Alternatives,Real Assets,Global,0.0163
+SEC0263,Harborhaven Real Assets Fund,Alternatives,Real Assets,Global,0.0577
+SEC0264,Redbrook Real Assets Fund,Alternatives,Real Assets,Global,0.0377
+SEC0265,Falconfield Real Assets Fund,Alternatives,Real Assets,Global,0.0115
+SEC0266,Cedarridge Real Assets Fund,Alternatives,Real Assets,Global,0.0558
+SEC0267,Northridge Commodities Fund,Alternatives,Commodities,Global,0.0333
+SEC0268,Pioneerhaven Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0366
+SEC0269,Eaglebrook Commodities Fund,Alternatives,Commodities,Global,0.0509
+SEC0270,Falconwood Private Credit Fund,Alternatives,Private Credit,Global,0.0334
+SEC0271,Lumenbrook Commodities Fund,Alternatives,Commodities,Global,0.0271
+SEC0272,Crescentwater Real Assets Fund,Alternatives,Real Assets,Global,0.0271
+SEC0273,Silvervale Private Credit Fund,Alternatives,Private Credit,Global,0.0475
+SEC0274,Pioneercrest Commodities Fund,Alternatives,Commodities,Global,0.0206
+SEC0275,Summithaven Private Credit Fund,Alternatives,Private Credit,Global,0.042
+SEC0276,Bluevale Real Assets Fund,Alternatives,Real Assets,Global,0.0597
+SEC0277,Cedarfield Commodities Fund,Alternatives,Commodities,Global,0.0329
+SEC0278,Silvervale Real Assets Fund,Alternatives,Real Assets,Global,0.0176
+SEC0279,Atlascrest Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0561
+SEC0280,Ironcrest Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0463
+SEC0281,Maplepoint Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.04
+SEC0282,Eaglegate Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0575
+SEC0283,Stoneridge Private Credit Fund,Alternatives,Private Credit,Global,0.0439
+SEC0284,Harborhaven Commodities Fund,Alternatives,Commodities,Global,0.012
+SEC0285,Falconpoint Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0475
+SEC0286,Vertexfield Commodities Fund,Alternatives,Commodities,Global,0.0366
+SEC0287,Atlascrest Real Assets Fund,Alternatives,Real Assets,Global,0.0574
+SEC0288,Brightvale Hedge Strategies Fund,Alternatives,Hedge Strategies,Global,0.0469
+SEC0289,Ironpoint Commodities Fund,Alternatives,Commodities,Global,0.046
+SEC0290,Clearwater Private Credit Fund,Alternatives,Private Credit,Global,0.0554
+SEC0291,Brightpoint Money Market Fund,Cash,Money Market,US,0.0452
+SEC0292,Blueridge Money Market Fund,Cash,Money Market,US,0.0433
+SEC0293,Redpoint Money Market Fund,Cash,Money Market,US,0.041
+SEC0294,Lumengate Money Market Fund,Cash,Money Market,US,0.0453
+SEC0295,Granitecrest Money Market Fund,Cash,Money Market,US,0.0453
+SEC0296,Brightgate Money Market Fund,Cash,Money Market,US,0.0426
+SEC0297,Lumenbrook Money Market Fund,Cash,Money Market,US,0.0462
+SEC0298,Crescentwood Money Market Fund,Cash,Money Market,US,0.042
+SEC0299,Crescentcrest Money Market Fund,Cash,Money Market,US,0.041
+SEC0300,Vertexfield Money Market Fund,Cash,Money Market,US,0.0411

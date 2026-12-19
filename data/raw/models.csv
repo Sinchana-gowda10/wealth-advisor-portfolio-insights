@@ -1,0 +1,13 @@
+model,asset_class,target_weight
+Conservative,Equity,0.3
+Conservative,Fixed Income,0.55
+Conservative,Alternatives,0.05
+Conservative,Cash,0.1
+Balanced,Equity,0.55
+Balanced,Fixed Income,0.35
+Balanced,Alternatives,0.05
+Balanced,Cash,0.05
+Growth,Equity,0.75
+Growth,Fixed Income,0.15
+Growth,Alternatives,0.07
+Growth,Cash,0.03
